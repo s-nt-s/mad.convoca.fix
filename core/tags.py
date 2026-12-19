@@ -60,13 +60,13 @@ def normalize_tag(*tags: str):
 RM_TAG = mkReTag(
     r"Acto P[úu]blico",
     r"Acto Informativo",
-    r"CS Vicente Soldevilla"
+    r"CS Vicente Soldevilla",
     r"CSO Atalaya",
     r"Getafe",
     r"Moratalaz",
     r"sierra Oeste",
     r"Arganzuela",
-    r"ciudad lineal"
+    r"ciudad lineal",
     r"Acci[oó]n",
     r"Valle[ck]as",
     r"Intensivo",
@@ -77,7 +77,7 @@ RM_TAG = mkReTag(
     r"M[oó]stoles",
     r"Programaci[oó]n actividades",
     r"Programaci[oó]n",
-    r"Pequeño Cine Estudio"
+    r"Pequeño Cine Estudio",
 )
 
 TAGS = MappingProxyType({**{
@@ -86,24 +86,24 @@ TAGS = MappingProxyType({**{
     ),
     "Santuario de animales": mkReTag(
         r"Santuarios?",
-        r"Santuarios? de animales"
+        r"Santuarios? de animales",
     ),
     "Sin poli": mkReTag(
         "(Red )?Sin poli",
     ),
     "Online": mkReTag(
-        r"Campaña Online"
+        r"Campaña Online",
     ),
     "Renta básica universal": mkReTag(
         r"Renta b[aá]sica universal( e incondicional)?",
-        r"RBUI?"
+        r"RBUI?",
     ),
     "CSO La Rosa": mkReTag(
         "CSO La Rosa",
         "La Rosa",
     ),
     "CSOA La Enredadera": mkReTag(
-        r"CSOA La Enredadera"
+        r"CSOA La Enredadera",
     ),
     "Cinefórum": mkReTag(
         r"Cine f[óo]rum",
@@ -128,7 +128,7 @@ TAGS = MappingProxyType({**{
     ),
     "CS La Brecha": mkReTag(
         "CS La Brecha",
-        "La Brecha"
+        "La Brecha",
     ),
     "Swing": mkReTag(
         r"Swing De Barrio",
@@ -138,7 +138,7 @@ TAGS = MappingProxyType({**{
         r"Rebeli[oó]n o Extinci[oó]n",
         r"Rebeli[oó]n Extinci[oó]n",
         r"Extinci[oó]n o Rebeli[oó]n",
-        r"Extincti[óo]n Rebelli[óo]n"
+        r"Extincti[óo]n Rebelli[óo]n",
     ),
     "La Farma": mkReTag(
         r"Arranca La Farma",
@@ -149,7 +149,7 @@ TAGS = MappingProxyType({**{
     ),
     "Intercambio de libros": mkReTag(
         r"Intercambio Libros",
-        r"Intercambio de Libros"
+        r"Intercambio de Libros",
     ),
     "Club de lectura": mkReTag(
         r"(Club|Grupo) de lectura",
@@ -158,7 +158,7 @@ TAGS = MappingProxyType({**{
     "Es la EKO": mkReTag(
         r"ES LA EKO",
         r"EKO",
-        r"eko carabanchel"
+        r"eko carabanchel",
     ),
     "Comida vegana": mkReTag(
         r"comida vegana",
@@ -166,25 +166,25 @@ TAGS = MappingProxyType({**{
     ),
     "Micro abierto": mkReTag(
         r"Mi[kc]ro Abierto",
-        r"Showcase y micro abierto"
+        r"Showcase y micro abierto",
     ),
     "Showcase": mkReTag(
-        r"Showcase y micro abierto"
+        r"Showcase y micro abierto",
     ),
     "Local anarquista Magdalena": mkReTag(
-        r"Local Anarquista Magdalena"
+        r"Local Anarquista Magdalena",
         r"magdalena",
     ),
     "CSOA la casika": mkReTag(
         r"CSOA La Casika",
-        r"La Casika"
+        r"La Casika",
     ),
     "Acción directa no violenta": mkReTag(
         r"FIRMACI[Óo]N en Acción Directa No Violenta",
         r"Formaci[óo]n en ADNV",
         r"ADNV",
         r"acción directa no violenta",
-        r"acción directa"
+        r"acción directa",
     ),
     "No monogamia": mkReTag(
         r"No monogamia",
@@ -193,11 +193,11 @@ TAGS = MappingProxyType({**{
     ),
     "Ateneo la Maliciosa": mkReTag(
         r"Ateneo La Maliciosa",
-        r"La Maliciosa"
+        r"La Maliciosa",
     ),
     "CSOA La Ferroviaria": mkReTag(
         r"La Ferroviaria",
-        r"CSOA La Ferroviaria"
+        r"CSOA La Ferroviaria",
     ),
     "Sanidad pública": mkReTag(
         r"(Salud|Sanidad) P[úu]blica",
@@ -205,7 +205,7 @@ TAGS = MappingProxyType({**{
         r"Yo Defiendo Sanidad P[úU]blica",
         r"MuEvete Por La Sanidad P[úU]blica 26 MAR",
         r"MEDSAP",
-        r"Marea Blanca"
+        r"Marea Blanca",
     ),
     "Educación pública": mkReTag(
         r"SALVEMOS LA EDUCACI[óO]N P[úU]BLICA",
@@ -215,11 +215,11 @@ TAGS = MappingProxyType({**{
     "Costura": mkReTag(
         "Antifashion",
         "coser",
-        "costura"
+        "costura",
     ),
     "Cartelería": mkReTag(
         "Carteler[ií]a",
-        "Cartel"
+        "Cartel",
     ),
     "Antiespecismo": mkReTag(
         r"Antiespecista",
@@ -232,7 +232,7 @@ TAGS = MappingProxyType({**{
         r"derechos animales",
         r"Experimentaci[oó]n Animal",
         r"Stop Animal Testing",
-        r"Animales en Laboratorio"
+        r"Animales en Laboratorio",
     ),
     "Antirracismo": mkReTag(
         r"Madrid Antirracista",
@@ -244,24 +244,24 @@ TAGS = MappingProxyType({**{
         r"Racismo Institucional",
         r"Asociaci[oó]n Ex Menas",
         r"Otoño Anti r?racista",
-        r"Anti CIEs?"
+        r"Anti CIEs?",
     ),
     "Antirrepresivo": mkReTag(
         "Anti r?represivo",
-        "Movimiento Anti r?represivo De Madrid"
+        "Movimiento Anti r?represivo De Madrid",
     ),
     "Yoga": mkReTag(
         "Yoga",
-        "YogaPatio Yoga Auto-Cuidado"
+        "YogaPatio Yoga Auto-Cuidado",
     ),
     "Deporte": mkReTag(
         r"Preparaci[oó]n F[ií]sica",
-        r"Entrenamiento"
+        r"Entrenamiento",
     ),
     "Antigordofobia": mkReTag(
         r"(anti )?Gordofobia",
         r"Bloke Grode",
-        r"Bloke Gorde"
+        r"Bloke Gorde",
     ),
     "Crisis climática": mkReTag(
         r"Crisis? Clim[áa]tica",
@@ -273,18 +273,18 @@ TAGS = MappingProxyType({**{
         r"Refugios clim[aá]ticos",
         r"Lucha Clim[aá]tica",
         r"activismo clim[aá]tico",
-        r"Arte por el Clima"
+        r"Arte por el Clima",
     ),
     "Fanzine": mkReTag(
         r"Presentación Fanzine",
-        r"Fanzines?"
+        r"Fanzines?",
     ),
     "Mad Convócala": mkReTag(
-        r"mad conv[óo]ca la"
-        r"mad\.conv[óo]ca\.la"
+        r"mad conv[óo]ca la",
+        r"mad\.conv[óo]ca\.la",
     ),
     "Arte Contemporáneo": mkReTag(
-        r"Arte Contempor.neo"
+        r"Arte Contempor.neo",
     ),
     "Conversatorio": mkReTag(
         "concersatorio",
@@ -292,7 +292,7 @@ TAGS = MappingProxyType({**{
     "Batalla naval": mkReTag(
         r"Batalla Naval VK",
         r"Cofrad[ií]a Marinera De Vallekas",
-        r"Vallekas Puerto De Mar"
+        r"Vallekas Puerto De Mar",
     ),
     "Palestina": mkReTag(
         "Gaza",
@@ -308,20 +308,20 @@ TAGS = MappingProxyType({**{
         "free palestine",
     ),
     "Poesía": mkReTag(
-        "Poesía Revindicativa"
+        "Poesía Revindicativa",
     ),
     "Infantil": mkReTag(
         r"Pekes Friendly",
         r"Peques",
         r"niñ[aexo@]s",
         r"Actividad Infantil",
-        r"teatro infantil"
+        r"teatro infantil",
     ),
     "Teatro": mkReTag(
-        r"teatro infantil"
+        r"teatro infantil",
     ),
     "Aniversario 15M": mkReTag(
-        r"\d+ años 15 M"
+        r"\d+ años 15 M",
     ),
     "Kafeta": mkReTag(
         r"[cK]afeta",
@@ -329,17 +329,17 @@ TAGS = MappingProxyType({**{
     ),
     "Asociación vecinal": mkReTag(
         r"Asociaci[oó]n(es)? Vecinal(es)?",
-        r"Asociaci[oó]n De Vecin@s Alto Del Arenal"
+        r"Asociaci[oó]n De Vecin@s Alto Del Arenal",
     ),
     "CSA La Piluka": mkReTag(
-        r"CSA La Piluka"
+        r"CSA La Piluka",
     ),
     "CSA 3 peces 3": mkReTag(
         r"CSA (Tres|3) Peces( (Tres|3))?",
-        r"(Tres|3) peces (Tres|3)"
+        r"(Tres|3) peces (Tres|3)",
     ),
     "CSA La Cheli": mkReTag(
-        r"CSA? La Cheli"
+        r"CSA? La Cheli",
     ),
     "LGTBIQA+": mkReTag(
         r"LGTB[QIA\+]*+",
@@ -347,7 +347,7 @@ TAGS = MappingProxyType({**{
         r"Memoria Feminista Interseccional LGTB[QIA\+]*",
         r"Docentes LGTB[QIA\+]*",
         r"Colectivo Bisexual Taberna Bi",
-        r"derechos LG(BT|TB)[QIA\+]*"
+        r"derechos LG(BT|TB)[QIA\+]*",
     ),
     "Radio": mkReTag(
         r"Radio Libre",
@@ -356,7 +356,7 @@ TAGS = MappingProxyType({**{
         r"Radio Comunitaria",
         r"radio enlace",
         r"radios libres",
-        r"[aÁ]gora Sol Radio"
+        r"[aÁ]gora Sol Radio",
     ),
     "Feminismo": mkReTag(
         r"asamblea feminista agz",
@@ -366,13 +366,13 @@ TAGS = MappingProxyType({**{
         r"Movimiento Feminista Madrid",
     ),
     "EVA": mkReTag(
-        r"EVA Sigue"
+        r"EVA Sigue",
     ),
     "Repair café": mkReTag(
-        r"Repair Caf[eé]( Madrid)?"
+        r"Repair Caf[eé]( Madrid)?",
     ),
     "Sindicato de inquilinas": mkReTag(
-        r"Sindicato De Inquilin[oax@]s"
+        r"Sindicato De Inquilin[oax@]s",
     ),
     "Veganismo": mkReTag(
         r"Go Vegan",
@@ -380,7 +380,7 @@ TAGS = MappingProxyType({**{
         r"Vegano?",
         r"aprende veganismo",
         r"taller cocina vegana",
-        r"taller vegano"
+        r"taller vegano",
     ),
     "Derechos humanos": mkReTag(
         r"Derechos humanos",
@@ -393,12 +393,12 @@ TAGS = MappingProxyType({**{
     "Hacklab": mkReTag(
         r"Hacklab Uni(versidad)? Popular",
         r"hack lab",
-        r"AdHack"
+        r"AdHack",
     ),
     "Mercadillo": mkReTag(
         r"Mercadillo",
         r"Mercadillo artesanas",
-        r"Mercadillo Solidario"
+        r"Mercadillo Solidario",
     ),
     "Regularización": mkReTag(
         r"Regularizaci[oó]n( extraordinaria)?",
@@ -407,11 +407,11 @@ TAGS = MappingProxyType({**{
     ),
     "Servicios públicos": mkReTag(
         r"Servicios p[uú]blicos",
-        r"Vallekas Por Lo P[uú]blico"
+        r"Vallekas Por Lo P[uú]blico",
     ),
     "Aborto": mkReTag(
         r"aborto( libre)?",
-        r"Derecho al Aborto"
+        r"Derecho al Aborto",
     ),
     "8M": mkReTag(
         r"8M(\d+)?",
@@ -421,7 +421,7 @@ TAGS = MappingProxyType({**{
         r"anti militarista",
         r"Alto El Fuego YA",
         r"Desarma Madrid",
-        r"Stop Re Arm Europe"
+        r"Stop Re Arm Europe",
     ),
     "Orgullo loco": mkReTag(
         r"Orgullo loco( Madrid)?",
@@ -442,15 +442,15 @@ TAGS = MappingProxyType({**{
     "Solidaridad": mkReTag(
         r"Solidaridad",
         r"Solidaria",
-        r"Actividad Solidaria"
+        r"Actividad Solidaria",
     ),
     "Ley trans": mkReTag(
         "Ley trans",
-        "Habra Ley Trans"
+        "Habra Ley Trans",
     ),
     "Pensiones": mkReTag(
         "Pensionistas",
-        "Pensiones"
+        "Pensiones",
     ),
     "Migración": mkReTag(
         r"Migraci[óo]n(es)?",
@@ -458,33 +458,33 @@ TAGS = MappingProxyType({**{
         r"Cultura Migrante",
         r"La Ollita Migra",
         r"Ollita Migra",
-        r"Ollita migrante"
+        r"Ollita migrante",
     ),
     "Música": mkReTag(
         r"M[úu]sica( Social)?",
         r"Conciertos?",
     ),
     "Baile": mkReTag(
-        r"Baile( Social)?"
+        r"Baile( Social)?",
     ),
     "Danza": mkReTag(
         r"Danza",
         r"Danza Contempor[aá]nea",
-        r"Danzas Tradicionales"
+        r"Danzas Tradicionales",
     ),
     "IA": mkReTag(
-        "inteligencia artificial"
+        "inteligencia artificial",
     ),
     "Mesa redonda": mkReTag(
         r"Mesas? redondas?",
-        r"Jornada y mesas? redondas?"
+        r"Jornada y mesas? redondas?",
     ),
     "Ecología": mkReTag(
-        r"Ecolog[iìí]a( social)?"
+        r"Ecolog[iìí]a( social)?",
     ),
     "Justicia transformadora": mkReTag(
         "Justicia transformativa",
-        "Justicia Transformadora"
+        "Justicia Transformadora",
     ),
     "Economía": mkReTag(
         "Econom[ií]a( popular)?",

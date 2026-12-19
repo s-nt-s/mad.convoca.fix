@@ -60,6 +60,7 @@
 | 37 | Reciclado textil |
 | 36 | Ateneo |
 | 36 | JAM |
+| 34 | Mad Convócala |
 | 33 | Auto gestion |
 | 33 | Carabanchel |
 | 33 | Encuentro |
@@ -79,7 +80,6 @@
 | 28 | Software Libre |
 | 27 | Artes Marciales |
 | 27 | Gimnasia |
-| 27 | Mad Convócala |
 | 26 | Clown |
 | 26 | Espacio de Igualdad |
 | 26 | Relajacion |
@@ -125,6 +125,7 @@
 | 16 | Aniversario 15M |
 | 16 | CSOA La Ferroviaria |
 | 16 | Huelga |
+| 16 | Local anarquista Magdalena |
 | 16 | Red de Apoyo Laboral |
 | 16 | Reparación |
 | 15 | 8M |
@@ -134,7 +135,6 @@
 | 15 | Educación pública |
 | 15 | Escuela de las periferias |
 | 15 | Formación |
-| 15 | LocalAnarquistaMagdalena |
 | 14 | Actividad familiar |
 | 14 | Antif |
 | 14 | Derechos humanos |
@@ -260,7 +260,6 @@
 | 6 | Humor |
 | 6 | La Caba |
 | 6 | Literatura |
-| 6 | Madconvocala |
 | 6 | Medioambiente |
 | 6 | No mixto |
 | 6 | Orgullo loco |
@@ -454,9 +453,7 @@
 | 2 | Boxeo |
 | 2 | CPK Bancarrota |
 | 2 | CSOA |
-| 2 | CSOAtalaya |
 | 2 | CSSeco |
-| 2 | CSVicenteSoldevilla |
 | 2 | Canarias tiene un limite |
 | 2 | Cartelería |
 | 2 | Carteles |
@@ -606,7 +603,6 @@
 | 1 | Academia |
 | 1 | Accion Lúdica |
 | 1 | Acciòn comunitaria |
-| 1 | Acción |
 | 1 | Acción de apoyo mutuo |
 | 1 | Actividad |
 | 1 | Adicciones |
@@ -731,7 +727,6 @@
 | 1 | CineforumTabacalera |
 | 1 | Cineindependiente |
 | 1 | CinetecaMadrid |
-| 1 | Ciudad lineal |
 | 1 | Clasesdecastellano |
 | 1 | ClubLosAmigos |
 | 1 | Co-creación |
@@ -1023,13 +1018,11 @@
 | 1 | M-30 |
 | 1 | MARIKA |
 | 1 | Machismo |
-| 1 | Mad.convoca.la |
 | 1 | Madresprotectoras |
 | 1 | Madrid Comunitario |
 | 1 | Madrid Río |
 | 1 | Madridcultura |
 | 1 | Madridfree |
-| 1 | Magdalena |
 | 1 | Malatesta |
 | 1 | Mamembaye |
 | 1 | Manifestacion |
