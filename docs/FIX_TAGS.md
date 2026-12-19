@@ -2,7 +2,7 @@
 
 | # | Tag |
 |--:|:----|
-| 19821 | [Taller](https://mad.convoca.la/tag/Taller) |
+| 19823 | [Taller](https://mad.convoca.la/tag/Taller) |
 | 4074 | La horizontal |
 | 1311 | [Teatro](https://mad.convoca.la/tag/Teatro) |
 | 1163 | [Transfeminista](https://mad.convoca.la/tag/Transfeminista) |
@@ -30,7 +30,7 @@
 | 87 | [Charla](https://mad.convoca.la/tag/Charla) |
 | 80 | [Vivienda](https://mad.convoca.la/tag/Vivienda) |
 | 77 | [Costura](https://mad.convoca.la/tag/Costura) |
-| 74 | [Feminismo](https://mad.convoca.la/tag/Feminismo) |
+| 75 | [Feminismo](https://mad.convoca.la/tag/Feminismo) |
 | 71 | [Baile](https://mad.convoca.la/tag/Baile) |
 | 70 | [Hacklab](https://mad.convoca.la/tag/Hacklab) |
 | 68 | Sanidad pública |
@@ -138,6 +138,7 @@
 | 14 | [Actividad familiar](https://mad.convoca.la/tag/Actividad%20familiar) |
 | 14 | Antif |
 | 14 | [Derechos humanos](https://mad.convoca.la/tag/Derechos%20humanos) |
+| 14 | [Exposición](https://mad.convoca.la/tag/Exposici%C3%B3n) |
 | 14 | [Justicia climatíca](https://mad.convoca.la/tag/Justicia%20climat%C3%ADca) |
 | 14 | Migración |
 | 14 | [Performance](https://mad.convoca.la/tag/Performance) |
@@ -153,7 +154,6 @@
 | 12 | Ateneo la Maliciosa |
 | 12 | [Comedia](https://mad.convoca.la/tag/Comedia) |
 | 12 | [Desahucio](https://mad.convoca.la/tag/Desahucio) |
-| 12 | [Exposición](https://mad.convoca.la/tag/Exposici%C3%B3n) |
 | 12 | Fanzine |
 | 12 | [Paseo](https://mad.convoca.la/tag/Paseo) |
 | 12 | [Teknokasa](https://mad.convoca.la/tag/Teknokasa) |
@@ -489,9 +489,6 @@
 | 2 | [Encuentro lúdico callejero](https://mad.convoca.la/tag/Encuentro%20l%C3%BAdico%20callejero) |
 | 2 | Encuentros |
 | 2 | [Escucha](https://mad.convoca.la/tag/Escucha) |
-| 2 | [Escuelita](https://mad.convoca.la/tag/Escuelita) |
-| 2 | [Espacios para la Participacion](https://mad.convoca.la/tag/Espacios%20para%20la%20Participacion) |
-| 2 | Exposicion |
 | 2 | [FAI](https://mad.convoca.la/tag/FAI) |
 | 2 | Fiesta del agua |
 | 2 | Filemón |
@@ -503,7 +500,6 @@
 | 2 | Huerto |
 | 2 | [Inauguración](https://mad.convoca.la/tag/Inauguraci%C3%B3n) |
 | 2 | [Infiltraciones](https://mad.convoca.la/tag/Infiltraciones) |
-| 2 | [Iniciación](https://mad.convoca.la/tag/Iniciaci%C3%B3n) |
 | 2 | Inteligencia emocional |
 | 2 | [Intergeneracional](https://mad.convoca.la/tag/Intergeneracional) |
 | 2 | [Juventud](https://mad.convoca.la/tag/Juventud) |
@@ -512,14 +508,12 @@
 | 2 | [Kontracorriente](https://mad.convoca.la/tag/Kontracorriente) |
 | 2 | [Kurdistan](https://mad.convoca.la/tag/Kurdistan) |
 | 2 | La Parceria |
-| 2 | [La Yuntera](https://mad.convoca.la/tag/La%20Yuntera) |
 | 2 | La laboratoria |
 | 2 | [Laboratorio](https://mad.convoca.la/tag/Laboratorio) |
 | 2 | Lenguaje inclusivo |
 | 2 | Ley mordaza |
 | 2 | [Los Derechos se defienden](https://mad.convoca.la/tag/Los%20Derechos%20se%20defienden) |
 | 2 | [Malabares](https://mad.convoca.la/tag/Malabares) |
-| 2 | Marea blanca |
 | 2 | [Marea de Residencias](https://mad.convoca.la/tag/Marea%20de%20Residencias) |
 | 2 | Masacre Melilla |
 | 2 | Mortadelo |
@@ -578,12 +572,10 @@
 | 2 | Tragedia |
 | 2 | [Utopía](https://mad.convoca.la/tag/Utop%C3%ADa) |
 | 2 | [Vanguardia](https://mad.convoca.la/tag/Vanguardia) |
-| 2 | [Veguiterraneo](https://mad.convoca.la/tag/Veguiterraneo) |
 | 2 | [Velada](https://mad.convoca.la/tag/Velada) |
 | 2 | Viajero |
 | 2 | Visuales |
 | 2 | [Wallmapu](https://mad.convoca.la/tag/Wallmapu) |
-| 1 | [, luchafeminista](https://mad.convoca.la/tag/%2C%20luchafeminista) |
 | 1 | [11N](https://mad.convoca.la/tag/11N) |
 | 1 | [1M](https://mad.convoca.la/tag/1M) |
 | 1 | [1MayoInterseccional](https://mad.convoca.la/tag/1MayoInterseccional) |

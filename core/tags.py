@@ -9,7 +9,7 @@ def mkReTag(*args: str):
     for a in map(str.strip, args):
         if a:
             arr.append(r"[\-\s_]*".join(a.split()))
-    r = r"^\s*(" + "|".join(arr) + r")\s*$"
+    r = r"^[\s,]*(" + "|".join(arr) + r")[\s,]*$"
     return re.compile(r, flags=re.I)
 
 
@@ -78,6 +78,9 @@ RM_TAG = mkReTag(
     r"Programaci[oó]n actividades",
     r"Programaci[oó]n",
     r"Pequeño Cine Estudio",
+    r"Espacios para la Participaci[oó]n",
+    r"Iniciaci[oó]n",
+    r"La Yuntera",
 )
 
 TAGS = MappingProxyType({**{
@@ -125,6 +128,7 @@ TAGS = MappingProxyType({**{
         r"Taller de cuerdas",
         r"Taller Web",
         r"Ciclo taller",
+        r"Escuelita",
     ),
     "CS La Brecha": mkReTag(
         "CS La Brecha",
@@ -316,6 +320,7 @@ TAGS = MappingProxyType({**{
         r"niñ[aexo@]s",
         r"Actividad Infantil",
         r"teatro infantil",
+        r"Escuelita",
     ),
     "Teatro": mkReTag(
         r"teatro infantil",
@@ -364,6 +369,7 @@ TAGS = MappingProxyType({**{
         r"transfeminismo",
         r"ecofeminismo",
         r"Movimiento Feminista Madrid",
+        r"lucha feminista",
     ),
     "EVA": mkReTag(
         r"EVA Sigue",
@@ -381,6 +387,7 @@ TAGS = MappingProxyType({**{
         r"aprende veganismo",
         r"taller cocina vegana",
         r"taller vegano",
+        r"Veguiterraneo",
     ),
     "Derechos humanos": mkReTag(
         r"Derechos humanos",
@@ -499,7 +506,6 @@ TAGS = MappingProxyType({**{
     "Canarias tiene un limite",
     "Orgullo critico",
     "Masacre Melilla",
-    "Marea blanca",
     "Ley mordaza",
     "Lenguaje inclusivo",
     "En el cafe",
@@ -587,5 +593,6 @@ TAGS = MappingProxyType({**{
     "La Parceria",
     "No sin primaria",
     "Olla común",
-    "Casa árabe"
+    "Casa árabe",
+    "Exposición",
 )})
