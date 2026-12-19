@@ -23,8 +23,10 @@ with open("docs/TAGS.md", "w") as f:
 
 
 with open("docs/FIX_TAGS.md", "w") as f:
+    ori: set[str] = set()
     tags: dict[str, int] = {}
     for e in G.events():
+        ori.update(e.tags)
         for t in normalize_tag(*e.tags):
             tags[t] = tags.get(t, 0) + 1
     tags = dict(sorted(
@@ -35,6 +37,10 @@ with open("docs/FIX_TAGS.md", "w") as f:
     f.write("| # | Tag |\n")
     f.write("|--:|:----|\n")
     for t, c in tags.items():
+        if t in ori:
+            encoded_tag = quote(t, safe="")
+            f.write(f"| {c} | [{t}](https://mad.convoca.la/tag/{encoded_tag}) |\n")
+            continue
         f.write(f"| {c} | {t} |\n")
 
 

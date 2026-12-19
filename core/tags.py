@@ -587,4 +587,5 @@ TAGS = MappingProxyType({**{
     "La Parceria",
     "No sin primaria",
     "Olla común",
+    "Casa árabe"
 )})
