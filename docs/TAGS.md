@@ -1,4 +1,4 @@
-2026-12-19
+2026-12-20
 
 | # | Tag |
 |--:|:----|
@@ -187,6 +187,7 @@
 | 11 | [Escritura](https://mad.convoca.la/tag/Escritura) |
 | 11 | [Filosofía](https://mad.convoca.la/tag/Filosof%C3%ADa) |
 | 11 | [Fotografia](https://mad.convoca.la/tag/Fotografia) |
+| 11 | [Huelga](https://mad.convoca.la/tag/Huelga) |
 | 11 | [PAH](https://mad.convoca.la/tag/PAH) |
 | 11 | [Performance](https://mad.convoca.la/tag/Performance) |
 | 11 | [Protesta](https://mad.convoca.la/tag/Protesta) |
@@ -201,7 +202,6 @@
 | 10 | [Circo](https://mad.convoca.la/tag/Circo) |
 | 10 | [Decrecimiento](https://mad.convoca.la/tag/Decrecimiento) |
 | 10 | [Encuentro Abierto](https://mad.convoca.la/tag/Encuentro%20Abierto) |
-| 10 | [Huelga](https://mad.convoca.la/tag/Huelga) |
 | 10 | [Laboral](https://mad.convoca.la/tag/Laboral) |
 | 10 | [Lavapiés](https://mad.convoca.la/tag/Lavapi%C3%A9s) |
 | 10 | [SaludMental](https://mad.convoca.la/tag/SaludMental) |
@@ -482,7 +482,6 @@
 | 3 | [Gira solidaria](https://mad.convoca.la/tag/Gira%20solidaria) |
 | 3 | [HacklabUniPopular](https://mad.convoca.la/tag/HacklabUniPopular) |
 | 3 | [Hortaleza](https://mad.convoca.la/tag/Hortaleza) |
-| 3 | [HuelgaGeneral](https://mad.convoca.la/tag/HuelgaGeneral) |
 | 3 | [Inclusivo](https://mad.convoca.la/tag/Inclusivo) |
 | 3 | [Infancia y juventud](https://mad.convoca.la/tag/Infancia%20y%20juventud) |
 | 3 | [IntercambioLibros](https://mad.convoca.la/tag/IntercambioLibros) |
@@ -630,6 +629,7 @@
 | 2 | [Getafe](https://mad.convoca.la/tag/Getafe) |
 | 2 | [Grupos escolares](https://mad.convoca.la/tag/Grupos%20escolares) |
 | 2 | [Huelga Indefinida](https://mad.convoca.la/tag/Huelga%20Indefinida) |
+| 2 | [HuelgaGeneral](https://mad.convoca.la/tag/HuelgaGeneral) |
 | 2 | [ILPRegularizacion](https://mad.convoca.la/tag/ILPRegularizacion) |
 | 2 | [Inauguración](https://mad.convoca.la/tag/Inauguraci%C3%B3n) |
 | 2 | [Infiltraciones](https://mad.convoca.la/tag/Infiltraciones) |
@@ -830,7 +830,6 @@
 | 1 | [#tetuan #anarquismo #capitalismoDeVigilancia](https://mad.convoca.la/tag/%23tetuan%20%23anarquismo%20%23capitalismoDeVigilancia) |
 | 1 | [#ÁncoraNoseTala](https://mad.convoca.la/tag/%23%C3%81ncoraNoseTala) |
 | 1 | [, luchafeminista](https://mad.convoca.la/tag/%2C%20luchafeminista) |
-| 1 | [11N](https://mad.convoca.la/tag/11N) |
 | 1 | [12años15M](https://mad.convoca.la/tag/12a%C3%B1os15M) |
 | 1 | [1M](https://mad.convoca.la/tag/1M) |
 | 1 | [1MayoInterseccional](https://mad.convoca.la/tag/1MayoInterseccional) |
