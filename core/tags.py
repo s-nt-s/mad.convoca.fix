@@ -67,42 +67,50 @@ def create_data_tags(*args: tuple[str, ...] | str):
 
 
 RM_TAG = mkReTag(
+    # Poco significativas
     r"Dinámicas",
-    r"Círculo de bellas artes",
     r"Contacto",
     r"Acto P[úu]blico",
     r"Acto Informativo",
+    r"Acción",
+    r"Intensivo",
+    r"Evento Semanal",
+    r"Luchas?",
+    r"Programación actividades",
+    r"Programación",
+    r"Iniciación",
+    r"Actividad(es)?",
+    r"Colectivo",
+    r"Madrid cultura",
+    r"Madrid free",
+    r"Madrid",
+    r"Madrid Comunitario",
+    r"Espacios para la Participación",
+    r"Transformación social",
+    r"creatividad",
+
+    # Lugares (esto ya sale en la dirección)
+    r"Círculo de bellas artes",
     r"CS Vicente Soldevilla",
     r"CSO Atalaya",
+    r"Pequeño Cine Estudio",
+    r"La Yuntera",
+    r"Centro Cultural Paco Rabal",
+    r"Centro Comunitario Guatemala",
+    r"Centro Cultural Usera",
+
+    # Barrios (no hace falta porque aparece en la dirección)
+    r"Collado Villalba",
     r"Getafe",
     r"Moratalaz",
     r"sierra Oeste",
     r"Arganzuela",
     r"ciudad lineal",
-    r"Acción",
     r"Valle[ck]as",
-    r"Intensivo",
-    r"Evento Semanal",
     r"Tetuán",
-    r"Madrid",
-    r"Luchas?",
-    r"Madrid Comunitario",
     r"Móstoles",
-    r"Programación actividades",
-    r"Programación",
-    r"Pequeño Cine Estudio",
-    r"Espacios para la Participación",
-    r"Iniciación",
-    r"La Yuntera",
-    r"Madrid cultura",
-    r"Madrid free",
-    r"Actividad(es)?",
-    r"Centro Cultural Paco Rabal",
-    r"Centro Comunitario Guatemala",
-    r"Centro Cultural Usera",
-    r"Colectivo",
-    r"Collado Villalba",
     r"Vicálvaro",
+    r"Carabanchel"
 )
 
 TAGS = create_data_tags(
@@ -139,6 +147,11 @@ TAGS = create_data_tags(
         "La Rosa",
     ),
     (
+        "Clases",
+        r"CLASE",
+        r"Clases de castellano"
+    ),
+    (
         "Cinefórum",
         r"Cine fórum",
         r"Video Fórum",
@@ -148,11 +161,13 @@ TAGS = create_data_tags(
         r"Cinefórum (Tabacalera|Rebelde)",
         r"Criticlub",
         r"Películas?",
+        r"Documental(es)?",
         r"Cine",
         r"Cine De Verano",
         r"Cine Español",
         r"Cine independiente",
-        r"Palestine Cinema Days"
+        r"Palestine Cinema Days",
+        r"Proyección",
     ),
     (
         "Huelga",
@@ -224,6 +239,7 @@ TAGS = create_data_tags(
         "Comida vegana",
         r"taller cocina vegana",
         r"Comida vegetariana",
+        r"Cocina vegana"
     ),
     (
         "Micro abierto",
@@ -289,6 +305,8 @@ TAGS = create_data_tags(
         "Antifashion",
         "coser",
         "costura",
+        "antif",
+        "Antifashion"
     ),
     (
         "Cartelería",
@@ -352,6 +370,7 @@ TAGS = create_data_tags(
     ),
     (
         "Crisis climática",
+        r"Crisi Climatica",
         r"calentamiento global",
         r"Alianza por el Clima",
         r"cambio clim[aá]tico",
@@ -486,6 +505,7 @@ TAGS = create_data_tags(
         r"Yo si te creo",
         r"Vallekas Antipatriar[ck]al",
         r"Sin Nosotras No Se Mueve El Mundo",
+        r"NO recortes En Madrid en Igualdad",
     ),
     (
         "Repair café",
@@ -536,6 +556,11 @@ TAGS = create_data_tags(
         "Servicios públicos",
         r"Vallekas Por Lo P[uú]blico",
         r"NO recortes servicios públicos",
+    ),
+    (
+        "Coro",
+        "Coros",
+        "Canto",
     ),
     (
         "Aborto",
@@ -611,6 +636,7 @@ TAGS = create_data_tags(
         r"La Ollita Migra",
         r"Ollita Migra",
         r"Ollita migrante",
+        r"Ninguna persona es ilegal",
     ),
     (
         "Música",
@@ -698,6 +724,11 @@ TAGS = create_data_tags(
         r"Fiestas?",
         r"Fiestas? popular(es)?",
         r"Fiesta Del Agua",
+        r"Fiesta flinta"
+    ),
+    (
+        "flinta",
+        "Fiesta flinta"
     ),
     (
         "Vermut",
@@ -745,7 +776,6 @@ TAGS = create_data_tags(
     "Puerto de Vallekas",
     "Derechos humanos y de la Tierra",
     "Salud mental",
-    "Ninguna persona es ilegal",
     "Soberanía digital",
     "Arte emergente",
     "Comida de traje",
@@ -757,7 +787,6 @@ TAGS = create_data_tags(
     "Templo Afro",
     "Ocio Libre",
     "No a la tala",
-    "No recortes en Madrid en igualdad",
     "La Villana",
     "Asesoría abierta",
     "Energía comunitaria",
