@@ -1,8 +1,8 @@
 | # | Place |
 |--:|:----|
 | 19103 | [La Horizontal](https://mad.convoca.la/place/29) |
-| 2013 | [CSO La Rosa](https://mad.convoca.la/place/249) |
-| 335 | [La Villana de Vallekas](https://mad.convoca.la/place/13) |
+| 2014 | [CSO La Rosa](https://mad.convoca.la/place/249) |
+| 336 | [La Villana de Vallekas](https://mad.convoca.la/place/13) |
 | 209 | [CS La Brecha](https://mad.convoca.la/place/22) |
 | 142 | [Local Anarquista Magdalena](https://mad.convoca.la/place/58) |
 | 135 | [Online](https://mad.convoca.la/place/15) |
@@ -46,6 +46,7 @@
 | 8 | [CSA  Tres Peces Tres](https://mad.convoca.la/place/63) |
 | 8 | [Teatro del Barrio](https://mad.convoca.la/place/180) |
 | 8 | [Espacio Afro (C/Cáceres, 49) <M> Delicias](https://mad.convoca.la/place/268) |
+| 8 | [La Caba](https://mad.convoca.la/place/1483) |
 | 7 | [CSO La Animosa](https://mad.convoca.la/place/52) |
 | 7 | [Lavapies](https://mad.convoca.la/place/55) |
 | 7 | [Ayuntamiento de Madrid. Esquina Paseo del Prado con calle de Alcalá](https://mad.convoca.la/place/65) |
@@ -54,7 +55,6 @@
 | 7 | [Plaza de Callao](https://mad.convoca.la/place/115) |
 | 7 | [Ateneo Libertario Carabanchel Latina - ESLA Eko](https://mad.convoca.la/place/1319) |
 | 7 | [CNT-AIT Alcalá de Henares](https://mad.convoca.la/place/1393) |
-| 7 | [La Caba](https://mad.convoca.la/place/1483) |
 | 6 | [Plaza vieja](https://mad.convoca.la/place/48) |
 | 6 | [CS Paseo Emperial](https://mad.convoca.la/place/69) |
 | 6 | [CABA](https://mad.convoca.la/place/84) |
