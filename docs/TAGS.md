@@ -277,6 +277,7 @@
 | 6 | [Carnaval](https://mad.convoca.la/tag/Carnaval) |
 | 6 | [Cicloatelier](https://mad.convoca.la/tag/Cicloatelier) |
 | 6 | [CineDeVerano](https://mad.convoca.la/tag/CineDeVerano) |
+| 6 | [Educación pública](https://mad.convoca.la/tag/Educaci%C3%B3n%20p%C3%BAblica) |
 | 6 | [Encuentros de colectivos](https://mad.convoca.la/tag/Encuentros%20de%20colectivos) |
 | 6 | [Espacioliberado](https://mad.convoca.la/tag/Espacioliberado) |
 | 6 | [ExtinctionRebellion](https://mad.convoca.la/tag/ExtinctionRebellion) |
@@ -313,7 +314,6 @@
 | 5 | [DEFIENDE LA NATURALEZA](https://mad.convoca.la/tag/DEFIENDE%20LA%20NATURALEZA) |
 | 5 | [Drag](https://mad.convoca.la/tag/Drag) |
 | 5 | [Ecología](https://mad.convoca.la/tag/Ecolog%C3%ADa) |
-| 5 | [Educación pública](https://mad.convoca.la/tag/Educaci%C3%B3n%20p%C3%BAblica) |
 | 5 | [EspacioSeguro](https://mad.convoca.la/tag/EspacioSeguro) |
 | 5 | [Gaza](https://mad.convoca.la/tag/Gaza) |
 | 5 | [HacerSindicalismoNoEsDelito](https://mad.convoca.la/tag/HacerSindicalismoNoEsDelito) |
@@ -1105,7 +1105,6 @@
 | 1 | [La Enjambre](https://mad.convoca.la/tag/La%20Enjambre) |
 | 1 | [La Fábrika](https://mad.convoca.la/tag/La%20F%C3%A1brika) |
 | 1 | [La Latina](https://mad.convoca.la/tag/La%20Latina) |
-| 1 | [La Pública mola más](https://mad.convoca.la/tag/La%20P%C3%BAblica%20mola%20m%C3%A1s) |
 | 1 | [LaCasaDelBarrio](https://mad.convoca.la/tag/LaCasaDelBarrio) |
 | 1 | [LaFarma](https://mad.convoca.la/tag/LaFarma) |
 | 1 | [LaKalle](https://mad.convoca.la/tag/LaKalle) |

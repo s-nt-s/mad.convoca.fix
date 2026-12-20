@@ -140,13 +140,19 @@ TAGS = create_data_tags(
     ),
     (
         "Cinefórum",
-        r"Cine f[óo]rum",
-        r"Video F[oó]rum",
+        r"Cine fórum",
+        r"Video Fórum",
         r"Cine Latino",
         r"Cine club",
-        r"pel[ií]cula",
-        r"Cinef[óo]rum Tabacalera",
+        r"películas?",
+        r"Cinefórum (Tabacalera|Rebelde)",
         r"Criticlub",
+        r"Películas?",
+        r"Cine",
+        r"Cine De Verano",
+        r"Cine Español",
+        r"Cine independiente",
+        r"Palestine Cinema Days"
     ),
     (
         "Huelga",
@@ -290,6 +296,8 @@ TAGS = create_data_tags(
     ),
     (
         "Antiespecismo",
+        r"Rescate antiespecista",
+        r"Stop Animal Research",
         r"Defensa animal",
         r"Antiespecista",
         r"Vivotecnia",
@@ -302,6 +310,8 @@ TAGS = create_data_tags(
         r"Experimentaci[oó]n Animal",
         r"Stop Animal Testing",
         r"Animales en Laboratorio",
+        r"Vivisección",
+        r"Industria Cárnica",
     ),
     (
         "Antirracismo",
@@ -330,6 +340,9 @@ TAGS = create_data_tags(
         r"Preparaci[oó]n F[ií]sica",
         r"Entrenamiento",
         r"Deporte popular",
+        r"Voleybol",
+        r"Voleibol",
+        r"Rugby"
     ),
     (
         "Antigordofobia",
@@ -380,13 +393,17 @@ TAGS = create_data_tags(
         "Vallekas Por Palestina",
         "Artistas por Palestina",
         "Defendemos Palestina",
-        "poes[íi]a por palestina",
+        "poesía por palestina",
         "free palestine",
         "Film lab Palestine",
+        "Palestine Cinema Days",
     ),
     (
         "Poesía",
         "Poesía Revindicativa",
+        "Versos contra el genocidio",
+        "poesía por palestina",
+        "Poética Negra"
     ),
     (
         "Infantil",
@@ -412,9 +429,16 @@ TAGS = create_data_tags(
     ),
     (
         "Asociación vecinal",
-        r"Asociaci[oó]n(es)? Vecinal(es)?",
-        r"Asociaci[oó]n De Vecin@s Alto Del Arenal",
-        r"Manoteras Asociaci[oó]n Vecinal",
+        r"Asociación(es)? Vecinal(es)?",
+        r"Asociación De Vecin@s Alto Del Arenal",
+        r"Manoteras Asociación Vecinal",
+        r"Asociación Vecinal Lucero",
+        r"Asociación Vecinal PAU del Ensanche de Vallekas"
+    ),
+    (
+        "EVA",
+        r"Espacio Vecinal Arganzuela",
+        r"EVA Sigue",
     ),
     (
         "CSA 3 peces 3",
@@ -458,10 +482,8 @@ TAGS = create_data_tags(
         r"Contra Las Violencias Machistas",
         r"El Machismo Mata",
         r"Yo si te creo",
-    ),
-    (
-        "EVA",
-        r"EVA Sigue",
+        r"Vallekas Antipatriar[ck]al",
+        r"Sin Nosotras No Se Mueve El Mundo",
     ),
     (
         "Repair café",
@@ -481,6 +503,7 @@ TAGS = create_data_tags(
         r"taller vegano",
         r"Veguiterraneo",
         r"D[ii]eta vegetal",
+        r"Transición Dieta Vegetal",
     ),
     (
         "Derechos humanos",
@@ -510,6 +533,7 @@ TAGS = create_data_tags(
     (
         "Servicios públicos",
         r"Vallekas Por Lo P[uú]blico",
+        r"NO recortes servicios públicos",
     ),
     (
         "Aborto",
@@ -520,6 +544,11 @@ TAGS = create_data_tags(
         "8M",
         r"8M(\d+)?",
         r"Comisión 8M",
+    ),
+    (
+        "Trueque",
+        r"Tru?eque( Solidario)?",
+        r"Intercambio",
     ),
     (
         "Antimilitarista",
@@ -546,6 +575,12 @@ TAGS = create_data_tags(
         r"Lucha Inquilina",
         r"AVdP",
         r"Alquiler",
+        r"Sin Casa No Hay Vida",
+        r"Prorroga Alquiler"
+    ),
+    (
+        "Prisión",
+        "Prisiones",
     ),
     (
         "Hip hop",
@@ -579,6 +614,12 @@ TAGS = create_data_tags(
         r"M[úuù]sica( (Social|Politica))?",
         r"Conciertos?",
         r"Creaci[óo]n musical",
+        r"Musica Cubana",
+        r"Musica en directo",
+    ),
+    (
+        "Lesbianas",
+        "Lesbiana"
     ),
     (
         "Baile",
@@ -661,6 +702,7 @@ TAGS = create_data_tags(
         r"Vermut? solidario",
         "Technovermu",
     ),
+    "Teatro de la tierra",
     "CSA La Piluka",
     "Despensa solidaria",
     "GNU",
@@ -693,7 +735,6 @@ TAGS = create_data_tags(
     "Rojava Azadi",
     "Soberanía comunicativa",
     "Acampada Sol",
-    "Cine de verano",
     "Espacio liberado",
     "La horizontal",
     "Yo defiendo este árbol",
@@ -764,5 +805,7 @@ TAGS = create_data_tags(
     "Okupación",
     "CSOA La Enredadera",
     "Arte Contemporáneo",
-    "VIH"
+    "VIH",
+    "Sindicato de manteros",
+    "Punto Feminista Atalaya"
 )
