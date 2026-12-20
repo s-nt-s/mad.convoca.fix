@@ -28,7 +28,7 @@
 | 98 | [Yoga](https://mad.convoca.la/tag/Yoga) |
 | 93 | Asesoría abierta |
 | 88 | [LGTBIQA+](https://mad.convoca.la/tag/LGTBIQA%2B) |
-| 82 | [Vivienda](https://mad.convoca.la/tag/Vivienda) |
+| 83 | [Vivienda](https://mad.convoca.la/tag/Vivienda) |
 | 78 | [Feminismo](https://mad.convoca.la/tag/Feminismo) |
 | 77 | [Costura](https://mad.convoca.la/tag/Costura) |
 | 71 | [Baile](https://mad.convoca.la/tag/Baile) |
@@ -487,7 +487,6 @@
 | 2 | [Escucha](https://mad.convoca.la/tag/Escucha) |
 | 2 | [FAI](https://mad.convoca.la/tag/FAI) |
 | 2 | Ficción |
-| 2 | Filemón |
 | 2 | GNU |
 | 2 | [Grupos escolares](https://mad.convoca.la/tag/Grupos%20escolares) |
 | 2 | Hacking |
@@ -511,7 +510,6 @@
 | 2 | [Malabares](https://mad.convoca.la/tag/Malabares) |
 | 2 | [Marea de Residencias](https://mad.convoca.la/tag/Marea%20de%20Residencias) |
 | 2 | Masacre Melilla |
-| 2 | Mortadelo |
 | 2 | Mothers rebellion |
 | 2 | [Movilización](https://mad.convoca.la/tag/Movilizaci%C3%B3n) |
 | 2 | [Movimiento Socialista](https://mad.convoca.la/tag/Movimiento%20Socialista) |
@@ -564,7 +562,6 @@
 | 2 | [Tattoo Circus](https://mad.convoca.la/tag/Tattoo%20Circus) |
 | 2 | [Teatrekas](https://mad.convoca.la/tag/Teatrekas) |
 | 2 | Teatro de la tierra |
-| 2 | Teatro político |
 | 2 | [Textil](https://mad.convoca.la/tag/Textil) |
 | 2 | Trabajadoras sexuales |
 | 2 | Tragedia |
@@ -597,7 +594,6 @@
 | 1 | [Alcalá de Henares](https://mad.convoca.la/tag/Alcal%C3%A1%20de%20Henares) |
 | 1 | [Alemania](https://mad.convoca.la/tag/Alemania) |
 | 1 | AlianzaMarMenor |
-| 1 | Alquiler seguro |
 | 1 | Alternativa |
 | 1 | [Amigas de la Tierra](https://mad.convoca.la/tag/Amigas%20de%20la%20Tierra) |
 | 1 | Amistad |
@@ -977,7 +973,6 @@
 | 1 | Merienda |
 | 1 | Metro sí pero no así |
 | 1 | [Metropolis](https://mad.convoca.la/tag/Metropolis) |
-| 1 | Microteatro |
 | 1 | [Migras](https://mad.convoca.la/tag/Migras) |
 | 1 | Mimo |
 | 1 | Miseria |

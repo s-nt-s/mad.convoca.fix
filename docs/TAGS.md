@@ -742,7 +742,6 @@
 | 2 | [ecoaldea](https://mad.convoca.la/tag/ecoaldea) |
 | 2 | [encuentros](https://mad.convoca.la/tag/encuentros) |
 | 2 | [exposicion](https://mad.convoca.la/tag/exposicion) |
-| 2 | [filemón](https://mad.convoca.la/tag/filem%C3%B3n) |
 | 2 | [gnu](https://mad.convoca.la/tag/gnu) |
 | 2 | [hacking](https://mad.convoca.la/tag/hacking) |
 | 2 | [halloween](https://mad.convoca.la/tag/halloween) |
@@ -753,7 +752,6 @@
 | 2 | [justicia climática](https://mad.convoca.la/tag/justicia%20clim%C3%A1tica) |
 | 2 | [la laboratoria](https://mad.convoca.la/tag/la%20laboratoria) |
 | 2 | [menoslectivas](https://mad.convoca.la/tag/menoslectivas) |
-| 2 | [mortadelo](https://mad.convoca.la/tag/mortadelo) |
 | 2 | [nakba](https://mad.convoca.la/tag/nakba) |
 | 2 | [niñes](https://mad.convoca.la/tag/ni%C3%B1es) |
 | 2 | [obrerismo](https://mad.convoca.la/tag/obrerismo) |

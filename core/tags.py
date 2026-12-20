@@ -417,6 +417,8 @@ TAGS = create_data_tags(
     (
         "Teatro",
         r"teatro infantil",
+        r"Teatro político",
+        r"Micro teatro"
     ),
     (
         "Aniversario 15M",
@@ -576,7 +578,8 @@ TAGS = create_data_tags(
         r"AVdP",
         r"Alquiler",
         r"Sin Casa No Hay Vida",
-        r"Prorroga Alquiler"
+        r"Prorroga Alquiler",
+        r"Alquiler seguro"
     ),
     (
         "Prisión",
@@ -776,7 +779,6 @@ TAGS = create_data_tags(
     "Trabajadoras sexuales",
     "Lavapiés al límite",
     "Metro sí pero no así",
-    "Alquiler seguro",
     "La brujula",
     "Pasa calles",
     "Auto cuidados",
