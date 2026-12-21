@@ -32,6 +32,7 @@ with open("docs/TAGS.md", "w") as f:
 
 with open("docs/FIX_TAGS.md", "w") as f:
     olds: dict[str, set[str]] = defaultdict(set)
+    news: dict[str, set[str]] = defaultdict(set)
     tags: dict[str, int] = {}
     for e in G.events():
         for tag in e.tags:
@@ -41,6 +42,7 @@ with open("docs/FIX_TAGS.md", "w") as f:
             for t in nw:
                 tags[t] = tags.get(t, 0) + 1
                 olds[t].add(tag)
+                news[tag].add(t)
     tags = dict(sorted(
         tags.items(),
         key=lambda kv: (-kv[1], kv[0])
@@ -55,7 +57,13 @@ with open("docs/FIX_TAGS.md", "w") as f:
         ]
         if len(old.difference({t, })):
             row.append(t)
-            row.append("<br/>".join(map(tag_link, sorted(old))))
+            td: list[str] = []
+            for o in sorted(old):
+                td.append(tag_link(o))
+                nw = news.get(o).difference({t, })
+                if nw:
+                    td[-1] = td[-1] + f"<small>({' - '.join(sorted(nw))})</small>"
+            row.append("<br/>".join(td))
         else:
             row.append(tag_link(t))
             row.append(" ")
