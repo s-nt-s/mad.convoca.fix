@@ -1,7 +1,13 @@
 from types import MappingProxyType
+from typing import NamedTuple
 import re
 
 re_sp = re.compile(r"\s+")
+
+
+class TagAlias(NamedTuple):
+    tag: str
+    alias: tuple[str, ...]
 
 
 class ReTag:
@@ -48,20 +54,21 @@ def find_tags(tag: str):
 def normalize_tag(*tags: str):
     ok: list[str] = []
     for t in map(str.strip, tags):
-        for x in re.split(r"\s+[@#]\s*", t):
-            x = re_sp.sub(" ", x).lstrip(" #@").strip()
+        for ori in re.split(r"\s+[@#]\s*", t):
+            alias: set[str] = set()
+            x = re_sp.sub(" ", ori).lstrip(" #@").strip()
             if len(x) == 0 or RM_TAG.match(x):
                 continue
-            match = find_tags(x)
-            if match:
-                for o in match:
-                    if o not in ok and not RM_TAG.match(o):
-                        ok.append(o)
-                continue
-            if (" " in x and x == x.upper()) or x == x.lower():
-                x = x.capitalize()
-            if x not in ok and not RM_TAG.match(x):
-                ok.append(x)
+            new_tags = find_tags(x)
+            if new_tags is None:
+                if (" " in x and x == x.upper()) or x == x.lower():
+                    new_tags = (x.capitalize(), )
+            if new_tags is None:
+                new_tags = (x, )
+            for n in new_tags:
+                if n not in ok and not RM_TAG.match(n):
+                    alias.add(n)
+                    ok.append(n)
     return tuple(ok)
 
 
