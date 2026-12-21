@@ -637,7 +637,8 @@ TAGS = create_data_tags(
         r"Alquiler",
         r"Sin Casa No Hay Vida",
         r"Prorroga Alquiler",
-        r"Alquiler seguro"
+        r"Alquiler seguro",
+        r"Desahucio",
     ),
     (
         "Prisión",
@@ -826,6 +827,19 @@ TAGS = create_data_tags(
         r"Intercambio de Libros",
         r"Intercambio Libros",
     ),
+    (
+        "Bicicleta",
+        "Bicicletada",
+        "Bicicrítica",
+        "Bicis?",
+        "Bicifestación",
+    ),
+    (
+        "Manifestación",
+        "Bicifestación",
+    ),
+    "Bicicrítica",
+    "Bicicletada",
     "Teatro de la tierra",
     "CSA La Piluka",
     "Despensa solidaria",
@@ -915,7 +929,6 @@ TAGS = create_data_tags(
     "Casa árabe",
     "Campos de concentración de Franco",
     "Madres protectoras",
-    "Manifestación",
     "Mantenla prendida",
     "Consumo responsable",
     "Cultura libre",
@@ -930,4 +943,6 @@ TAGS = create_data_tags(
     "CNT",
     "DJ Set",
     "Ecofeminismo",
+    "Desahucio",
+    "Anticarcelarias",
 )
