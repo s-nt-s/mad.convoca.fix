@@ -146,7 +146,10 @@ RM_TAG = ReTag(
     # Barrios (no hace falta porque aparece en la dirección)
     r"España",
     r"Canillejas",
+    r"Fuenlabrada",
     r"Aluche",
+    r"Guadarrama",
+    r"Galapagar",
     r"Bustarviejo",
     r"Borromeo",
     r"Alcalá de Henares",
@@ -210,6 +213,10 @@ TAGS = create_data_tags(
         r"Anti?Franquista",
         r"Campos de concentración de Franco",
         r"Franco",
+    ),
+    (
+        "Crowdfunding",
+        "Goteo",
     ),
     (
         "Formación",
@@ -658,6 +665,7 @@ TAGS = create_data_tags(
         r"NO recortes En Madrid en Igualdad",
         r"Transfeminista",
         r"Garaldea ecofeminista",
+        r"Femen",
     ),
     (
         "Repair café",
@@ -929,6 +937,7 @@ TAGS = create_data_tags(
         r"Fiesta flinta",
         r"Fedifiesta",
         r"Block Party",
+        r"Fuestas?",
     ),
     (
         "flinta",
@@ -1111,4 +1120,5 @@ TAGS = create_data_tags(
     "Carteo a presxs",
     "Autoempleo",
     "Filosofía",
+    "Género",
 )
