@@ -379,10 +379,6 @@ TAGS = create_data_tags(
         "Movimiento Anti r?represivo De Madrid",
     ),
     (
-        "Yoga",
-        "YogaPatio Yoga Auto-Cuidado",
-    ),
-    (
         "Deporte",
         r"Preparaci[oó]n F[ií]sica",
         r"Entrenamiento",
@@ -391,6 +387,8 @@ TAGS = create_data_tags(
         r"Voleibol",
         r"Rugby",
         r"Fútbol Femenino",
+        r"Yoga",
+        r"YogaPatio Yoga Auto-Cuidado",
     ),
     (
         "Antigordofobia",
@@ -415,6 +413,7 @@ TAGS = create_data_tags(
         "Fanzine",
         r"Presentación Fanzine",
         r"Fanzines?",
+        r"Diademuertos fanzinecomunitario",
     ),
     (
         "Mad Convócala",
