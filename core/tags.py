@@ -1192,7 +1192,6 @@ TAGS = create_data_tags(
     "DJ Set",
     "Ecofeminismo",
     "Desahucio",
-    "Anticarcelarias",
     "Anticolonialismo",
     "Anarcosindicalismo",
     "Desobediencia civil",
