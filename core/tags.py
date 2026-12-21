@@ -870,4 +870,5 @@ TAGS = create_data_tags(
     "CNT",
     "DJ Set",
     "Transfeminista",
+    "Ecofeminismo",
 )
