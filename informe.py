@@ -19,7 +19,7 @@ with open("docs/TAGS.md", "w") as f:
     f.write("|--:|----------------|:----|\n")
     for t in G.get_tags_info().values():
         encoded_tag = quote(t.tag, safe="")
-        dt = t.get_start_date().date()
+        dt = t.get_end_date().date()
         f.write(f"| {t.count} | {dt.isoformat()} | [{t.tag}](https://mad.convoca.la/tag/{encoded_tag}) |\n")
 
 
