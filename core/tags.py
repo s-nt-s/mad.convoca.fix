@@ -764,6 +764,15 @@ TAGS = create_data_tags(
         r"Vermut? solidario",
         "Technovermu",
     ),
+    (
+        "Machismo",
+        "Contra Las Violencias Machistas",
+        "El Machismo Mata"
+    ),
+    (
+        "Transfeminista",
+        "Transfeminismo",
+    ),
     "Teatro de la tierra",
     "CSA La Piluka",
     "Despensa solidaria",
@@ -869,6 +878,5 @@ TAGS = create_data_tags(
     "Punto Feminista Atalaya",
     "CNT",
     "DJ Set",
-    "Transfeminista",
     "Ecofeminismo",
 )
