@@ -9,6 +9,9 @@ class TagAlias(NamedTuple):
     tag: str
     alias: tuple[str, ...]
 
+    def hasAlias(self):
+        return not (len(self.alias) == 1 and self.alias[0] == self.tag)
+
 
 class ReTag:
     def __init__(self, *patterns: str):
@@ -51,25 +54,37 @@ def find_tags(tag: str):
     return tuple(ok)
 
 
+def _normalize_tag(tag: str):
+    if len(tag.strip()) == 0:
+        return None
+    alias: set[str] = set()
+    for x in re.split(r"\s+[@#]\s*", tag):
+        x = re_sp.sub(" ", x).lstrip(" #@").strip()
+        if len(x) == 0 or RM_TAG.match(x):
+            continue
+        match = find_tags(x)
+        if match:
+            for o in match:
+                if not RM_TAG.match(o):
+                    alias.add(o)
+            continue
+        if (" " in x and x == x.upper()) or x == x.lower():
+            x = x.capitalize()
+        if not RM_TAG.match(x):
+            alias.add(x)
+    return TagAlias(
+        tag=tag,
+        alias=tuple(sorted(alias))
+    )
+
+
 def normalize_tag(*tags: str):
-    ok: list[str] = []
-    for t in map(str.strip, tags):
-        for ori in re.split(r"\s+[@#]\s*", t):
-            alias: set[str] = set()
-            x = re_sp.sub(" ", ori).lstrip(" #@").strip()
-            if len(x) == 0 or RM_TAG.match(x):
-                continue
-            new_tags = find_tags(x)
-            if new_tags is None:
-                if (" " in x and x == x.upper()) or x == x.lower():
-                    new_tags = (x.capitalize(), )
-            if new_tags is None:
-                new_tags = (x, )
-            for n in new_tags:
-                if n not in ok and not RM_TAG.match(n):
-                    alias.add(n)
-                    ok.append(n)
-    return tuple(ok)
+    ok: set[TagAlias] = set()
+    for ori in tags:
+        norm = _normalize_tag(ori)
+        if norm:
+            ok.add(norm)
+    return tuple(sorted(ok))
 
 
 def create_data_tags(*args: tuple[str, ...] | str):

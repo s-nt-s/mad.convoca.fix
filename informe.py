@@ -2,7 +2,7 @@ from os import environ
 from core.gancio import Gancio
 from datetime import date
 from urllib.parse import quote
-from core.tags import normalize_tag
+from core.tags import normalize_tag, TagAlias
 
 G = Gancio(
     environ['GANCIO_HOST'],
@@ -25,24 +25,34 @@ with open("docs/TAGS.md", "w") as f:
 
 with open("docs/FIX_TAGS.md", "w") as f:
     ori: set[str] = set()
-    tags: dict[str, int] = {}
+    tags: dict[TagAlias, int] = {}
     for e in G.events():
         ori.update(e.tags)
         for t in normalize_tag(*e.tags):
-            tags[t] = tags.get(t, 0) + 1
+            tags[t] = tags.get(t.tag, 0) + 1
     tags = dict(sorted(
         tags.items(),
-        key=lambda kv: (-kv[1], kv[0])
+        key=lambda kv: (-kv[1], kv[0].tag)
     ))
     f.write(f"{today:%Y-%m-%d}\n\n")
-    f.write("| # | Tag |\n")
-    f.write("|--:|:----|\n")
+    f.write("| # | Tag | Sustituye | \n")
+    f.write("|--:|:----|-----------|\n")
     for t, c in tags.items():
-        if t in ori:
-            encoded_tag = quote(t, safe="")
-            f.write(f"| {c} | [{t}](https://mad.convoca.la/tag/{encoded_tag}) |\n")
-            continue
-        f.write(f"| {c} | {t} |\n")
+        row = [
+            str(c),
+        ]
+        if t.hasAlias():
+            row.append(t.tag)
+            row.append("")
+            for a in t.alias:
+                encoded_tag = quote(a, safe="")
+                row[-1] = row[-1] + f"[{a}](https://mad.convoca.la/tag/{encoded_tag}) "
+        else:
+            encoded_tag = quote(t.tag, safe="")
+            row.append(f"[{t.tag}](https://mad.convoca.la/tag/{encoded_tag})")
+            row.append(" ")
+        line = " | ".join(row)
+        f.write(f"| {line} |\n")
 
 
 today = date.today()
