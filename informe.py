@@ -2,7 +2,8 @@ from os import environ
 from core.gancio import Gancio
 from datetime import date
 from urllib.parse import quote
-from core.tags import normalize_tag, TagAlias
+from core.tags import normalize_tag
+from collections import defaultdict
 
 G = Gancio(
     environ['GANCIO_HOST'],
@@ -12,6 +13,12 @@ G = Gancio(
     show_recurrent=False
 )
 
+
+def tag_link(t: str):
+    encoded_tag = quote(t, safe="")
+    return f"[{t}](https://mad.convoca.la/tag/{encoded_tag})"
+
+
 today = date.today()
 with open("docs/TAGS.md", "w") as f:
     f.write(f"{today:%Y-%m-%d}\n\n")
@@ -20,36 +27,37 @@ with open("docs/TAGS.md", "w") as f:
     for t in G.get_tags_info().values():
         encoded_tag = quote(t.tag, safe="")
         dt = t.get_end_date().date()
-        f.write(f"| {t.count} | {dt.isoformat()} | [{t.tag}](https://mad.convoca.la/tag/{encoded_tag}) |\n")
+        f.write(f"| {t.count} | {dt.isoformat()} | {tag_link(t.tag)} |\n")
 
 
 with open("docs/FIX_TAGS.md", "w") as f:
-    ori: set[str] = set()
-    tags: dict[TagAlias, int] = {}
+    olds: dict[str, set[str]] = defaultdict(set)
+    tags: dict[str, int] = {}
     for e in G.events():
-        ori.update(e.tags)
-        for t in normalize_tag(*e.tags):
-            tags[t] = tags.get(t.tag, 0) + 1
+        for tag in e.tags:
+            nw = normalize_tag(tag)
+            if not nw:
+                continue
+            for t in nw:
+                tags[t] = tags.get(t, 0) + 1
+                olds[t].add(tag)
     tags = dict(sorted(
         tags.items(),
-        key=lambda kv: (-kv[1], kv[0].tag)
+        key=lambda kv: (-kv[1], kv[0])
     ))
     f.write(f"{today:%Y-%m-%d}\n\n")
     f.write("| # | Tag | Sustituye | \n")
     f.write("|--:|:----|-----------|\n")
     for t, c in tags.items():
+        old = olds[t]
         row = [
             str(c),
         ]
-        if t.hasAlias():
-            row.append(t.tag)
-            row.append("")
-            for a in t.alias:
-                encoded_tag = quote(a, safe="")
-                row[-1] = row[-1] + f"[{a}](https://mad.convoca.la/tag/{encoded_tag}) "
+        if len(old.difference({t, })):
+            row.append(t)
+            row.append("<br/>".join(map(tag_link, sorted(old))))
         else:
-            encoded_tag = quote(t.tag, safe="")
-            row.append(f"[{t.tag}](https://mad.convoca.la/tag/{encoded_tag})")
+            row.append(tag_link(t))
             row.append(" ")
         line = " | ".join(row)
         f.write(f"| {line} |\n")
