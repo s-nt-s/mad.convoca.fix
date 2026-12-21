@@ -841,8 +841,9 @@ TAGS = create_data_tags(
         r"Madrid contra la Lider",
     ),
     (
-        "Prisión",
-        r"Prisiones",
+        "Antipunitivismo",
+        r"Anticarcelarias"
+        r"Prision(es)?",
         r"Carcel(es)?"
     ),
     (
@@ -1089,6 +1090,10 @@ TAGS = create_data_tags(
         "Autista",
         "Asamblea Autista",
         "Soy Autista"
+    ),
+    (
+        "Asamblea",
+        r"Asambleas? Abiertas?",
     ),
     (
         "Hacking",
