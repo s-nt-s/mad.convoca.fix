@@ -4,23 +4,37 @@ import re
 re_sp = re.compile(r"\s+")
 
 
-def mkReTag(*args: str):
-    sp_like = r"[\s,:\.\-_]*"
-    arr: list[str] = []
-    for a in map(str.strip, args):
-        if a:
-            a = re_sp.sub(" ", a).lower()
-            for x in (
-                r"[aáà]",
-                r"[eéè]",
-                r"[iíì]",
-                r"[oóò]",
-                r"[uúù]",
-            ):
-                a = re.sub(rf"(?<!\[)(?![^\[]*\]){x}", x, a)
-            arr.append(sp_like.join(a.split()))
-    r = r"^"+sp_like+"(" + "|".join(arr) + r")"+sp_like+"$"
-    return re.compile(r, flags=re.I)
+class ReTag:
+    def __init__(self, *patterns: str):
+        sp_like = r"[\s,:\.\-_]*"
+        arr: list[str] = []
+        for a in map(str.strip, patterns):
+            if a:
+                a = re_sp.sub(" ", a).lower()
+                for x in (
+                    r"[aáà]",
+                    r"[eéè]",
+                    r"[iíì]",
+                    r"[oóò]",
+                    r"[uúù]",
+                ):
+                    a = re.sub(rf"(?<!\[)(?![^\[]*\]){x}", x, a)
+                arr.append(sp_like.join(a.split()))
+        main_r = "(" + "|".join(arr) + r")"
+        self.__match = re.compile(
+            r"^"+sp_like+main_r+sp_like+"$",
+            flags=re.I
+        )
+        self.__search = re.compile(
+            r"\b"+sp_like+main_r+sp_like+"\b",
+            flags=re.I
+        )
+
+    def match(self, s: str):
+        return self.__match.match(s)
+
+    def search(self, s: str):
+        return self.__search.search(s)
 
 
 def find_tags(tag: str):
@@ -55,10 +69,10 @@ def create_data_tags(*args: tuple[str, ...] | str):
     data: dict[str, re.Pattern] = dict()
     for k in args:
         if isinstance(k, tuple):
-            v = mkReTag(*k)
+            v = ReTag(*k)
             k = k[0]
         elif isinstance(k, str):
-            v = mkReTag(k)
+            v = ReTag(k)
         else:
             raise ValueError(f"Tipo incorrecto {type(k)}")
         if k in data:
@@ -67,7 +81,7 @@ def create_data_tags(*args: tuple[str, ...] | str):
     return MappingProxyType(data)
 
 
-RM_TAG = mkReTag(
+RM_TAG = ReTag(
     # Poco significativas
     r"Dinámicas",
     r"Contacto",
