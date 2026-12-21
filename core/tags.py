@@ -104,6 +104,7 @@ RM_TAG = ReTag(
     r"Espacios para la Participación",
     r"Transformación social",
     r"creatividad",
+    r"Experimental",
 
     # Lugares (esto ya sale en la dirección)
     r"Círculo de bellas artes",
@@ -116,6 +117,7 @@ RM_TAG = ReTag(
     r"Centro Cultural Usera",
 
     # Barrios (no hace falta porque aparece en la dirección)
+    r"La latina",
     r"Collado Villalba",
     r"Getafe",
     r"Moratalaz",
@@ -188,6 +190,7 @@ TAGS = create_data_tags(
         r"Cine independiente",
         r"Palestine Cinema Days",
         r"Proyección",
+        r"Más cine",
     ),
     (
         "Huelga",
@@ -528,6 +531,7 @@ TAGS = create_data_tags(
         r"Vallekas Antipatriar[ck]al",
         r"Sin Nosotras No Se Mueve El Mundo",
         r"NO recortes En Madrid en Igualdad",
+        r"Transfeminista",
     ),
     (
         "Repair café",
@@ -865,4 +869,5 @@ TAGS = create_data_tags(
     "Punto Feminista Atalaya",
     "CNT",
     "DJ Set",
+    "Transfeminista",
 )
