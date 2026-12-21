@@ -116,6 +116,7 @@ RM_TAG = ReTag(
     r"Gilipollas",
     r"Haciendo Barrio",
     r"Vecinas",
+    r"Encuentro Abierto",
 
     # Lugares (esto ya sale en la dirección)
     r"Círculo de bellas artes",
@@ -287,6 +288,14 @@ TAGS = create_data_tags(
         r"magdalena",
     ),
     (
+        "Anarquismo",
+        r"Anarquista",
+        r"Anarquía",
+        r"Libro anarquista",
+        r"Anarcosindicalismo",
+        r"Bienal Anarquista Madrid",
+    ),
+    (
         "CSOA la Casika",
         r"CSOA La Casika",
         r"La Casika",
@@ -301,7 +310,7 @@ TAGS = create_data_tags(
     (
         "No monogamia",
         r"Poliamor( Madrid)?",
-        r"Anarqu[íi]a Relacional:?",
+        r"Anarquía Relacional:?",
         r"Poliampr",
     ),
     (
@@ -945,4 +954,6 @@ TAGS = create_data_tags(
     "Ecofeminismo",
     "Desahucio",
     "Anticarcelarias",
+    "Anticolonialismo",
+    "Anarcosindicalismo",
 )

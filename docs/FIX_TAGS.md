@@ -42,6 +42,7 @@
 | 63 | Bicicleta | [Bici](https://mad.convoca.la/tag/Bici)<br/>[Bicicletada](https://mad.convoca.la/tag/Bicicletada) <sup>(Bicicletada)</sup><br/>[Bicicrítica](https://mad.convoca.la/tag/Bicicr%C3%ADtica) <sup>(Bicicrítica)</sup><br/>[Bicifestación](https://mad.convoca.la/tag/Bicifestaci%C3%B3n) <sup>(Manifestación)</sup><br/>[Bicis](https://mad.convoca.la/tag/Bicis) |
 | 63 | Club de lectura | [ClubDeLectura](https://mad.convoca.la/tag/ClubDeLectura)<br/>[GrupoDeLectura](https://mad.convoca.la/tag/GrupoDeLectura)<br/>[Tertulia literaria](https://mad.convoca.la/tag/Tertulia%20literaria)<br/>[club de lectura](https://mad.convoca.la/tag/club%20de%20lectura) |
 | 62 | Migración | [#LaOllitaMigra #ResistenciaMigrante #Antirracismo #Comunidad #KafetaDeTardeo #OllaComún #CulturaMigrante #CSOLaRosa #MadridAntirracista #Cumbia #Salsa #Afrobeat #Bolivia #Perú #Colombia #Chile](https://mad.convoca.la/tag/%23LaOllitaMigra%20%23ResistenciaMigrante%20%23Antirracismo%20%23Comunidad%20%23KafetaDeTardeo%20%23OllaCom%C3%BAn%20%23CulturaMigrante%20%23CSOLaRosa%20%23MadridAntirracista%20%23Cumbia%20%23Salsa%20%23Afrobeat%20%23Bolivia%20%23Per%C3%BA%20%23Colombia%20%23Chile) <sup>(Antirracismo, Baile, Bolivia, CSO La Rosa, Chile, Colombia, Kafeta, Música, Olla común, Perú)</sup><br/>[#LaOllitaMigra #ResistenciaMigrante #Antirracismo #Comunidad #KafetaDeTardeo #OllaComún #CulturaMigrante #CSOLaRosa #MadridAntirracista #Cumbia #Salsa #Afrobeat #Bolivia #Perú #Colombia #Chile #ResistamosalaNavidad](https://mad.convoca.la/tag/%23LaOllitaMigra%20%23ResistenciaMigrante%20%23Antirracismo%20%23Comunidad%20%23KafetaDeTardeo%20%23OllaCom%C3%BAn%20%23CulturaMigrante%20%23CSOLaRosa%20%23MadridAntirracista%20%23Cumbia%20%23Salsa%20%23Afrobeat%20%23Bolivia%20%23Per%C3%BA%20%23Colombia%20%23Chile%20%23ResistamosalaNavidad) <sup>(Antirracismo, Baile, Bolivia, CSO La Rosa, Chile, Colombia, Kafeta, Música, Navidad, Olla común, Perú)</sup><br/>[#OllitaMigra #ResistenciaMigrante #RegularizaciónYa #Antirracismo #Artesanias #Mercadilloartesanas](https://mad.convoca.la/tag/%23OllitaMigra%20%23ResistenciaMigrante%20%23Regularizaci%C3%B3nYa%20%23Antirracismo%20%23Artesanias%20%23Mercadilloartesanas) <sup>(Antirracismo, Mercadillo)</sup><br/>[@RegularizacionYa](https://mad.convoca.la/tag/%40RegularizacionYa)<br/>[ILPRegularizacion](https://mad.convoca.la/tag/ILPRegularizacion)<br/>[Migraciones](https://mad.convoca.la/tag/Migraciones)<br/>[OllitaMigra](https://mad.convoca.la/tag/OllitaMigra)<br/>[Regularización](https://mad.convoca.la/tag/Regularizaci%C3%B3n)<br/>[RegularizaciónExtraordinaria](https://mad.convoca.la/tag/Regularizaci%C3%B3nExtraordinaria)<br/>[RegularizaciónYa](https://mad.convoca.la/tag/Regularizaci%C3%B3nYa)<br/>[ResistenciaMigrante](https://mad.convoca.la/tag/ResistenciaMigrante)<br/>[migración](https://mad.convoca.la/tag/migraci%C3%B3n)<br/>[ninguna persona es ilegal](https://mad.convoca.la/tag/ninguna%20persona%20es%20ilegal)<br/>[ningunapersonaesilegal](https://mad.convoca.la/tag/ningunapersonaesilegal)<br/>[ollitamigrante](https://mad.convoca.la/tag/ollitamigrante)<br/>[regularización extraordinaria](https://mad.convoca.la/tag/regularizaci%C3%B3n%20extraordinaria) |
+| 60 | Anarquismo | [#anarquismo](https://mad.convoca.la/tag/%23anarquismo)<br/>[#tetuan #anarquismo #capitalismoDeVigilancia](https://mad.convoca.la/tag/%23tetuan%20%23anarquismo%20%23capitalismoDeVigilancia) <sup>(Anticapitalismo)</sup><br/>[@anarquismo @encuentrodellibro @libroanarquista](https://mad.convoca.la/tag/%40anarquismo%20%40encuentrodellibro%20%40libroanarquista) <sup>(Literatura)</sup><br/>[Anarcosindicalismo](https://mad.convoca.la/tag/Anarcosindicalismo) <sup>(Anarcosindicalismo)</sup><br/>[Anarquismo](https://mad.convoca.la/tag/Anarquismo)<br/>[BienalAnarquistaMadrid](https://mad.convoca.la/tag/BienalAnarquistaMadrid)<br/>[anarquista](https://mad.convoca.la/tag/anarquista)<br/>[anarquía](https://mad.convoca.la/tag/anarqu%C3%ADa) |
 | 60 | CS La Brecha | [CSLaBrecha](https://mad.convoca.la/tag/CSLaBrecha)<br/>[La Brecha](https://mad.convoca.la/tag/La%20Brecha) |
 | 56 | Debate | [Debate](https://mad.convoca.la/tag/Debate)<br/>[Debater](https://mad.convoca.la/tag/Debater) |
 | 55 | Rebelión o Extinción | [#rebelión o extinción](https://mad.convoca.la/tag/%23rebeli%C3%B3n%20o%20extinci%C3%B3n)<br/>[ExtinctionRebellion](https://mad.convoca.la/tag/ExtinctionRebellion)<br/>[Rebelión o Extinción](https://mad.convoca.la/tag/Rebeli%C3%B3n%20o%20Extinci%C3%B3n) |
@@ -53,7 +54,6 @@
 | 42 | Hip hop | [#hiphop](https://mad.convoca.la/tag/%23hiphop)<br/>[hip hop](https://mad.convoca.la/tag/hip%20hop)<br/>[hip-hop](https://mad.convoca.la/tag/hip-hop) |
 | 42 | La Farma | [#ArrancaLaFarma](https://mad.convoca.la/tag/%23ArrancaLaFarma)<br/>[LaFarma](https://mad.convoca.la/tag/LaFarma) |
 | 40 | Templo Afro | [#TemploAfro](https://mad.convoca.la/tag/%23TemploAfro) |
-| 39 | Anarquismo | [#anarquismo](https://mad.convoca.la/tag/%23anarquismo)<br/>[#tetuan #anarquismo #capitalismoDeVigilancia](https://mad.convoca.la/tag/%23tetuan%20%23anarquismo%20%23capitalismoDeVigilancia) <sup>(Anticapitalismo)</sup><br/>[@anarquismo @encuentrodellibro @libroanarquista](https://mad.convoca.la/tag/%40anarquismo%20%40encuentrodellibro%20%40libroanarquista) <sup>(Literatura)</sup><br/>[Anarquismo](https://mad.convoca.la/tag/Anarquismo) |
 | 38 | Activismo | [#activismo](https://mad.convoca.la/tag/%23activismo)<br/>[Activismo](https://mad.convoca.la/tag/Activismo) |
 | 36 | [Ateneo](https://mad.convoca.la/tag/Ateneo) |   |
 | 34 | Mad Convócala | [Mad Convócala](https://mad.convoca.la/tag/Mad%20Conv%C3%B3cala)<br/>[mad.convoca.la](https://mad.convoca.la/tag/mad.convoca.la)<br/>[madconvocala](https://mad.convoca.la/tag/madconvocala) |
@@ -145,19 +145,17 @@
 | 11 | [Protesta](https://mad.convoca.la/tag/Protesta) |   |
 | 11 | Puerto de Vallekas | [PuertoDeVallekas](https://mad.convoca.la/tag/PuertoDeVallekas) |
 | 11 | [Vetades](https://mad.convoca.la/tag/Vetades) |   |
-| 10 | [AntiColonialismo](https://mad.convoca.la/tag/AntiColonialismo) |   |
+| 10 | Anticolonialismo | [AntiColonialismo](https://mad.convoca.la/tag/AntiColonialismo) |
 | 10 | CNT | [cnt](https://mad.convoca.la/tag/cnt) |
 | 10 | [Circo](https://mad.convoca.la/tag/Circo) |   |
 | 10 | [Decrecimiento](https://mad.convoca.la/tag/Decrecimiento) |   |
 | 10 | Derechos humanos y de la Tierra | [#DerechosHumanosYdelaTierra](https://mad.convoca.la/tag/%23DerechosHumanosYdelaTierra) |
-| 10 | [Encuentro Abierto](https://mad.convoca.la/tag/Encuentro%20Abierto) |   |
 | 10 | Gratis | [gratis](https://mad.convoca.la/tag/gratis) |
 | 10 | [Laboral](https://mad.convoca.la/tag/Laboral) |   |
 | 10 | Salud mental | [SaludMental](https://mad.convoca.la/tag/SaludMental) |
 | 10 | Show | [show](https://mad.convoca.la/tag/show) |
 | 10 | [XR](https://mad.convoca.la/tag/XR) |   |
 | 9 | [Anarcosindicalismo](https://mad.convoca.la/tag/Anarcosindicalismo) |   |
-| 9 | Anarquista | [anarquista](https://mad.convoca.la/tag/anarquista) |
 | 9 | Antigordofobia | [Antigordofobia](https://mad.convoca.la/tag/Antigordofobia)<br/>[BlokeGorde](https://mad.convoca.la/tag/BlokeGorde)<br/>[BlokeGrode](https://mad.convoca.la/tag/BlokeGrode)<br/>[Gordofobia](https://mad.convoca.la/tag/Gordofobia) |
 | 9 | CA-AITCNT AIT | [CNT AIT Madrid](https://mad.convoca.la/tag/CNT%20AIT%20Madrid)<br/>[ait](https://mad.convoca.la/tag/ait) |
 | 9 | [Evento Solidario](https://mad.convoca.la/tag/Evento%20Solidario) |   |
@@ -391,7 +389,6 @@
 | 2 | [AlKarama](https://mad.convoca.la/tag/AlKarama) |   |
 | 2 | [Aluche](https://mad.convoca.la/tag/Aluche) |   |
 | 2 | [Amnistía](https://mad.convoca.la/tag/Amnist%C3%ADa) |   |
-| 2 | Anarquía | [anarquía](https://mad.convoca.la/tag/anarqu%C3%ADa) |
 | 2 | Antifa | [antifa](https://mad.convoca.la/tag/antifa) |
 | 2 | [Argentina](https://mad.convoca.la/tag/Argentina) |   |
 | 2 | Artesanía | [artesanía](https://mad.convoca.la/tag/artesan%C3%ADa) |
@@ -593,7 +590,6 @@
 | 1 | [BecasComedor](https://mad.convoca.la/tag/BecasComedor) |   |
 | 1 | [Becerril](https://mad.convoca.la/tag/Becerril) |   |
 | 1 | [BertaCáceres](https://mad.convoca.la/tag/BertaC%C3%A1ceres) |   |
-| 1 | [BienalAnarquistaMadrid](https://mad.convoca.la/tag/BienalAnarquistaMadrid) |   |
 | 1 | [BienvenidxsRefugiadxs](https://mad.convoca.la/tag/BienvenidxsRefugiadxs) |   |
 | 1 | [Biodiversidad](https://mad.convoca.la/tag/Biodiversidad) |   |
 | 1 | [BlackLivesMatter](https://mad.convoca.la/tag/BlackLivesMatter) |   |
