@@ -60,6 +60,7 @@
 | 33 | Presentación | [#presentación](https://mad.convoca.la/tag/%23presentaci%C3%B3n)<br/>[Presentación](https://mad.convoca.la/tag/Presentaci%C3%B3n) |
 | 32 | [Comida](https://mad.convoca.la/tag/Comida) |   |
 | 32 | Comida vegana | [Comida vegana](https://mad.convoca.la/tag/Comida%20vegana)<br/>[Comida vegetariana](https://mad.convoca.la/tag/Comida%20vegetariana)<br/>[cocinavegana](https://mad.convoca.la/tag/cocinavegana)<br/>[comidavegana](https://mad.convoca.la/tag/comidavegana)<br/>[tallercocinavegana](https://mad.convoca.la/tag/tallercocinavegana) <sup>(Taller, Veganismo)</sup> |
+| 32 | Jornada | [Jornada](https://mad.convoca.la/tag/Jornada)<br/>[Jornada y mesas redondas](https://mad.convoca.la/tag/Jornada%20y%20mesas%20redondas) <sup>(Mesa redonda)</sup><br/>[jornadas](https://mad.convoca.la/tag/jornadas) |
 | 31 | [Bienvenida](https://mad.convoca.la/tag/Bienvenida) |   |
 | 30 | Es la EKO | [#EKO](https://mad.convoca.la/tag/%23EKO)<br/>[@eki_escuela_kancaneo_impro @eko_carabanchel @garaldea_ecofeminista #polvoron #miseria #maraca #podrido #sangre #gilipollas #acab](https://mad.convoca.la/tag/%40eki_escuela_kancaneo_impro%20%40eko_carabanchel%20%40garaldea_ecofeminista%20%23polvoron%20%23miseria%20%23maraca%20%23podrido%20%23sangre%20%23gilipollas%20%23acab) <sup>(Acab, Feminismo, Gilipollas, Improvisación, Maraca, Miseria, Podrido, Polvoron, Sangre)</sup><br/>[ESLAEKO](https://mad.convoca.la/tag/ESLAEKO)<br/>[Eko](https://mad.convoca.la/tag/Eko) |
 | 30 | Micro abierto | [#microabierto](https://mad.convoca.la/tag/%23microabierto)<br/>[#microabierto #poesía #música #arte #teatro](https://mad.convoca.la/tag/%23microabierto%20%23poes%C3%ADa%20%23m%C3%BAsica%20%23arte%20%23teatro) <sup>(Arte, Música, Poesía, Teatro)</sup><br/>[MicroAbierto](https://mad.convoca.la/tag/MicroAbierto)<br/>[Showcase y micro abierto](https://mad.convoca.la/tag/Showcase%20y%20micro%20abierto) <sup>(Showcase)</sup> |
@@ -70,7 +71,7 @@
 | 26 | [Relajacion](https://mad.convoca.la/tag/Relajacion) |   |
 | 26 | [Respiracion](https://mad.convoca.la/tag/Respiracion) |   |
 | 26 | Sindicato de inquilinas | [SindicatoDeInquilinas](https://mad.convoca.la/tag/SindicatoDeInquilinas) |
-| 24 | Mesa redonda | [Jornada y mesas redondas](https://mad.convoca.la/tag/Jornada%20y%20mesas%20redondas)<br/>[mesa redonda](https://mad.convoca.la/tag/mesa%20redonda) |
+| 24 | Mesa redonda | [Jornada y mesas redondas](https://mad.convoca.la/tag/Jornada%20y%20mesas%20redondas) <sup>(Jornada)</sup><br/>[mesa redonda](https://mad.convoca.la/tag/mesa%20redonda) |
 | 24 | No a la tala | [#NoALaTala](https://mad.convoca.la/tag/%23NoALaTala)<br/>[NOalaTala](https://mad.convoca.la/tag/NOalaTala) |
 | 23 | [Ariskas](https://mad.convoca.la/tag/Ariskas) |   |
 | 23 | [Marxismo](https://mad.convoca.la/tag/Marxismo) |   |
@@ -95,7 +96,6 @@
 | 18 | Autodefensa | [AutoDefensa](https://mad.convoca.la/tag/AutoDefensa) |
 | 18 | Soberanía tecnológica | [SoberaniaTecnologica](https://mad.convoca.la/tag/SoberaniaTecnologica) |
 | 17 | [0day](https://mad.convoca.la/tag/0day) |   |
-| 17 | [Jornada](https://mad.convoca.la/tag/Jornada) |   |
 | 17 | [Juegos de mesa](https://mad.convoca.la/tag/Juegos%20de%20mesa) |   |
 | 17 | Memoria histórica | [Memoria histórica](https://mad.convoca.la/tag/Memoria%20hist%C3%B3rica)<br/>[MemoriaHistórica](https://mad.convoca.la/tag/MemoriaHist%C3%B3rica) |
 | 16 | Aniversario 15M | [#12años15M](https://mad.convoca.la/tag/%2312a%C3%B1os15M)<br/>[#13años15M](https://mad.convoca.la/tag/%2313a%C3%B1os15M)<br/>[#15años15M](https://mad.convoca.la/tag/%2315a%C3%B1os15M)<br/>[12años15M](https://mad.convoca.la/tag/12a%C3%B1os15M) |
@@ -139,7 +139,6 @@
 | 11 | [Filosofía](https://mad.convoca.la/tag/Filosof%C3%ADa) |   |
 | 11 | [Fotografia](https://mad.convoca.la/tag/Fotografia) |   |
 | 11 | IA | [IA](https://mad.convoca.la/tag/IA)<br/>[inteligencia artificial](https://mad.convoca.la/tag/inteligencia%20artificial)<br/>[inteligencia_artificial](https://mad.convoca.la/tag/inteligencia_artificial) |
-| 11 | Jornadas | [jornadas](https://mad.convoca.la/tag/jornadas) |
 | 11 | Lavapiés | [#Lavapiés](https://mad.convoca.la/tag/%23Lavapi%C3%A9s)<br/>[Lavapiés](https://mad.convoca.la/tag/Lavapi%C3%A9s) |
 | 11 | Ocio | [ocio](https://mad.convoca.la/tag/ocio) |
 | 11 | [Protesta](https://mad.convoca.la/tag/Protesta) |   |

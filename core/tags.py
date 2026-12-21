@@ -714,6 +714,11 @@ TAGS = create_data_tags(
         r"Jornada y mesas? redondas?",
     ),
     (
+        "Jornada",
+        r"Jornadas?",
+        r"Jornada y mesas? redondas?",
+    ),
+    (
         "Debate",
         r"debates?",
         r"Debater",
