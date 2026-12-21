@@ -656,7 +656,6 @@
 | 2 | 2023-06-24 | [MasacreMelilla](https://mad.convoca.la/tag/MasacreMelilla) |
 | 2 | 2024-02-08 | [Moratalaz](https://mad.convoca.la/tag/Moratalaz) |
 | 2 | 2024-09-21 | [MothersRebellion](https://mad.convoca.la/tag/MothersRebellion) |
-| 2 | 2024-09-20 | [Movilización](https://mad.convoca.la/tag/Movilizaci%C3%B3n) |
 | 2 | 2026-10-03 | [Movimiento Socialista](https://mad.convoca.la/tag/Movimiento%20Socialista) |
 | 2 | 2023-10-13 | [MovimientoAntirrepresivoDeMadrid](https://mad.convoca.la/tag/MovimientoAntirrepresivoDeMadrid) |
 | 2 | 2024-03-02 | [MovimientoFeministaMadrid](https://mad.convoca.la/tag/MovimientoFeministaMadrid) |
@@ -693,7 +692,6 @@
 | 2 | 2026-12-20 | [Regularización](https://mad.convoca.la/tag/Regularizaci%C3%B3n) |
 | 2 | 2026-02-28 | [Resistencia Mapuche](https://mad.convoca.la/tag/Resistencia%20Mapuche) |
 | 2 | 2025-11-30 | [Resolución de conflictos](https://mad.convoca.la/tag/Resoluci%C3%B3n%20de%20conflictos) |
-| 2 | 2026-12-21 | [Reunion](https://mad.convoca.la/tag/Reunion) |
 | 2 | 2024-06-16 | [Revindicación](https://mad.convoca.la/tag/Revindicaci%C3%B3n) |
 | 2 | 2026-10-03 | [Ropa](https://mad.convoca.la/tag/Ropa) |
 | 2 | 2023-11-05 | [Ruta teatralizada](https://mad.convoca.la/tag/Ruta%20teatralizada) |
@@ -766,7 +764,6 @@
 | 2 | 2026-10-23 | [solidaridad](https://mad.convoca.la/tag/solidaridad) |
 | 2 | 2026-02-13 | [teatro político](https://mad.convoca.la/tag/teatro%20pol%C3%ADtico) |
 | 2 | 2025-04-06 | [teatro-infantil](https://mad.convoca.la/tag/teatro-infantil) |
-| 2 | 2026-04-23 | [tragedia](https://mad.convoca.la/tag/tragedia) |
 | 2 | 2026-02-01 | [viajero](https://mad.convoca.la/tag/viajero) |
 | 2 | 2025-06-15 | [visuales](https://mad.convoca.la/tag/visuales) |
 | 1 | 2024-05-15 | [#13años15M](https://mad.convoca.la/tag/%2313a%C3%B1os15M) |
@@ -1146,6 +1143,7 @@
 | 1 | 2025-06-21 | [Mojitada](https://mad.convoca.la/tag/Mojitada) |
 | 1 | 2024-11-27 | [Mono](https://mad.convoca.la/tag/Mono) |
 | 1 | 2025-05-03 | [MostolesAntiFascista](https://mad.convoca.la/tag/MostolesAntiFascista) |
+| 1 | 2024-02-25 | [Movilización](https://mad.convoca.la/tag/Movilizaci%C3%B3n) |
 | 1 | 2025-11-22 | [Movimiento Obrero](https://mad.convoca.la/tag/Movimiento%20Obrero) |
 | 1 | 2025-11-22 | [Movimiento Sindical](https://mad.convoca.la/tag/Movimiento%20Sindical) |
 | 1 | 2025-11-22 | [Movimiento estudiantil](https://mad.convoca.la/tag/Movimiento%20estudiantil) |
