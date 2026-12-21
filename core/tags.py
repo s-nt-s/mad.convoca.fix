@@ -98,6 +98,8 @@ RM_TAG = ReTag(
     r"Iniciación",
     r"Actividad(es)?",
     r"Colectivo",
+    r"Participación",
+    r"Acción comunitaria",
     r"Madrid cultura",
     r"Madrid free",
     r"Madrid",
@@ -111,6 +113,7 @@ RM_TAG = ReTag(
     r"Audiovisual",
     r"Encuentro",
     r"Participación Comunitaria",
+    r"Gilipollas"
 
     # Lugares (esto ya sale en la dirección)
     r"Círculo de bellas artes",
@@ -282,7 +285,7 @@ TAGS = create_data_tags(
         r"magdalena",
     ),
     (
-        "CSOA la casika",
+        "CSOA la Casika",
         r"CSOA La Casika",
         r"La Casika",
     ),
@@ -330,7 +333,8 @@ TAGS = create_data_tags(
         r"Descoser",
         r"antif",
         r"Antifashion",
-        r"Reciclado textil"
+        r"Reciclado textil",
+        r"no moda",
     ),
     (
         "Cartelería",
@@ -369,9 +373,11 @@ TAGS = create_data_tags(
         r"Anti CIEs?",
     ),
     (
-        "Antirrepresivo",
-        "Anti r?represivo",
-        "Movimiento Anti r?represivo De Madrid",
+        "Antirrepresión",
+        r"Anti r?represivo",
+        r"Movimiento Anti r?represivo De Madrid",
+        r"Vermut? antirrepre",
+        r"antirrepre",
     ),
     (
         "Deporte",
@@ -384,6 +390,9 @@ TAGS = create_data_tags(
         r"Fútbol Femenino",
         r"Yoga",
         r"YogaPatio Yoga Auto-Cuidado",
+        r"Artes Marciales",
+        r"Gimnasia",
+        r"Tai-chi Zen",
     ),
     (
         "Antigordofobia",
@@ -414,10 +423,6 @@ TAGS = create_data_tags(
         "Mad Convócala",
         r"mad conv[óo]ca la",
         r"mad\.conv[óo]ca\.la",
-    ),
-    (
-        "Conversatorio",
-        "concersatorio",
     ),
     (
         "Batalla naval",
@@ -717,6 +722,9 @@ TAGS = create_data_tags(
         "Charla",
         r"Charlas?",
         r"Di[aá]logo",
+        r"Coloquio",
+        r"Conversatorio",
+        r"concersatorio",
     ),
     (
         "Conferencia",
