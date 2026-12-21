@@ -120,7 +120,8 @@ RM_TAG = ReTag(
     r"Encuentro",
     r"Encuentro Abierto",
     r"Evento Solidario",
-    r"punto de encuentro,"
+    r"punto de encuentro",
+    r"barrio",
 
     # Lugares (esto ya sale en la dirección)
     r"Círculo de bellas artes",
@@ -183,6 +184,9 @@ TAGS = create_data_tags(
     (
         "Formación",
         r"Autoformación",
+        r"Anarcademia",
+        r"FIRMACIÓN en Acción Directa No Violenta",
+        r"Formación en ADNV",
     ),
     (
         "Sin poli",
@@ -243,6 +247,7 @@ TAGS = create_data_tags(
         "Taller",
         r"taller(es)?",
         r"taller intensivo",
+        r"Cocina vegana"
         r"taller cocina vegana",
         r"Taller de cuerdas",
         r"Taller Web",
@@ -286,10 +291,11 @@ TAGS = create_data_tags(
         r"eko carabanchel",
     ),
     (
+        "Comida",
         "Comida vegana",
-        r"taller cocina vegana",
+        "Comida de traje",
+        "Comida popular",
         r"Comida vegetariana",
-        r"Cocina vegana"
     ),
     (
         "Micro abierto",
@@ -315,6 +321,7 @@ TAGS = create_data_tags(
         r"Libro anarquista",
         r"Anarcosindicalismo",
         r"Bienal Anarquista Madrid",
+        r"Anarcademia",
     ),
     (
         "CSOA la Casika",
@@ -323,8 +330,8 @@ TAGS = create_data_tags(
     ),
     (
         "Acción directa no violenta",
-        r"FIRMACI[Óo]N en Acción Directa No Violenta",
-        r"Formaci[óo]n en ADNV",
+        r"FIRMACIÓN en Acción Directa No Violenta",
+        r"Formación en ADNV",
         r"ADNV",
         r"acción directa",
     ),
@@ -393,6 +400,7 @@ TAGS = create_data_tags(
         r"Animales en Laboratorio",
         r"Vivisección",
         r"Industria Cárnica",
+        r"Antivivisección",
     ),
     (
         "Antirracismo",
@@ -413,6 +421,7 @@ TAGS = create_data_tags(
         r"Movimiento Anti r?represivo De Madrid",
         r"Vermut? antirrepre",
         r"antirrepre",
+        r"Hacer sindicalismo no es delito",
     ),
     (
         "Deporte",
@@ -795,6 +804,8 @@ TAGS = create_data_tags(
     (
         "Economía",
         r"Econom[ií]a( popular)?",
+        r"Economía Socialista Libertaria",
+        r"Econonía( social)?"
     ),
     (
         "Wallmapu",
@@ -906,10 +917,9 @@ TAGS = create_data_tags(
     "Diaspora Canaria en brega",
     "Apoyo acción",
     "Violencia machista",
-    "Hacer sindicalismo no es delito",
     "Haciendo Barrio",
     "Madrid contra la Lider",
-    "12 de octubre Nada que celebrar",
+    "12 de octubre nada que celebrar",
     "Amigos de la tierra",
     "Espacio seguro",
     "Ateneo libertario Carabanchel Latina",
@@ -925,8 +935,6 @@ TAGS = create_data_tags(
     "Derechos humanos y de la Tierra",
     "Salud mental",
     "Soberanía digital",
-    "Comida de traje",
-    "Comida popular",
     "Soberanía tecnológica",
     "Memoria histórica",
     "Escuela de las periferias",
