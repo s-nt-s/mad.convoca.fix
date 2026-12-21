@@ -3,7 +3,8 @@ from datetime import datetime
 from typing import Optional
 from urllib.error import HTTPError
 from urllib.parse import quote
-from core.model import Event, Place
+from core.model import Event, Place, Tag
+from core.util import safe_max
 import logging
 
 logger = logging.getLogger(__name__)
@@ -69,16 +70,11 @@ class Gancio:
                 raise
             logger.warning(f"Event[id={id}] not found")
 
-    def events(self):
-        data = {k: v for k, v in dict(
-            show_recurrent=self.__show_recurrent,
-            max=self.__max_items,
-            start=self.__start
-        ).items() if v is not None}
+    def __get_events(self, params: dict):
         events = self.__r.get(
             list,
             "/events",
-            data=data
+            data=params
         )
         data: list[Event] = []
         for e in events:
@@ -89,6 +85,14 @@ class Gancio:
                 ev = ev._replace(isRecurrent=False)
             data.append(ev)
         return tuple(data)
+
+    def events(self):
+        data = {k: v for k, v in dict(
+            show_recurrent=self.__show_recurrent,
+            max=self.__max_items,
+            start=self.__start
+        ).items() if v is not None}
+        return self.__get_events(data)
 
     def tags(self):
         tags: dict[str, int] = {}
@@ -106,6 +110,45 @@ class Gancio:
             key=lambda kv: (-kv[1], kv[0])
         ))
         return tags
+
+    def get_tags_info(self):
+        tags: dict[str, Tag] = {}
+        for e in self.events():
+            for t in e.tags:
+                tag = tags.get(t, Tag(
+                    tag=t,
+                    start_datetime=e.start_datetime,
+                    end_datetime=e.end_datetime,
+                    count=0,
+                ))
+                tag._replace(
+                    count=tag.count + 1,
+                    start_datetime=min(e.start_datetime, tag.start_datetime),
+                    end_datetime=safe_max(e.end_datetime, tag.end_datetime)
+                )
+                tags[t] = tag
+        tags = dict(sorted(
+            tags.items(),
+            key=lambda kv: (-kv[1].count, kv[0])
+        ))
+        return tags
+
+    def last_use(self, tag: str):
+        data = dict(
+            show_recurrent=self.__show_recurrent,
+            max=self.__max_items,
+            start=self.__start,
+            tags=tag
+        )
+        events = self.__get_events(data)
+        if len(events) == 0:
+            return None
+        max_date = None
+        for e in events:
+            dt = e.get_start_date()
+            if max_date is None or max_date < dt:
+                max_date = dt
+        return max_date
 
     def delete_tag(self, tag: str):
         try:

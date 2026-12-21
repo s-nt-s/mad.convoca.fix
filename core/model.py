@@ -1,6 +1,6 @@
 from typing import NamedTuple, Optional
-from core.util import simplify, build
-import re
+from core.util import build
+from datetime import datetime
 
 
 class Place(NamedTuple):
@@ -41,11 +41,16 @@ class Event(NamedTuple):
             obj['isRecurrent'] = True
         return build(cls, obj)
 
-    def get_plain_tags(self):
-        tags: list[str] = []
-        for t in self.tags:
-            for x in re.split(r"\s+#\s*", t):
-                x = simplify(x.lstrip("#"))
-                if x and x not in tags:
-                    tags.append(x)
-        return tuple(tags)
+    def get_start_date(self):
+        return datetime.fromtimestamp(self.start_datetime)
+
+
+class Tag(NamedTuple):
+    tag: str
+    count: int
+    start_datetime: int
+    end_datetime: Optional[int] = None
+    alias: tuple[str, ...] = tuple()
+
+    def get_start_date(self):
+        return datetime.fromtimestamp(self.start_datetime)

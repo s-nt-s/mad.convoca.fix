@@ -47,3 +47,11 @@ def simplify(s: str):
     }.items():
         s = s.replace(k, v)
     return s
+
+
+def safe_max(*args: int | None):
+    mx = None
+    for a in args:
+        if a is not None and (mx is None or mx < a):
+            mx = a
+    return mx
