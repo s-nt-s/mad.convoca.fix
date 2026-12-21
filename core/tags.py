@@ -245,10 +245,6 @@ TAGS = create_data_tags(
         r"Arranca La Farma",
     ),
     (
-        "Presentación libro",
-        r"Presentaci[oó]n( de)? Libro",
-    ),
-    (
         "Intercambio de libros",
         r"Intercambio de Libros",
     ),
@@ -677,6 +673,7 @@ TAGS = create_data_tags(
         r"Creaci[óo]n musical",
         r"Musica Cubana",
         r"Musica en directo",
+        r"Rap",
         r"Afrobeat",
         r"Cumbia",
         r"Salsa",
@@ -794,6 +791,19 @@ TAGS = create_data_tags(
         r"Teta fest",
         r"Aka fest",
     ),
+    (
+        "Anticapitalismo",
+        "capitalismo De Vigilancia"
+    ),
+    (
+        "Literatura",
+        "Encuentro del libro",
+        "Libro anarquista",
+        "Encuentro del Libro Comunista",
+        "Puestos de libros",
+        "Presentación libro",
+        r"Presentaci[oó]n( de)? Libro",
+    ),
     "Teatro de la tierra",
     "CSA La Piluka",
     "Despensa solidaria",
@@ -869,7 +879,6 @@ TAGS = create_data_tags(
     "Pasa calles",
     "Auto cuidados",
     "Fridays for future",
-    "Anticapitalismo",
     "No mixto",
     "Serigrafia",
     "CSA",
