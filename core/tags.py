@@ -132,6 +132,13 @@ RM_TAG = ReTag(
     r"Comunicados?",
     r"Convocatorias?",
     r"Dere",
+    r"nuev[oa]s?",
+    r"(nueva )?Iniciativa vecinal",
+    r"Luchas? social(es)?",
+    r"Luchas? local(es)?",
+    r"Luchas? Autónomas?",
+    r"planes",
+    r"Proyectos? colaborativos?",
 
     # Lugares (esto ya sale en la dirección)
     r"Círculo de bellas artes",
@@ -148,6 +155,11 @@ RM_TAG = ReTag(
     r"Canillejas",
     r"Fuenlabrada",
     r"Aluche",
+    r"San Blas",
+    r"Sierra Norte",
+    r"Retiro",
+    r"Latina",
+    r"Lavapies",
     r"Guadarrama",
     r"Galapagar",
     r"Bustarviejo",
@@ -157,6 +169,7 @@ RM_TAG = ReTag(
     r"Puerta del Sol",
     r"Hortaleza",
     r"La latina",
+    r"Pueblo Vallekas",
     r"Collado Villalba",
     r"Getafe",
     r"Moratalaz",
@@ -187,8 +200,9 @@ TAGS = create_data_tags(
     ),
     (
         "Improvisación",
-        "Impro",
-        "Eki escuela kancaneo impro",
+        r"Impro",
+        r"Eki escuela kancaneo impro",
+        r"Improvisación con Señas"
     ),
     (
         "BDS",
@@ -219,6 +233,10 @@ TAGS = create_data_tags(
         "Goteo",
     ),
     (
+        "Gentrificación",
+        r"Lavapiés al límite",
+    ),
+    (
         "Formación",
         r"Autoformación",
         r"Anarcademia",
@@ -226,6 +244,7 @@ TAGS = create_data_tags(
         r"Formación en ADNV",
         r"Escuela",
         r"Academia",
+        r"Webinar",
     ),
     (
         "Sin poli",
@@ -283,6 +302,7 @@ TAGS = create_data_tags(
         r"Huelga Indefinida",
         r"a la huelga",
         r"Voy A la Huel?ga",
+        r"Lo paramos todo",
     ),
     (
         "Taller",
@@ -422,6 +442,14 @@ TAGS = create_data_tags(
         r"menos lectivas",
         r"Marea Verde",
         r"Profesorado",
+        r"No Sin FP No Sin Prácticas",
+        r"No Sin Infantil",
+    ),
+    (
+        "Antifascista",
+        r"Antifascistos?",
+        r"Mostoles AntiFascista",
+        r"fascismo( fósil)?",
     ),
     (
         "Costura",
@@ -473,6 +501,7 @@ TAGS = create_data_tags(
         r"Otoño Anti r?racista",
         r"Anti CIEs?",
         r"CIE",
+        r"(Mame )?Mbaye",
     ),
     (
         "Antirrepresión",
@@ -485,6 +514,7 @@ TAGS = create_data_tags(
     (
         "Deporte",
         r"Capoeira",
+        r"Skate",
         r"Boxeo",
         r"Preparaci[oó]n F[ií]sica",
         r"Entrenamiento",
@@ -498,7 +528,12 @@ TAGS = create_data_tags(
         r"YogaPatio Yoga Auto-Cuidado",
         r"Artes Marciales",
         r"Gimnasia",
-        r"Tai-chi Zen",
+        r"Tai-chi( Zen)?",
+        r"Petanca",
+    ),
+    (
+        "Picnic",
+        "Picnic urbano",
     ),
     (
         "Antigordofobia",
@@ -568,6 +603,7 @@ TAGS = create_data_tags(
         "free palestine",
         "Film lab Palestine",
         "Palestine Cinema Days",
+        "Paremos El Genocidio",
     ),
     (
         "Poesía",
@@ -584,6 +620,12 @@ TAGS = create_data_tags(
         r"Actividad Infantil",
         r"teatro infantil",
         r"Escuelita",
+        "Infancia y juventud",
+    ),
+    (
+        "Juventud",
+        "Jóvenes",
+        "Infancia y juventud",
     ),
     (
         "Queer",
@@ -593,7 +635,8 @@ TAGS = create_data_tags(
         "Teatro",
         r"teatro infantil",
         r"Teatro político",
-        r"Micro teatro"
+        r"Micro teatro",
+        r"Teatro sagrado",
     ),
     (
         "Aniversario 15M",
@@ -666,6 +709,7 @@ TAGS = create_data_tags(
         r"Transfeminista",
         r"Garaldea ecofeminista",
         r"Femen",
+        r"Ni Una Menos",
     ),
     (
         "Repair café",
@@ -744,6 +788,11 @@ TAGS = create_data_tags(
         r"FIn al comercio de armas",
     ),
     (
+        "Comedia",
+        "Humor",
+        "Stand up",
+    ),
+    (
         "Guerra civil",
         r"Guerra civil española",
     ),
@@ -776,6 +825,8 @@ TAGS = create_data_tags(
         r"Prorroga Alquiler",
         r"Alquiler seguro",
         r"Desahucio",
+        r"Ley del Suelo",
+        r"Madrid contra la Lider",
     ),
     (
         "Prisión",
@@ -815,10 +866,12 @@ TAGS = create_data_tags(
         r"Regularizaci[oó]n Ya",
         r"ILP Regularizaci[óo]n",
         r"Bienvenidxs Refugiadxs",
+        r"No Borders",
     ),
     (
         "Música",
         r"Blues",
+        r"Jazz",
         r"M[úuù]sica( (Social|Politica))?",
         r"Conciertos?",
         r"conci",
@@ -826,6 +879,7 @@ TAGS = create_data_tags(
         r"Musica Cubana",
         r"Musica en directo",
         r"Rap",
+        r"Trap",
         r"Afrobeat",
         r"Cumbia",
         r"Salsa",
@@ -842,6 +896,8 @@ TAGS = create_data_tags(
         r"Swing",
         r"Swing De Barrio",
         r"swing madrid",
+        r"Perreo",
+        r"Si no puedo bailar no es mi revolución",
     ),
     (
         "Lesbianas",
@@ -938,6 +994,7 @@ TAGS = create_data_tags(
         r"Fedifiesta",
         r"Block Party",
         r"Fuestas?",
+        r"Revindicación festiva",
     ),
     (
         "flinta",
@@ -1018,6 +1075,11 @@ TAGS = create_data_tags(
         "Asamblea Autista",
         "Soy Autista"
     ),
+    (
+        "Hacking",
+        "Hack",
+        "Hacker wars",
+    ),
     "Bicicrítica",
     "Bicicletada",
     "Teatro de la tierra",
@@ -1040,7 +1102,6 @@ TAGS = create_data_tags(
     "Apoyo acción",
     "Violencia machista",
     "Haciendo Barrio",
-    "Madrid contra la Lider",
     "12 de octubre nada que celebrar",
     "Amigos de la tierra",
     "Espacio seguro",
@@ -1081,7 +1142,6 @@ TAGS = create_data_tags(
     "No más recortes",
     "Recupera el espacio público",
     "Trabajadoras sexuales",
-    "Lavapiés al límite",
     "Metro sí pero no así",
     "La brujula",
     "Auto cuidados",

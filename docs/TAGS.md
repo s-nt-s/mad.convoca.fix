@@ -16,13 +16,13 @@
 | 152 | 2026-12-31 | [Manifestación](https://mad.convoca.la/tag/Manifestaci%C3%B3n) |
 | 128 | 2027-03-09 | [LaVillana](https://mad.convoca.la/tag/LaVillana) |
 | 127 | 2026-12-06 | [CSOLaRosa](https://mad.convoca.la/tag/CSOLaRosa) |
-| 118 | 2026-12-12 | [Palestina](https://mad.convoca.la/tag/Palestina) |
+| 119 | 2026-12-12 | [Palestina](https://mad.convoca.la/tag/Palestina) |
 | 114 | 2026-12-31 | [Ecologismo](https://mad.convoca.la/tag/Ecologismo) |
 | 105 | 2025-11-27 | [Festival](https://mad.convoca.la/tag/Festival) |
 | 100 | 2026-06-28 | [PAH Vallekas](https://mad.convoca.la/tag/PAH%20Vallekas) |
 | 96 | 2026-08-22 | [Yoga](https://mad.convoca.la/tag/Yoga) |
 | 93 | 2026-02-25 | [AsesoríaAbierta](https://mad.convoca.la/tag/Asesor%C3%ADaAbierta) |
-| 92 | 2026-12-17 | [Concentración](https://mad.convoca.la/tag/Concentraci%C3%B3n) |
+| 93 | 2026-12-17 | [Concentración](https://mad.convoca.la/tag/Concentraci%C3%B3n) |
 | 90 | 2026-12-11 | [Cineforum](https://mad.convoca.la/tag/Cineforum) |
 | 88 | 2026-04-11 | [MusicaSocial](https://mad.convoca.la/tag/MusicaSocial) |
 | 87 | 2026-11-13 | [Charla](https://mad.convoca.la/tag/Charla) |
@@ -1159,7 +1159,6 @@
 | 1 | 2024-11-24 | [NOaLasLuces](https://mad.convoca.la/tag/NOaLasLuces) |
 | 1 | 2025-10-26 | [NOalCrematorio](https://mad.convoca.la/tag/NOalCrematorio) |
 | 1 | 2024-11-24 | [NOalDespilfarroDestructivo](https://mad.convoca.la/tag/NOalDespilfarroDestructivo) |
-| 1 | 2023-11-16 | [NOenNuestroNombre](https://mad.convoca.la/tag/NOenNuestroNombre) |
 | 1 | 2023-06-12 | [NiUnaMenos](https://mad.convoca.la/tag/NiUnaMenos) |
 | 1 | 2026-06-09 | [Nicaragua](https://mad.convoca.la/tag/Nicaragua) |
 | 1 | 2026-05-21 | [No a la Pivatizaciòn](https://mad.convoca.la/tag/No%20a%20la%20Pivatizaci%C3%B2n) |
@@ -1212,7 +1211,6 @@
 | 1 | 2026-09-27 | [Profesorado](https://mad.convoca.la/tag/Profesorado) |
 | 1 | 2026-04-12 | [ProrrogaAlquiler](https://mad.convoca.la/tag/ProrrogaAlquiler) |
 | 1 | 2026-02-25 | [Prosperidad](https://mad.convoca.la/tag/Prosperidad) |
-| 1 | 2025-05-09 | [Protesta ciudadana](https://mad.convoca.la/tag/Protesta%20ciudadana) |
 | 1 | 2026-02-28 | [Pueblo-Nación Mapouche](https://mad.convoca.la/tag/Pueblo-Naci%C3%B3n%20Mapouche) |
 | 1 | 2024-06-01 | [PuebloVallekas](https://mad.convoca.la/tag/PuebloVallekas) |
 | 1 | 2025-07-20 | [Puente de Vallecas](https://mad.convoca.la/tag/Puente%20de%20Vallecas) |
