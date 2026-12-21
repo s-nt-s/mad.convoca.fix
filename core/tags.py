@@ -109,6 +109,8 @@ RM_TAG = ReTag(
     r"Renovación",
     r"Rodajes?",
     r"Audiovisual",
+    r"Encuentro",
+    r"Participación Comunitaria",
 
     # Lugares (esto ya sale en la dirección)
     r"Círculo de bellas artes",
@@ -145,6 +147,7 @@ TAGS = create_data_tags(
     (
         "Improvisación",
         "Impro",
+        "Eki escuela kancaneo impro",
     ),
     (
         "Recaudación",
@@ -322,12 +325,12 @@ TAGS = create_data_tags(
     ),
     (
         "Costura",
-        "Antifashion",
-        "coser",
-        "costura",
-        "Descoser",
-        "antif",
-        "Antifashion"
+        r"Antifashion",
+        r"coser",
+        r"Descoser",
+        r"antif",
+        r"Antifashion",
+        r"Reciclado textil"
     ),
     (
         "Cartelería",
@@ -529,6 +532,7 @@ TAGS = create_data_tags(
         r"Sin Nosotras No Se Mueve El Mundo",
         r"NO recortes En Madrid en Igualdad",
         r"Transfeminista",
+        r"Garaldea ecofeminista",
     ),
     (
         "Repair café",
@@ -541,7 +545,6 @@ TAGS = create_data_tags(
     (
         "Veganismo",
         r"Go Vegan",
-        r"comida vegana",
         r"Vegano?",
         r"aprende veganismo",
         r"taller cocina vegana",
@@ -675,6 +678,8 @@ TAGS = create_data_tags(
         r"Afrobeat",
         r"Cumbia",
         r"Salsa",
+        r"JAM",
+        r"JAMLLECAS",
     ),
     (
         "Baile",
@@ -809,8 +814,8 @@ TAGS = create_data_tags(
     "CSA La Piluka",
     "Despensa solidaria",
     "GNU",
-    "Auto defensa",
-    "Auto gestion",
+    "Autodefensa",
+    "Autogestion",
     "Orgullo vallekano",
     "Orgullo critico",
     "La uni en la calle",
