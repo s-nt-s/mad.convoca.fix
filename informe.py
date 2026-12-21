@@ -62,7 +62,7 @@ with open("docs/FIX_TAGS.md", "w") as f:
                 td.append(tag_link(o))
                 nw = news.get(o).difference({t, })
                 if nw:
-                    td[-1] = td[-1] + f"<small>({' - '.join(sorted(nw))})</small>"
+                    td[-1] = td[-1] + f" <sup>({', '.join(sorted(nw))})</sup>"
             row.append("<br/>".join(td))
         else:
             row.append(tag_link(t))
