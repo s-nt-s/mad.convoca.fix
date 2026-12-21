@@ -247,6 +247,11 @@ TAGS = create_data_tags(
         r"Webinar",
     ),
     (
+        "Mapuche",
+        r"Resistencia Mapuche",
+        r"Pueblo Nación Mapo?uche"
+    ),
+    (
         "Sin poli",
         "(Red )?Sin poli",
     ),

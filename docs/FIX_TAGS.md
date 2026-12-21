@@ -1,4 +1,4 @@
-2026-12-21
+2026-12-22
 
 | # | Tag | Sustituye | 
 |--:|:----|-----------|
@@ -278,6 +278,7 @@
 | 4 | Libertario | [libertario](https://mad.convoca.la/tag/libertario) |
 | 4 | Livecoding | [livecoding](https://mad.convoca.la/tag/livecoding) |
 | 4 | Makers | [makers](https://mad.convoca.la/tag/makers) |
+| 4 | Mapuche | [Mapuche](https://mad.convoca.la/tag/Mapuche)<br/>[Pueblo-Nación Mapouche](https://mad.convoca.la/tag/Pueblo-Naci%C3%B3n%20Mapouche)<br/>[Resistencia Mapuche](https://mad.convoca.la/tag/Resistencia%20Mapuche) |
 | 4 | Organización | [organización](https://mad.convoca.la/tag/organizaci%C3%B3n) |
 | 4 | [Paz](https://mad.convoca.la/tag/Paz) |   |
 | 4 | Psiquiatría | [Antipsiquiatría](https://mad.convoca.la/tag/Antipsiquiatr%C3%ADa)<br/>[psiquiatría](https://mad.convoca.la/tag/psiquiatr%C3%ADa) |
@@ -445,7 +446,6 @@
 | 2 | [Recital](https://mad.convoca.la/tag/Recital) |   |
 | 2 | Recupera el espacio público | [RecuperaElEspacioPúblico](https://mad.convoca.la/tag/RecuperaElEspacioP%C3%BAblico) |
 | 2 | Reflexión | [reflexión](https://mad.convoca.la/tag/reflexi%C3%B3n) |
-| 2 | [Resistencia Mapuche](https://mad.convoca.la/tag/Resistencia%20Mapuche) |   |
 | 2 | [Revindicación](https://mad.convoca.la/tag/Revindicaci%C3%B3n) |   |
 | 2 | [Ropa](https://mad.convoca.la/tag/Ropa) |   |
 | 2 | [Ruta teatralizada](https://mad.convoca.la/tag/Ruta%20teatralizada) |   |
@@ -755,7 +755,6 @@
 | 1 | Manual | [manual](https://mad.convoca.la/tag/manual) |
 | 1 | [Manzanares](https://mad.convoca.la/tag/Manzanares) |   |
 | 1 | [Mapeo](https://mad.convoca.la/tag/Mapeo) |   |
-| 1 | [Mapuche](https://mad.convoca.la/tag/Mapuche) |   |
 | 1 | Maraca | [@eki_escuela_kancaneo_impro @eko_carabanchel @garaldea_ecofeminista #polvoron #miseria #maraca #podrido #sangre #gilipollas #acab](https://mad.convoca.la/tag/%40eki_escuela_kancaneo_impro%20%40eko_carabanchel%20%40garaldea_ecofeminista%20%23polvoron%20%23miseria%20%23maraca%20%23podrido%20%23sangre%20%23gilipollas%20%23acab) <sup>(Acab, Es la EKO, Feminismo, Improvisación, Miseria, Podrido, Polvoron, Sangre)</sup> |
 | 1 | [MarianoSeQueda](https://mad.convoca.la/tag/MarianoSeQueda) |   |
 | 1 | [María Salgado](https://mad.convoca.la/tag/Mar%C3%ADa%20Salgado) |   |
@@ -850,7 +849,6 @@
 | 1 | Proxmox | [proxmox](https://mad.convoca.la/tag/proxmox) |
 | 1 | Proyecto obrador | [proyecto obrador](https://mad.convoca.la/tag/proyecto%20obrador) |
 | 1 | Psicosocial | [psicosocial](https://mad.convoca.la/tag/psicosocial) |
-| 1 | [Pueblo-Nación Mapouche](https://mad.convoca.la/tag/Pueblo-Naci%C3%B3n%20Mapouche) |   |
 | 1 | Punto Feminista Atalaya | [PuntoFeministaAtalaya](https://mad.convoca.la/tag/PuntoFeministaAtalaya) |
 | 1 | [Puntos de recogida](https://mad.convoca.la/tag/Puntos%20de%20recogida) |   |
 | 1 | Putomikel | [putomikel](https://mad.convoca.la/tag/putomikel) |
