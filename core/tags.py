@@ -5,6 +5,7 @@ re_sp = re.compile(r"\s+")
 
 
 def mkReTag(*args: str):
+    sp_like = r"[\s,:\.\-_]*"
     arr: list[str] = []
     for a in map(str.strip, args):
         if a:
@@ -17,8 +18,8 @@ def mkReTag(*args: str):
                 r"[uúù]",
             ):
                 a = re.sub(rf"(?<!\[)(?![^\[]*\]){x}", x, a)
-            arr.append(r"[\-\s_]*".join(a.split()))
-    r = r"^[\s,]*(" + "|".join(arr) + r")[\s,]*$"
+            arr.append(sp_like.join(a.split()))
+    r = r"^"+sp_like+"(" + "|".join(arr) + r")"+sp_like+"$"
     return re.compile(r, flags=re.I)
 
 
