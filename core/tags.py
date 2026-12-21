@@ -105,6 +105,8 @@ RM_TAG = ReTag(
     r"Transformación social",
     r"creatividad",
     r"Experimental",
+    r"Renovación",
+    r"Rodajes?"
 
     # Lugares (esto ya sale en la dirección)
     r"Círculo de bellas artes",
