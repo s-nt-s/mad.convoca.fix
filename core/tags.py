@@ -113,7 +113,9 @@ RM_TAG = ReTag(
     r"Audiovisual",
     r"Encuentro",
     r"Participación Comunitaria",
-    r"Gilipollas"
+    r"Gilipollas",
+    r"Haciendo Barrio",
+    r"Vecinas",
 
     # Lugares (esto ya sale en la dirección)
     r"Círculo de bellas artes",
@@ -309,6 +311,7 @@ TAGS = create_data_tags(
     (
         "CSOA La Ferroviaria",
         r"La Ferroviaria",
+        r"La Ferro",
     ),
     (
         "Sanidad pública",
