@@ -154,6 +154,7 @@ RM_TAG = ReTag(
     r"España",
     r"Canillejas",
     r"Fuenlabrada",
+    r"Somosierra",
     r"Aluche",
     r"San Blas",
     r"Sierra Norte",
@@ -205,6 +206,11 @@ TAGS = create_data_tags(
         r"Improvisación con Señas"
     ),
     (
+        "Perú",
+        r"Colectivo Peruanxs",
+        r"SOS PERU",
+    ),
+    (
         "BDS",
         r"BDS Madrid"
     ),
@@ -249,7 +255,8 @@ TAGS = create_data_tags(
     (
         "Mapuche",
         r"Resistencia Mapuche",
-        r"Pueblo Nación Mapo?uche"
+        r"Pueblo Nación Mapo?uche",
+        r"Trawunche( Madrid)?",
     ),
     (
         "Sin poli",
@@ -849,8 +856,10 @@ TAGS = create_data_tags(
         r"Actividad Solidaria",
     ),
     (
-        "Ley trans",
-        "Habra Ley Trans",
+        "Trans",
+        r"Ley trans",
+        r"Habra Ley Trans",
+        r"Trans en lucha"
     ),
     (
         "Pensiones",
@@ -903,6 +912,7 @@ TAGS = create_data_tags(
         r"swing madrid",
         r"Perreo",
         r"Si no puedo bailar no es mi revolución",
+        r"twerk(ing)?",
     ),
     (
         "Lesbianas",
