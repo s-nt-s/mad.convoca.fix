@@ -145,7 +145,10 @@ RM_TAG = ReTag(
     r"Tetuán",
     r"Móstoles",
     r"Vicálvaro",
-    r"Carabanchel"
+    r"Carabanchel",
+    r"Puente de Vallecas",
+    r"Prosperidad",
+    r"arg",
 )
 
 TAGS = create_data_tags(
@@ -355,6 +358,7 @@ TAGS = create_data_tags(
         r"Plataforma De Vallekas Por La Educaci[oó]n P[uú]blica",
         r"menos lectivas",
         r"Marea Verde",
+        r"Profesorado",
     ),
     (
         "Costura",
@@ -365,6 +369,7 @@ TAGS = create_data_tags(
         r"Antifashion",
         r"Reciclado textil",
         r"no moda",
+        r"Arreglos",
     ),
     (
         "Cartelería",
@@ -445,10 +450,14 @@ TAGS = create_data_tags(
     ),
     (
         "Arte",
-        "Encuentros artísticos",
-        r"Arte por el Clima",
-        r"Arte emergente",
-        r"Arte Contemporáneo",
+        r"Encuentros artísticos",
+        r"Artes?",
+        r"Artes? por el Clima",
+        r"Artes? emergente",
+        r"Artes? Contemporáneo",
+        r"Artes? Contemporeneo",
+        r"Artes? Comunitaria",
+        r"Artes? graficas",
     ),
     (
         "Fanzine",
