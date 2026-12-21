@@ -4,7 +4,7 @@ from typing import Optional
 from urllib.error import HTTPError
 from urllib.parse import quote
 from core.model import Event, Place, Tag
-from core.util import safe_max
+from core.util import safe_max, safe_min
 import logging
 
 logger = logging.getLogger(__name__)
@@ -123,12 +123,19 @@ class Gancio:
                     end_datetime=e.end_datetime,
                     count=0,
                 ))
-                tag._replace(
+                tag = tag._replace(
                     count=tag.count + 1,
-                    start_datetime=min(e.start_datetime, tag.start_datetime),
+                    start_datetime=safe_min(
+                        e.start_datetime,
+                        tag.start_datetime,
+                        e.end_datetime,
+                        tag.end_datetime,
+                    ),
                     end_datetime=safe_max(
                         e.end_datetime,
-                        tag.end_datetime
+                        tag.end_datetime,
+                        e.start_datetime,
+                        tag.start_datetime
                     )
                 )
                 tags[t] = tag
