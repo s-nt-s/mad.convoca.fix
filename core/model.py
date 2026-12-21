@@ -49,8 +49,11 @@ class Tag(NamedTuple):
     tag: str
     count: int
     start_datetime: int
-    end_datetime: Optional[int] = None
+    end_datetime: int = None
     alias: tuple[str, ...] = tuple()
 
     def get_start_date(self):
         return datetime.fromtimestamp(self.start_datetime)
+
+    def get_end_date(self):
+        return datetime.fromtimestamp(self.end_datetime)
