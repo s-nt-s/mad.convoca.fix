@@ -524,6 +524,10 @@ TAGS = create_data_tags(
         r"Hacer sindicalismo no es delito",
     ),
     (
+        "Trabajo sexual",
+        r"Trabajadoras sexuales",
+    ),
+    (
         "Deporte",
         r"Capoeira",
         r"Skate",
@@ -531,6 +535,7 @@ TAGS = create_data_tags(
         r"Preparaci[oó]n F[ií]sica",
         r"Entrenamiento",
         r"Deporte popular",
+        r"Ping pong",
         r"Baloncesto",
         r"Voleybol",
         r"Voleibol",
