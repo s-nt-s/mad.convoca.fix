@@ -26,7 +26,7 @@ class ReTag:
             flags=re.I
         )
         self.__search = re.compile(
-            r"\b"+sp_like+main_r+sp_like+"\b",
+            r"\b"+main_r+r"\b",
             flags=re.I
         )
 
