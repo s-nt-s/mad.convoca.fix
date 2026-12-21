@@ -131,10 +131,14 @@ RM_TAG = ReTag(
 
 TAGS = create_data_tags(
     (
-        "CNT-AIT"
-        r"ca ait",
+        "CA-AIT"
+        r"CNT AIT",
         r"ait",
         r"CNT AIT Madrid",
+    ),
+    (
+        "Improvisación",
+        "Impro",
     ),
     (
         "Recaudación",
@@ -321,6 +325,7 @@ TAGS = create_data_tags(
         "Antifashion",
         "coser",
         "costura",
+        "Descoser",
         "antif",
         "Antifashion"
     ),
@@ -507,6 +512,7 @@ TAGS = create_data_tags(
     ),
     (
         "Feminismo",
+        r"Feminista",
         r"Feminosmo",
         r"Feministas prospe",
         r"asamblea feminista agz",
@@ -607,6 +613,8 @@ TAGS = create_data_tags(
     ),
     (
         "Vivienda",
+        r"PAH",
+        r"PAH Vallekas",
         r"Vivienda es derecho",
         r"Organizaci[oó]n de Vivienda Tetuán",
         r"Sindicato Vivienda Carabanchel",
@@ -854,5 +862,7 @@ TAGS = create_data_tags(
     "Arte Contemporáneo",
     "VIH",
     "Sindicato de manteros",
-    "Punto Feminista Atalaya"
+    "Punto Feminista Atalaya",
+    "CNT",
+    "DJ Set",
 )
