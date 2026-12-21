@@ -842,9 +842,9 @@ TAGS = create_data_tags(
     ),
     (
         "Antipunitivismo",
-        r"Anticarcelarias"
+        r"Anticarcelarias",
         r"Prision(es)?",
-        r"Carcel(es)?"
+        r"Carcel(es)?",
     ),
     (
         "Hip hop",
