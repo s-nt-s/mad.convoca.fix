@@ -133,6 +133,7 @@
 | 11 | [Acampada](https://mad.convoca.la/tag/Acampada) |   |
 | 11 | Anticarcelarias | [AntiCarcelarias](https://mad.convoca.la/tag/AntiCarcelarias) |
 | 11 | [Autodefensa digital](https://mad.convoca.la/tag/Autodefensa%20digital) |   |
+| 11 | BDS | [BDS Madrid](https://mad.convoca.la/tag/BDS%20Madrid)<br/>[Bds](https://mad.convoca.la/tag/Bds) |
 | 11 | Batalla naval | [BatallaNavalVK](https://mad.convoca.la/tag/BatallaNavalVK)<br/>[CofradíaMarineraDeVallekas](https://mad.convoca.la/tag/Cofrad%C3%ADaMarineraDeVallekas)<br/>[VallekasPuertoDeMar](https://mad.convoca.la/tag/VallekasPuertoDeMar) |
 | 11 | [Bicicletada](https://mad.convoca.la/tag/Bicicletada) |   |
 | 11 | Centro social | [centro social](https://mad.convoca.la/tag/centro%20social) |
@@ -146,6 +147,7 @@
 | 11 | Puerto de Vallekas | [PuertoDeVallekas](https://mad.convoca.la/tag/PuertoDeVallekas) |
 | 11 | [Vetades](https://mad.convoca.la/tag/Vetades) |   |
 | 10 | Anticolonialismo | [AntiColonialismo](https://mad.convoca.la/tag/AntiColonialismo) |
+| 10 | CA-AIT | [#otoñolibertario #ca-ait](https://mad.convoca.la/tag/%23oto%C3%B1olibertario%20%23ca-ait) <sup>(Otoñolibertario)</sup><br/>[CNT AIT Madrid](https://mad.convoca.la/tag/CNT%20AIT%20Madrid)<br/>[ait](https://mad.convoca.la/tag/ait) |
 | 10 | CNT | [cnt](https://mad.convoca.la/tag/cnt) |
 | 10 | [Circo](https://mad.convoca.la/tag/Circo) |   |
 | 10 | [Decrecimiento](https://mad.convoca.la/tag/Decrecimiento) |   |
@@ -157,8 +159,6 @@
 | 10 | [XR](https://mad.convoca.la/tag/XR) |   |
 | 9 | [Anarcosindicalismo](https://mad.convoca.la/tag/Anarcosindicalismo) |   |
 | 9 | Antigordofobia | [Antigordofobia](https://mad.convoca.la/tag/Antigordofobia)<br/>[BlokeGorde](https://mad.convoca.la/tag/BlokeGorde)<br/>[BlokeGrode](https://mad.convoca.la/tag/BlokeGrode)<br/>[Gordofobia](https://mad.convoca.la/tag/Gordofobia) |
-| 9 | CA-AITCNT AIT | [CNT AIT Madrid](https://mad.convoca.la/tag/CNT%20AIT%20Madrid)<br/>[ait](https://mad.convoca.la/tag/ait) |
-| 9 | [Evento Solidario](https://mad.convoca.la/tag/Evento%20Solidario) |   |
 | 9 | [Mujeres](https://mad.convoca.la/tag/Mujeres) |   |
 | 9 | Pasa calles | [PasaCalles](https://mad.convoca.la/tag/PasaCalles) |
 | 9 | [Rifa](https://mad.convoca.la/tag/Rifa) |   |
@@ -166,7 +166,6 @@
 | 9 | Vallescénikas | [vallescénikas](https://mad.convoca.la/tag/vallesc%C3%A9nikas) |
 | 8 | Arte emergente | [ArteEmergente](https://mad.convoca.la/tag/ArteEmergente) |
 | 8 | Ateneo libertario Carabanchel Latina | [AteneoLibertarioCarabanchelLatina](https://mad.convoca.la/tag/AteneoLibertarioCarabanchelLatina) |
-| 8 | [BDS Madrid](https://mad.convoca.la/tag/BDS%20Madrid) |   |
 | 8 | [Desobediencia Civil](https://mad.convoca.la/tag/Desobediencia%20Civil) |   |
 | 8 | [Fediverso](https://mad.convoca.la/tag/Fediverso) |   |
 | 8 | [Juegos](https://mad.convoca.la/tag/Juegos) |   |
@@ -315,7 +314,6 @@
 | 3 | Ateneos | [ateneos](https://mad.convoca.la/tag/ateneos) |
 | 3 | [AutoEmpleo](https://mad.convoca.la/tag/AutoEmpleo) |   |
 | 3 | [Barrios](https://mad.convoca.la/tag/Barrios) |   |
-| 3 | [Bds](https://mad.convoca.la/tag/Bds) |   |
 | 3 | Cacerolada | [cacerolada](https://mad.convoca.la/tag/cacerolada) |
 | 3 | Canarias tiene un limite | [canariasseagota](https://mad.convoca.la/tag/canariasseagota)<br/>[canariastieneunlimite](https://mad.convoca.la/tag/canariastieneunlimite) |
 | 3 | [Certámen](https://mad.convoca.la/tag/Cert%C3%A1men) |   |
@@ -613,7 +611,6 @@
 | 1 | [CSO Vetades](https://mad.convoca.la/tag/CSO%20Vetades) |   |
 | 1 | [CSODISkordia](https://mad.convoca.la/tag/CSODISkordia) |   |
 | 1 | [CSOVetades](https://mad.convoca.la/tag/CSOVetades) |   |
-| 1 | Ca-ait | [#otoñolibertario #ca-ait](https://mad.convoca.la/tag/%23oto%C3%B1olibertario%20%23ca-ait) <sup>(Otoñolibertario)</sup> |
 | 1 | [Cadena Humana](https://mad.convoca.la/tag/Cadena%20Humana) |   |
 | 1 | [Cafe Berlin](https://mad.convoca.la/tag/Cafe%20Berlin) |   |
 | 1 | Café | [café](https://mad.convoca.la/tag/caf%C3%A9) |
@@ -952,7 +949,7 @@
 | 1 | Oprimidos | [oprimidos](https://mad.convoca.la/tag/oprimidos) |
 | 1 | Orgullo | [orgullo](https://mad.convoca.la/tag/orgullo) |
 | 1 | Otoño | [otoño](https://mad.convoca.la/tag/oto%C3%B1o) |
-| 1 | Otoñolibertario | [#otoñolibertario #ca-ait](https://mad.convoca.la/tag/%23oto%C3%B1olibertario%20%23ca-ait) <sup>(Ca-ait)</sup> |
+| 1 | Otoñolibertario | [#otoñolibertario #ca-ait](https://mad.convoca.la/tag/%23oto%C3%B1olibertario%20%23ca-ait) <sup>(CA-AIT)</sup> |
 | 1 | [OvershootDay](https://mad.convoca.la/tag/OvershootDay) |   |
 | 1 | [PCPE](https://mad.convoca.la/tag/PCPE) |   |
 | 1 | [PGP](https://mad.convoca.la/tag/PGP) |   |

@@ -117,6 +117,7 @@ RM_TAG = ReTag(
     r"Haciendo Barrio",
     r"Vecinas",
     r"Encuentro Abierto",
+    r"Evento Solidario",
 
     # Lugares (esto ya sale en la dirección)
     r"Círculo de bellas artes",
@@ -145,7 +146,7 @@ RM_TAG = ReTag(
 
 TAGS = create_data_tags(
     (
-        "CA-AIT"
+        "CA-AIT",
         r"CNT AIT",
         r"ait",
         r"CNT AIT Madrid",
@@ -154,6 +155,10 @@ TAGS = create_data_tags(
         "Improvisación",
         "Impro",
         "Eki escuela kancaneo impro",
+    ),
+    (
+        "BDS",
+        r"BDS Madrid"
     ),
     (
         "Recaudación",
