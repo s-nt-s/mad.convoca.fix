@@ -84,6 +84,7 @@ def create_data_tags(*args: tuple[str, ...] | str):
 
 RM_TAG = ReTag(
     # Poco significativas
+    r"Comunidad",
     r"Dinámicas",
     r"Contacto",
     r"Acto P[úu]blico",
@@ -159,6 +160,11 @@ TAGS = create_data_tags(
         "(Red )?Sin poli",
     ),
     (
+        "Navidad",
+        "Resistamos a la Navidad",
+        "Gala de Navidad",
+    ),
+    (
         "Online",
         r"Campaña Online",
     ),
@@ -225,11 +231,6 @@ TAGS = create_data_tags(
     (
         "Abrazo al agua",
         r"Abrazo Al Agua 12A",
-    ),
-    (
-        "Swing",
-        r"Swing De Barrio",
-        r"swing madrid",
     ),
     (
         "Rebelión o Extinción",
@@ -387,7 +388,8 @@ TAGS = create_data_tags(
         r"Deporte popular",
         r"Voleybol",
         r"Voleibol",
-        r"Rugby"
+        r"Rugby",
+        r"Fútbol Femenino",
     ),
     (
         "Antigordofobia",
@@ -676,14 +678,22 @@ TAGS = create_data_tags(
         r"Creaci[óo]n musical",
         r"Musica Cubana",
         r"Musica en directo",
-    ),
-    (
-        "Lesbianas",
-        "Lesbiana"
+        r"Afrobeat",
+        r"Cumbia",
+        r"Salsa",
     ),
     (
         "Baile",
         r"Baile( Social)?",
+        r"Cumbia",
+        r"Salsa",
+        r"Swing",
+        r"Swing De Barrio",
+        r"swing madrid",
+    ),
+    (
+        "Lesbianas",
+        "Lesbiana"
     ),
     (
         "Danza",
