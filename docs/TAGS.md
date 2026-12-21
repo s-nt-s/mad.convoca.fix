@@ -16,7 +16,7 @@
 | 152 | 2026-12-31 | [Manifestación](https://mad.convoca.la/tag/Manifestaci%C3%B3n) |
 | 128 | 2027-03-09 | [LaVillana](https://mad.convoca.la/tag/LaVillana) |
 | 127 | 2026-12-06 | [CSOLaRosa](https://mad.convoca.la/tag/CSOLaRosa) |
-| 117 | 2026-12-12 | [Palestina](https://mad.convoca.la/tag/Palestina) |
+| 118 | 2026-12-12 | [Palestina](https://mad.convoca.la/tag/Palestina) |
 | 114 | 2026-12-31 | [Ecologismo](https://mad.convoca.la/tag/Ecologismo) |
 | 105 | 2025-11-27 | [Festival](https://mad.convoca.la/tag/Festival) |
 | 100 | 2026-06-28 | [PAH Vallekas](https://mad.convoca.la/tag/PAH%20Vallekas) |

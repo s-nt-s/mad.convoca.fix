@@ -115,6 +115,7 @@ RM_TAG = ReTag(
     r"Renovación",
     r"Rodajes?",
     r"sierra",
+    r"Apo",
     r"Audiovisual",
     r"Participación Comunitaria",
     r"Gilipollas",
@@ -126,6 +127,11 @@ RM_TAG = ReTag(
     r"punto de encuentro",
     r"barrios?",
     r"benefico",
+    r"calles?",
+    r"compartir",
+    r"Comunicados?",
+    r"Convocatorias?",
+    r"Dere",
 
     # Lugares (esto ya sale en la dirección)
     r"Círculo de bellas artes",
@@ -138,7 +144,13 @@ RM_TAG = ReTag(
     r"Centro Cultural Usera",
 
     # Barrios (no hace falta porque aparece en la dirección)
+    r"España",
+    r"Canillejas",
     r"Aluche",
+    r"Bustarviejo",
+    r"Borromeo",
+    r"Alcalá de Henares",
+    r"Abrantes",
     r"Puerta del Sol",
     r"Hortaleza",
     r"La latina",
@@ -194,12 +206,19 @@ TAGS = create_data_tags(
         r"Santuarios? de animales",
     ),
     (
+        "Antifranquismo",
+        r"Anti?Franquista",
+        r"Campos de concentración de Franco",
+        r"Franco",
+    ),
+    (
         "Formación",
         r"Autoformación",
         r"Anarcademia",
         r"FIRMACIÓN en Acción Directa No Violenta",
         r"Formación en ADNV",
         r"Escuela",
+        r"Academia",
     ),
     (
         "Sin poli",
@@ -248,6 +267,7 @@ TAGS = create_data_tags(
         r"Proyección",
         r"Más cine",
         r"Film lab Palestine",
+        r"Antidocumental",
     ),
     (
         "Huelga",
@@ -261,15 +281,18 @@ TAGS = create_data_tags(
         "Taller",
         r"taller(es)?",
         r"taller intensivo",
-        r"Cocina vegana"
+        r"Cocina vegana",
         r"taller cocina vegana",
         r"Taller de cuerdas",
         r"Taller Web",
         r"Ciclo taller",
+        r"Entrenamiento actoral",
         r"Escuelita",
         r"Cicloatelier",
         r"Eskuelita okupa",
         r"Cocina",
+        r"Expressión Vocal",
+        r"Expresión corporal",
     ),
     (
         "Concurso",
@@ -404,6 +427,7 @@ TAGS = create_data_tags(
         r"no moda",
         r"Arreglos",
         r"Textil",
+        r"Bordar",
     ),
     (
         "Cartelería",
@@ -441,6 +465,7 @@ TAGS = create_data_tags(
         r"Asociaci[oó]n Ex Menas",
         r"Otoño Anti r?racista",
         r"Anti CIEs?",
+        r"CIE",
     ),
     (
         "Antirrepresión",
@@ -452,10 +477,12 @@ TAGS = create_data_tags(
     ),
     (
         "Deporte",
+        r"Capoeira",
         r"Boxeo",
         r"Preparaci[oó]n F[ií]sica",
         r"Entrenamiento",
         r"Deporte popular",
+        r"Baloncesto",
         r"Voleybol",
         r"Voleibol",
         r"Rugby",
@@ -484,6 +511,7 @@ TAGS = create_data_tags(
         r"Lucha Clim[aá]tica",
         r"activismo clim[aá]tico",
         r"Arte por el Clima",
+        r"COP",
     ),
     (
         "Arte",
@@ -608,7 +636,7 @@ TAGS = create_data_tags(
         r"Radio Comunitaria",
         r"radio enlace",
         r"radios libres",
-        r"[aÁ]gora Sol Radio",
+        r"Agora Sol( Radio)?",
     ),
     (
         "Feminismo",
@@ -649,6 +677,7 @@ TAGS = create_data_tags(
         r"Veguiterraneo",
         r"D[ii]eta vegetal",
         r"Transición Dieta Vegetal",
+        r"Cocina vegana",
     ),
     (
         "Derechos humanos",
@@ -742,7 +771,8 @@ TAGS = create_data_tags(
     ),
     (
         "Prisión",
-        "Prisiones",
+        r"Prisiones",
+        r"Carcel(es)?"
     ),
     (
         "Hip hop",
@@ -776,12 +806,14 @@ TAGS = create_data_tags(
         r"Regularizaci[oó]n( extraordinaria)?",
         r"Regularizaci[oó]n Ya",
         r"ILP Regularizaci[óo]n",
+        r"Bienvenidxs Refugiadxs",
     ),
     (
         "Música",
         r"Blues",
         r"M[úuù]sica( (Social|Politica))?",
         r"Conciertos?",
+        r"conci",
         r"Creaci[óo]n musical",
         r"Musica Cubana",
         r"Musica en directo",
@@ -805,12 +837,15 @@ TAGS = create_data_tags(
     ),
     (
         "Lesbianas",
-        "Lesbiana"
+        r"Lesbianas?",
+        r"Bloque Bollero",
+        r"Bolleras?",
     ),
     (
         "Danza",
         r"Danza Contempor[aá]nea",
         r"Danzas Tradicionales",
+        r"Breaking( dance)?",
     ),
     (
         "IA",
@@ -893,6 +928,7 @@ TAGS = create_data_tags(
         r"Fiesta Del Agua",
         r"Fiesta flinta",
         r"Fedifiesta",
+        r"Block Party",
     ),
     (
         "flinta",
@@ -963,6 +999,16 @@ TAGS = create_data_tags(
         "Gestión de conflictos",
         r"Resolución de conflictos",
     ),
+    (
+        "Memoria histórica",
+        "Asociación para la Recuperación de la Memoria Histórica",
+    ),
+    (
+        "Autismo",
+        "Autista",
+        "Asamblea Autista",
+        "Soy Autista"
+    ),
     "Bicicrítica",
     "Bicicletada",
     "Teatro de la tierra",
@@ -1003,7 +1049,6 @@ TAGS = create_data_tags(
     "Salud mental",
     "Soberanía digital",
     "Soberanía tecnológica",
-    "Memoria histórica",
     "Escuela de las periferias",
     "Aprendizaje colectivo",
     "Templo Afro",
@@ -1043,7 +1088,6 @@ TAGS = create_data_tags(
     "No sin primaria",
     "Olla común",
     "Casa árabe",
-    "Campos de concentración de Franco",
     "Madres protectoras",
     "Mantenla prendida",
     "Consumo responsable",
@@ -1066,4 +1110,5 @@ TAGS = create_data_tags(
     "Cicloatelier",
     "Carteo a presxs",
     "Autoempleo",
+    "Filosofía",
 )
