@@ -113,14 +113,14 @@ RM_TAG = ReTag(
     r"Renovación",
     r"Rodajes?",
     r"Audiovisual",
-    r"Encuentro",
     r"Participación Comunitaria",
     r"Gilipollas",
     r"Haciendo Barrio",
     r"Vecinas",
+    r"Encuentro",
     r"Encuentro Abierto",
     r"Evento Solidario",
-    r"Puerta del Sol",
+    r"punto de encuentro,"
 
     # Lugares (esto ya sale en la dirección)
     r"Círculo de bellas artes",
@@ -133,6 +133,7 @@ RM_TAG = ReTag(
     r"Centro Cultural Usera",
 
     # Barrios (no hace falta porque aparece en la dirección)
+    r"Puerta del Sol",
     r"La latina",
     r"Collado Villalba",
     r"Getafe",
@@ -175,6 +176,10 @@ TAGS = create_data_tags(
         "Santuario de animales",
         r"Santuarios?",
         r"Santuarios? de animales",
+    ),
+    (
+        "Formación",
+        r"Autoformación",
     ),
     (
         "Sin poli",
@@ -240,6 +245,7 @@ TAGS = create_data_tags(
         r"Taller Web",
         r"Ciclo taller",
         r"Escuelita",
+        r"Cicloatelier",
     ),
     (
         "CS La Brecha",
@@ -436,6 +442,13 @@ TAGS = create_data_tags(
         r"Lucha Clim[aá]tica",
         r"activismo clim[aá]tico",
         r"Arte por el Clima",
+    ),
+    (
+        "Arte",
+        "Encuentros artísticos",
+        r"Arte por el Clima",
+        r"Arte emergente",
+        r"Arte Contemporáneo",
     ),
     (
         "Fanzine",
@@ -783,7 +796,9 @@ TAGS = create_data_tags(
         "Acción de apoyo mutuo"
     ),
     (
-        "Canarias tiene un limite",
+        "Canarias",
+        r"Diaspora canaria en brega",
+        r"Canarias tiene un limite",
         r"canarias se agota",
     ),
     (
@@ -850,10 +865,11 @@ TAGS = create_data_tags(
     ),
     (
         "Bicicleta",
-        "Bicicletada",
-        "Bicicrítica",
-        "Bicis?",
-        "Bicifestación",
+        r"Bicicletada",
+        r"Bicicrítica",
+        r"Bicis?",
+        r"Bicifestación",
+        r"Cicloatelier",
     ),
     (
         "Manifestación",
@@ -878,7 +894,7 @@ TAGS = create_data_tags(
     "Eskuelita okupa",
     "Madrid no se vende",
     "Centros de datos",
-    "Diaspora canaria en brega",
+    "Diaspora Canaria en brega",
     "Apoyo acción",
     "Violencia machista",
     "Hacer sindicalismo no es delito",
@@ -900,7 +916,6 @@ TAGS = create_data_tags(
     "Derechos humanos y de la Tierra",
     "Salud mental",
     "Soberanía digital",
-    "Arte emergente",
     "Comida de traje",
     "Comida popular",
     "Soberanía tecnológica",
@@ -955,7 +970,6 @@ TAGS = create_data_tags(
     "Ficción",
     "Okupación",
     "CSOA La Enredadera",
-    "Arte Contemporáneo",
     "VIH",
     "Sindicato de manteros",
     "Punto Feminista Atalaya",
@@ -967,4 +981,6 @@ TAGS = create_data_tags(
     "Anticolonialismo",
     "Anarcosindicalismo",
     "Desobediencia civil",
+    "Centro social",
+    "Cicloatelier",
 )
