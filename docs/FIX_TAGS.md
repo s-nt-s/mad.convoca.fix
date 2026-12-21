@@ -172,6 +172,7 @@
 | 8 | Gentrificación | [#LavapiésAlLímite](https://mad.convoca.la/tag/%23Lavapi%C3%A9sAlL%C3%ADmite)<br/>[Gentrificación](https://mad.convoca.la/tag/Gentrificaci%C3%B3n) |
 | 8 | [Juegos](https://mad.convoca.la/tag/Juegos) |   |
 | 8 | La brujula | [La Brújula](https://mad.convoca.la/tag/La%20Br%C3%BAjula)<br/>[labrujula](https://mad.convoca.la/tag/labrujula) |
+| 8 | Okupación | [Movimiento okupa](https://mad.convoca.la/tag/Movimiento%20okupa)<br/>[Okupa](https://mad.convoca.la/tag/Okupa)<br/>[okupacion](https://mad.convoca.la/tag/okupacion)<br/>[okupación](https://mad.convoca.la/tag/okupaci%C3%B3n) |
 | 8 | Serigrafia | [Serigrafia](https://mad.convoca.la/tag/Serigrafia)<br/>[Serigrafía](https://mad.convoca.la/tag/Serigraf%C3%ADa) |
 | 8 | Servicios públicos | [NO recortes servicios públicos](https://mad.convoca.la/tag/NO%20recortes%20servicios%20p%C3%BAblicos)<br/>[ServiciosPúblicos](https://mad.convoca.la/tag/ServiciosP%C3%BAblicos)<br/>[VallekasPorLoPúblico](https://mad.convoca.la/tag/VallekasPorLoP%C3%BAblico) |
 | 8 | Trueque | [Intercambio](https://mad.convoca.la/tag/Intercambio)<br/>[IntercambioLibros](https://mad.convoca.la/tag/IntercambioLibros) <sup>(Literatura)</sup><br/>[TrequeSolidario](https://mad.convoca.la/tag/TrequeSolidario)<br/>[trueque](https://mad.convoca.la/tag/trueque) |
@@ -241,10 +242,9 @@
 | 5 | Linux | [linux](https://mad.convoca.la/tag/linux) |
 | 5 | Madrid verde habitable | [#MadridVerdeHabitable](https://mad.convoca.la/tag/%23MadridVerdeHabitable)<br/>[MadridVerdeHabitable](https://mad.convoca.la/tag/MadridVerdeHabitable) |
 | 5 | [Marcha](https://mad.convoca.la/tag/Marcha) |   |
-| 5 | Okupación | [okupacion](https://mad.convoca.la/tag/okupacion)<br/>[okupación](https://mad.convoca.la/tag/okupaci%C3%B3n) |
 | 5 | Solidaridad | [Actividad Solidaria](https://mad.convoca.la/tag/Actividad%20Solidaria)<br/>[solidaria](https://mad.convoca.la/tag/solidaria)<br/>[solidaridad](https://mad.convoca.la/tag/solidaridad) |
 | 5 | [Tecnología](https://mad.convoca.la/tag/Tecnolog%C3%ADa) |   |
-| 5 | Trabajo sexual | [TrabajadorasSexuales](https://mad.convoca.la/tag/TrabajadorasSexuales) <sup>(Trabajadoras sexuales)</sup><br/>[trabajo sexual](https://mad.convoca.la/tag/trabajo%20sexual) |
+| 5 | Trabajo sexual | [TrabajadorasSexuales](https://mad.convoca.la/tag/TrabajadorasSexuales)<br/>[trabajo sexual](https://mad.convoca.la/tag/trabajo%20sexual) |
 | 5 | Trans | [#HabraLeyTrans](https://mad.convoca.la/tag/%23HabraLeyTrans)<br/>[#LeyTrans](https://mad.convoca.la/tag/%23LeyTrans)<br/>[LeyTrans](https://mad.convoca.la/tag/LeyTrans)<br/>[Transenlucha](https://mad.convoca.la/tag/Transenlucha) |
 | 5 | Violencia machista | [ViolenciaMachista](https://mad.convoca.la/tag/ViolenciaMachista) |
 | 5 | flinta | [Flinta](https://mad.convoca.la/tag/Flinta)<br/>[fiestaflinta](https://mad.convoca.la/tag/fiestaflinta) <sup>(Fiesta)</sup> |
@@ -424,7 +424,6 @@
 | 2 | No sin primaria | [NoSinPrimaria](https://mad.convoca.la/tag/NoSinPrimaria) |
 | 2 | [No violencia](https://mad.convoca.la/tag/No%20violencia) |   |
 | 2 | Obrerismo | [obrerismo](https://mad.convoca.la/tag/obrerismo) |
-| 2 | [Okupa](https://mad.convoca.la/tag/Okupa) |   |
 | 2 | Olla común | [#LaOllitaMigra #ResistenciaMigrante #Antirracismo #Comunidad #KafetaDeTardeo #OllaComún #CulturaMigrante #CSOLaRosa #MadridAntirracista #Cumbia #Salsa #Afrobeat #Bolivia #Perú #Colombia #Chile](https://mad.convoca.la/tag/%23LaOllitaMigra%20%23ResistenciaMigrante%20%23Antirracismo%20%23Comunidad%20%23KafetaDeTardeo%20%23OllaCom%C3%BAn%20%23CulturaMigrante%20%23CSOLaRosa%20%23MadridAntirracista%20%23Cumbia%20%23Salsa%20%23Afrobeat%20%23Bolivia%20%23Per%C3%BA%20%23Colombia%20%23Chile) <sup>(Antirracismo, Baile, Bolivia, CSO La Rosa, Chile, Colombia, Kafeta, Migración, Música, Perú)</sup><br/>[#LaOllitaMigra #ResistenciaMigrante #Antirracismo #Comunidad #KafetaDeTardeo #OllaComún #CulturaMigrante #CSOLaRosa #MadridAntirracista #Cumbia #Salsa #Afrobeat #Bolivia #Perú #Colombia #Chile #ResistamosalaNavidad](https://mad.convoca.la/tag/%23LaOllitaMigra%20%23ResistenciaMigrante%20%23Antirracismo%20%23Comunidad%20%23KafetaDeTardeo%20%23OllaCom%C3%BAn%20%23CulturaMigrante%20%23CSOLaRosa%20%23MadridAntirracista%20%23Cumbia%20%23Salsa%20%23Afrobeat%20%23Bolivia%20%23Per%C3%BA%20%23Colombia%20%23Chile%20%23ResistamosalaNavidad) <sup>(Antirracismo, Baile, Bolivia, CSO La Rosa, Chile, Colombia, Kafeta, Migración, Música, Navidad, Perú)</sup> |
 | 2 | Openstreetmap | [openstreetmap](https://mad.convoca.la/tag/openstreetmap) |
 | 2 | Orgullo critico | [Orgullocritico](https://mad.convoca.la/tag/Orgullocritico) |
@@ -457,7 +456,6 @@
 | 2 | [Tattoo Circus](https://mad.convoca.la/tag/Tattoo%20Circus) |   |
 | 2 | [Teatrekas](https://mad.convoca.la/tag/Teatrekas) |   |
 | 2 | Teatro de la tierra | [Teatro de la Tierra](https://mad.convoca.la/tag/Teatro%20de%20la%20Tierra)<br/>[TeatroDeLaTierra](https://mad.convoca.la/tag/TeatroDeLaTierra) |
-| 2 | Trabajadoras sexuales | [TrabajadorasSexuales](https://mad.convoca.la/tag/TrabajadorasSexuales) <sup>(Trabajo sexual)</sup> |
 | 2 | [Utopía](https://mad.convoca.la/tag/Utop%C3%ADa) |   |
 | 2 | [Vanguardia](https://mad.convoca.la/tag/Vanguardia) |   |
 | 2 | [Velada](https://mad.convoca.la/tag/Velada) |   |
@@ -778,7 +776,6 @@
 | 1 | [Movimiento Obrero](https://mad.convoca.la/tag/Movimiento%20Obrero) |   |
 | 1 | [Movimiento Sindical](https://mad.convoca.la/tag/Movimiento%20Sindical) |   |
 | 1 | [Movimiento estudiantil](https://mad.convoca.la/tag/Movimiento%20estudiantil) |   |
-| 1 | [Movimiento okupa](https://mad.convoca.la/tag/Movimiento%20okupa) |   |
 | 1 | Mujer | [mujer](https://mad.convoca.la/tag/mujer) |
 | 1 | [Municipalismo](https://mad.convoca.la/tag/Municipalismo) |   |
 | 1 | Mus | [mus](https://mad.convoca.la/tag/mus) |

@@ -71,6 +71,7 @@ class Gancio:
             logger.warning(f"Event[id={id}] not found")
 
     def __get_events(self, params: dict):
+        show_recurrent = params.get("show_recurrent")
         events = self.__r.get(
             list,
             "/events",
@@ -81,7 +82,7 @@ class Gancio:
             if not isinstance(e, dict):
                 raise ValueError()
             ev = Event.build(e)
-            if self.__show_recurrent is False and ev.isRecurrent is None:
+            if show_recurrent is False and ev.isRecurrent is None:
                 ev = ev._replace(isRecurrent=False)
             data.append(ev)
         return tuple(data)
