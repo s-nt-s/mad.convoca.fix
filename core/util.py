@@ -55,3 +55,11 @@ def safe_max(*args: int | None):
         if a is not None and (mx is None or mx < a):
             mx = a
     return mx
+
+
+def safe_min(*args: int | None):
+    mn = None
+    for a in args:
+        if a is not None and (mn is None or mn > a):
+            mn = a
+    return mn

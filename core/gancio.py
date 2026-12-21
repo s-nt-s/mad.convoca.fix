@@ -115,6 +115,8 @@ class Gancio:
         tags: dict[str, Tag] = {}
         for e in self.events():
             for t in e.tags:
+                if len(t.strip()) == 0:
+                    continue
                 tag = tags.get(t, Tag(
                     tag=t,
                     start_datetime=e.start_datetime,
@@ -124,7 +126,10 @@ class Gancio:
                 tag._replace(
                     count=tag.count + 1,
                     start_datetime=min(e.start_datetime, tag.start_datetime),
-                    end_datetime=safe_max(e.end_datetime, tag.end_datetime)
+                    end_datetime=safe_max(
+                        e.end_datetime,
+                        tag.end_datetime
+                    )
                 )
                 tags[t] = tag
         tags = dict(sorted(

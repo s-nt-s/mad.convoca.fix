@@ -2,7 +2,6 @@
 
 | # | Último<br/>uso | Tag |
 |--:|----------------|:----|
-| 0 | 2022-12-02 | [](https://mad.convoca.la/tag/) |
 | 0 | 2023-03-18 | [#12años15M](https://mad.convoca.la/tag/%2312a%C3%B1os15M) |
 | 0 | 2024-05-15 | [#13años15M](https://mad.convoca.la/tag/%2313a%C3%B1os15M) |
 | 0 | 2026-03-29 | [#15años15M](https://mad.convoca.la/tag/%2315a%C3%B1os15M) |
