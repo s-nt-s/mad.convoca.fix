@@ -576,12 +576,7 @@ TAGS = create_data_tags(
         "Mercadillo",
         r"Mercadillo artesanas",
         r"Mercadillo Solidario",
-    ),
-    (
-        "Regularización",
-        r"Regularizaci[oó]n( extraordinaria)?",
-        r"Regularizaci[oó]n Ya",
-        r"ILP Regularizaci[óo]n",
+        r"Artesanias",
     ),
     (
         "Servicios públicos",
@@ -670,6 +665,10 @@ TAGS = create_data_tags(
         r"Ollita Migra",
         r"Ollita migrante",
         r"Ninguna persona es ilegal",
+        r"Regularización",
+        r"Regularizaci[oó]n( extraordinaria)?",
+        r"Regularizaci[oó]n Ya",
+        r"ILP Regularizaci[óo]n",
     ),
     (
         "Música",
