@@ -25,7 +25,7 @@
 | 144 | CSO La Rosa | [#LaOllitaMigra #ResistenciaMigrante #Antirracismo #Comunidad #KafetaDeTardeo #OllaComún #CulturaMigrante #CSOLaRosa #MadridAntirracista #Cumbia #Salsa #Afrobeat #Bolivia #Perú #Colombia #Chile](https://mad.convoca.la/tag/%23LaOllitaMigra%20%23ResistenciaMigrante%20%23Antirracismo%20%23Comunidad%20%23KafetaDeTardeo%20%23OllaCom%C3%BAn%20%23CulturaMigrante%20%23CSOLaRosa%20%23MadridAntirracista%20%23Cumbia%20%23Salsa%20%23Afrobeat%20%23Bolivia%20%23Per%C3%BA%20%23Colombia%20%23Chile) <sup>(Antirracismo, Baile, Bolivia, Chile, Colombia, Kafeta, Migración, Música, Olla común, Perú)</sup><br/>[#LaOllitaMigra #ResistenciaMigrante #Antirracismo #Comunidad #KafetaDeTardeo #OllaComún #CulturaMigrante #CSOLaRosa #MadridAntirracista #Cumbia #Salsa #Afrobeat #Bolivia #Perú #Colombia #Chile #ResistamosalaNavidad](https://mad.convoca.la/tag/%23LaOllitaMigra%20%23ResistenciaMigrante%20%23Antirracismo%20%23Comunidad%20%23KafetaDeTardeo%20%23OllaCom%C3%BAn%20%23CulturaMigrante%20%23CSOLaRosa%20%23MadridAntirracista%20%23Cumbia%20%23Salsa%20%23Afrobeat%20%23Bolivia%20%23Per%C3%BA%20%23Colombia%20%23Chile%20%23ResistamosalaNavidad) <sup>(Antirracismo, Baile, Bolivia, Chile, Colombia, Kafeta, Migración, Música, Navidad, Olla común, Perú)</sup><br/>[#cineforum #cine #cineindependiente #documentales #peliculas #audiovisual #madridfree #madridcultura #madrid #lalatina #larosa #rodajes #renovación #experimental #máscine](https://mad.convoca.la/tag/%23cineforum%20%23cine%20%23cineindependiente%20%23documentales%20%23peliculas%20%23audiovisual%20%23madridfree%20%23madridcultura%20%23madrid%20%23lalatina%20%23larosa%20%23rodajes%20%23renovaci%C3%B3n%20%23experimental%20%23m%C3%A1scine) <sup>(Cinefórum)</sup><br/>[CSO La Rosa](https://mad.convoca.la/tag/CSO%20La%20Rosa)<br/>[CSOLaRosa](https://mad.convoca.la/tag/CSOLaRosa)<br/>[La Rosa](https://mad.convoca.la/tag/La%20Rosa) |
 | 132 | Ecologismo | [#ecología social](https://mad.convoca.la/tag/%23ecolog%C3%ADa%20social)<br/>[Ecologia Real](https://mad.convoca.la/tag/Ecologia%20Real)<br/>[Ecologismo](https://mad.convoca.la/tag/Ecologismo)<br/>[Ecologìa](https://mad.convoca.la/tag/Ecolog%C3%ACa)<br/>[Ecología](https://mad.convoca.la/tag/Ecolog%C3%ADa)<br/>[Tecnoecologismo](https://mad.convoca.la/tag/Tecnoecologismo) |
 | 128 | La Villana | [LaVillana](https://mad.convoca.la/tag/LaVillana) |
-| 105 | [Festival](https://mad.convoca.la/tag/Festival) |   |
+| 116 | Festival | [#AkaFest](https://mad.convoca.la/tag/%23AkaFest)<br/>[FestikMAF](https://mad.convoca.la/tag/FestikMAF)<br/>[Festival](https://mad.convoca.la/tag/Festival)<br/>[Teta Fest](https://mad.convoca.la/tag/Teta%20Fest)<br/>[Tetafest](https://mad.convoca.la/tag/Tetafest)<br/>[akafest](https://mad.convoca.la/tag/akafest)<br/>[festival de artes escénicas](https://mad.convoca.la/tag/festival%20de%20artes%20esc%C3%A9nicas) |
 | 99 | Charla | [Charla](https://mad.convoca.la/tag/Charla)<br/>[Charlas](https://mad.convoca.la/tag/Charlas)<br/>[Diálogo](https://mad.convoca.la/tag/Di%C3%A1logo) |
 | 98 | Antiespecismo | [#CerremosVivotecnia #CerremosVivotecniaPorLosAnimales](https://mad.convoca.la/tag/%23CerremosVivotecnia%20%23CerremosVivotecniaPorLosAnimales)<br/>[#CerremosVivotecniaPorLosAnimales](https://mad.convoca.la/tag/%23CerremosVivotecniaPorLosAnimales)<br/>[#CerremosVivotecniaPorLosAnimales #CerremosVivotecnia #Antiespecista](https://mad.convoca.la/tag/%23CerremosVivotecniaPorLosAnimales%20%23CerremosVivotecnia%20%23Antiespecista)<br/>[#CerremosVivotecniaPorLosAnimales #StopAnimalTesting #Antiespecismo #LiberaciónAnimal](https://mad.convoca.la/tag/%23CerremosVivotecniaPorLosAnimales%20%23StopAnimalTesting%20%23Antiespecismo%20%23Liberaci%C3%B3nAnimal)<br/>[Animales en Laboratorio](https://mad.convoca.la/tag/Animales%20en%20Laboratorio)<br/>[Cerremos Vivotecnia](https://mad.convoca.la/tag/Cerremos%20Vivotecnia)<br/>[CerremosVivotecnia](https://mad.convoca.la/tag/CerremosVivotecnia)<br/>[Defensa animal](https://mad.convoca.la/tag/Defensa%20animal)<br/>[Experimentación Animal](https://mad.convoca.la/tag/Experimentaci%C3%B3n%20Animal)<br/>[IndustriaCárnica](https://mad.convoca.la/tag/IndustriaC%C3%A1rnica)<br/>[LiberaciónAnimal](https://mad.convoca.la/tag/Liberaci%C3%B3nAnimal)<br/>[Stop Animal Research](https://mad.convoca.la/tag/Stop%20Animal%20Research)<br/>[Stop Animal Testing](https://mad.convoca.la/tag/Stop%20Animal%20Testing)<br/>[Vivisección](https://mad.convoca.la/tag/Vivisecci%C3%B3n)<br/>[Vivotecnia](https://mad.convoca.la/tag/Vivotecnia)<br/>[antiespecismo](https://mad.convoca.la/tag/antiespecismo)<br/>[derechos animales](https://mad.convoca.la/tag/derechos%20animales)<br/>[liberación animal](https://mad.convoca.la/tag/liberaci%C3%B3n%20animal)<br/>[rescate antiespecista](https://mad.convoca.la/tag/rescate%20antiespecista) |
 | 98 | Concentración | [Concentracion](https://mad.convoca.la/tag/Concentracion)<br/>[Concentración](https://mad.convoca.la/tag/Concentraci%C3%B3n)<br/>[Concentración vecinal](https://mad.convoca.la/tag/Concentraci%C3%B3n%20vecinal) |
@@ -248,7 +248,6 @@
 | 6 | Renta básica universal | [RBUI](https://mad.convoca.la/tag/RBUI)<br/>[RENTA BÁSICA UNIVERSAL](https://mad.convoca.la/tag/RENTA%20B%C3%81SICA%20UNIVERSAL) |
 | 5 | 12 de octubre Nada que celebrar | [12deOctubreNadaQueCelebrar](https://mad.convoca.la/tag/12deOctubreNadaQueCelebrar) |
 | 5 | [Agua](https://mad.convoca.la/tag/Agua) |   |
-| 5 | Aka fest | [#AkaFest](https://mad.convoca.la/tag/%23AkaFest)<br/>[akafest](https://mad.convoca.la/tag/akafest) |
 | 5 | [Akantaros](https://mad.convoca.la/tag/Akantaros) |   |
 | 5 | Amigos de la tierra | [AmigosDeLaTierra](https://mad.convoca.la/tag/AmigosDeLaTierra) |
 | 5 | [Antifranquismo](https://mad.convoca.la/tag/Antifranquismo) |   |
@@ -401,7 +400,6 @@
 | 3 | Solarpunk | [solarpunk](https://mad.convoca.la/tag/solarpunk) |
 | 3 | Sostenibilidad | [sostenibilidad](https://mad.convoca.la/tag/sostenibilidad) |
 | 3 | Teknotejedoras | [teknotejedoras](https://mad.convoca.la/tag/teknotejedoras) |
-| 3 | [Teta Fest](https://mad.convoca.la/tag/Teta%20Fest) |   |
 | 3 | [Torneo](https://mad.convoca.la/tag/Torneo) |   |
 | 3 | Trabajo sexual | [trabajo sexual](https://mad.convoca.la/tag/trabajo%20sexual) |
 | 3 | [Turquía](https://mad.convoca.la/tag/Turqu%C3%ADa) |   |
@@ -798,8 +796,6 @@
 | 1 | [FdE](https://mad.convoca.la/tag/FdE) |   |
 | 1 | [Femen](https://mad.convoca.la/tag/Femen) |   |
 | 1 | [Feria](https://mad.convoca.la/tag/Feria) |   |
-| 1 | [FestikMAF](https://mad.convoca.la/tag/FestikMAF) |   |
-| 1 | Festival de artes escénicas | [festival de artes escénicas](https://mad.convoca.la/tag/festival%20de%20artes%20esc%C3%A9nicas) |
 | 1 | [Fies](https://mad.convoca.la/tag/Fies) |   |
 | 1 | [Filosofia](https://mad.convoca.la/tag/Filosofia) |   |
 | 1 | [Fin de año](https://mad.convoca.la/tag/Fin%20de%20a%C3%B1o) |   |
@@ -1145,7 +1141,6 @@
 | 1 | [TerritorioDoméstico](https://mad.convoca.la/tag/TerritorioDom%C3%A9stico) |   |
 | 1 | Terrorismo | [terrorismo](https://mad.convoca.la/tag/terrorismo) |
 | 1 | Testimonios | [testimonios](https://mad.convoca.la/tag/testimonios) |
-| 1 | [Tetafest](https://mad.convoca.la/tag/Tetafest) |   |
 | 1 | [TheEast](https://mad.convoca.la/tag/TheEast) |   |
 | 1 | Titeres | [titeres](https://mad.convoca.la/tag/titeres) |
 | 1 | Toledo | [toledo](https://mad.convoca.la/tag/toledo) |
