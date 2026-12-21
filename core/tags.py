@@ -200,6 +200,7 @@ TAGS = create_data_tags(
         r"Palestine Cinema Days",
         r"Proyección",
         r"Más cine",
+        r"Film lab Palestine",
     ),
     (
         "Huelga",
@@ -724,8 +725,10 @@ TAGS = create_data_tags(
         r"Conferencias?"
     ),
     (
-        "Ecología",
+        "Ecologismo",
+        r"Ecología",
         r"Ecolog[iìí]a( (social|Real))?",
+        r"Tecno ecologismo",
     ),
     (
         "Justicia transformadora",
