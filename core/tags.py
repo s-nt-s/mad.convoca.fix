@@ -84,6 +84,8 @@ def create_data_tags(*args: tuple[str, ...] | str):
 
 RM_TAG = ReTag(
     # Poco significativas
+    r"Reivindicar",
+    r"Resistencia",
     r"Comunidad",
     r"Dinámicas",
     r"Contacto",
@@ -118,6 +120,7 @@ RM_TAG = ReTag(
     r"Vecinas",
     r"Encuentro Abierto",
     r"Evento Solidario",
+    r"Puerta del Sol",
 
     # Lugares (esto ya sale en la dirección)
     r"Círculo de bellas artes",
@@ -150,6 +153,10 @@ TAGS = create_data_tags(
         r"CNT AIT",
         r"ait",
         r"CNT AIT Madrid",
+    ),
+    (
+        "Acampada Sol",
+        "Sol tiene inquilinas",
     ),
     (
         "Improvisación",
@@ -881,12 +888,10 @@ TAGS = create_data_tags(
     "Amigos de la tierra",
     "Espacio seguro",
     "Ateneo libertario Carabanchel Latina",
-    "Sol tiene inquilinas",
     "Ecologistas en acción",
     "Recogida solidaria",
     "Rojava Azadi",
     "Soberanía comunicativa",
-    "Acampada Sol",
     "Espacio liberado",
     "La horizontal",
     "Yo defiendo este árbol",
@@ -961,4 +966,5 @@ TAGS = create_data_tags(
     "Anticarcelarias",
     "Anticolonialismo",
     "Anarcosindicalismo",
+    "Desobediencia civil",
 )

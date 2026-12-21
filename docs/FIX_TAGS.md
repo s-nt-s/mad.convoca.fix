@@ -109,6 +109,7 @@
 | 16 | [Red de Apoyo Laboral](https://mad.convoca.la/tag/Red%20de%20Apoyo%20Laboral) |   |
 | 16 | [Reparación](https://mad.convoca.la/tag/Reparaci%C3%B3n) |   |
 | 15 | 8M | [#8M2023](https://mad.convoca.la/tag/%238M2023)<br/>[8M](https://mad.convoca.la/tag/8M)<br/>[Comisión8M](https://mad.convoca.la/tag/Comisi%C3%B3n8M) |
+| 15 | Acampada Sol | [@AcampadaSol @PuertadelSol](https://mad.convoca.la/tag/%40AcampadaSol%20%40PuertadelSol)<br/>[AcampadaSol](https://mad.convoca.la/tag/AcampadaSol)<br/>[SolTieneInquilinas](https://mad.convoca.la/tag/SolTieneInquilinas) |
 | 15 | [Conferencia](https://mad.convoca.la/tag/Conferencia) |   |
 | 15 | Ecofeminismo | [#ecofeminismo](https://mad.convoca.la/tag/%23ecofeminismo) <sup>(Feminismo)</sup><br/>[Ecofeminismo](https://mad.convoca.la/tag/Ecofeminismo) <sup>(Feminismo)</sup> |
 | 15 | Escuela de las periferias | [EscuelaDeLasPeriferias](https://mad.convoca.la/tag/EscuelaDeLasPeriferias) |
@@ -166,19 +167,15 @@
 | 9 | Vallescénikas | [vallescénikas](https://mad.convoca.la/tag/vallesc%C3%A9nikas) |
 | 8 | Arte emergente | [ArteEmergente](https://mad.convoca.la/tag/ArteEmergente) |
 | 8 | Ateneo libertario Carabanchel Latina | [AteneoLibertarioCarabanchelLatina](https://mad.convoca.la/tag/AteneoLibertarioCarabanchelLatina) |
-| 8 | [Desobediencia Civil](https://mad.convoca.la/tag/Desobediencia%20Civil) |   |
+| 8 | Desobediencia civil | [Desobediencia Civil](https://mad.convoca.la/tag/Desobediencia%20Civil) |
 | 8 | [Fediverso](https://mad.convoca.la/tag/Fediverso) |   |
 | 8 | [Juegos](https://mad.convoca.la/tag/Juegos) |   |
 | 8 | La brujula | [La Brújula](https://mad.convoca.la/tag/La%20Br%C3%BAjula)<br/>[labrujula](https://mad.convoca.la/tag/labrujula) |
 | 8 | Lesbianas | [#lesbiana](https://mad.convoca.la/tag/%23lesbiana)<br/>[Lesbianas](https://mad.convoca.la/tag/Lesbianas) |
-| 8 | [Reivindicar](https://mad.convoca.la/tag/Reivindicar) |   |
-| 8 | [Resistencia](https://mad.convoca.la/tag/Resistencia) |   |
 | 8 | Serigrafia | [Serigrafia](https://mad.convoca.la/tag/Serigrafia)<br/>[Serigrafía](https://mad.convoca.la/tag/Serigraf%C3%ADa) |
 | 8 | Servicios públicos | [NO recortes servicios públicos](https://mad.convoca.la/tag/NO%20recortes%20servicios%20p%C3%BAblicos)<br/>[ServiciosPúblicos](https://mad.convoca.la/tag/ServiciosP%C3%BAblicos)<br/>[VallekasPorLoPúblico](https://mad.convoca.la/tag/VallekasPorLoP%C3%BAblico) |
-| 8 | Sol tiene inquilinas | [SolTieneInquilinas](https://mad.convoca.la/tag/SolTieneInquilinas) |
 | 8 | Trueque | [Intercambio](https://mad.convoca.la/tag/Intercambio)<br/>[IntercambioLibros](https://mad.convoca.la/tag/IntercambioLibros) <sup>(Literatura)</sup><br/>[TrequeSolidario](https://mad.convoca.la/tag/TrequeSolidario)<br/>[trueque](https://mad.convoca.la/tag/trueque) |
 | 7 | [ACAB](https://mad.convoca.la/tag/ACAB) |   |
-| 7 | Acampada Sol | [@AcampadaSol @PuertadelSol](https://mad.convoca.la/tag/%40AcampadaSol%20%40PuertadelSol) <sup>(PuertadelSol)</sup><br/>[AcampadaSol](https://mad.convoca.la/tag/AcampadaSol) |
 | 7 | [Anibrechario](https://mad.convoca.la/tag/Anibrechario) |   |
 | 7 | Aniversario | [aniversario](https://mad.convoca.la/tag/aniversario) |
 | 7 | Anticapitalismo | [#tetuan #anarquismo #capitalismoDeVigilancia](https://mad.convoca.la/tag/%23tetuan%20%23anarquismo%20%23capitalismoDeVigilancia) <sup>(Anarquismo)</sup><br/>[AntiCapitalismo](https://mad.convoca.la/tag/AntiCapitalismo) |
@@ -996,7 +993,6 @@
 | 1 | [Pueblo-Nación Mapouche](https://mad.convoca.la/tag/Pueblo-Naci%C3%B3n%20Mapouche) |   |
 | 1 | [PuebloVallekas](https://mad.convoca.la/tag/PuebloVallekas) |   |
 | 1 | [Puente de Vallecas](https://mad.convoca.la/tag/Puente%20de%20Vallecas) |   |
-| 1 | PuertadelSol | [@AcampadaSol @PuertadelSol](https://mad.convoca.la/tag/%40AcampadaSol%20%40PuertadelSol) <sup>(Acampada Sol)</sup> |
 | 1 | Punto Feminista Atalaya | [PuntoFeministaAtalaya](https://mad.convoca.la/tag/PuntoFeministaAtalaya) |
 | 1 | Punto de encuentro | [punto de encuentro](https://mad.convoca.la/tag/punto%20de%20encuentro) |
 | 1 | [Puntos de recogida](https://mad.convoca.la/tag/Puntos%20de%20recogida) |   |
