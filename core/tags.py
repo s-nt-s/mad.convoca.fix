@@ -349,10 +349,6 @@ TAGS = create_data_tags(
         "1º de Mayo Interseccional",
     ),
     (
-        "Abrazo al agua",
-        r"Abrazo Al Agua 12A",
-    ),
-    (
         "Rebelión o Extinción",
         r"Rebeli[oó]n o Extinci[oó]n",
         r"Rebeli[oó]n Extinci[oó]n",
@@ -658,6 +654,13 @@ TAGS = create_data_tags(
         r"Teatro político",
         r"Micro teatro",
         r"Teatro sagrado",
+        r"Ruta teatralizada",
+    ),
+    (
+        "Internacionalismo",
+        r"Internacional",
+        r"Cooperación internacional",
+        r"International Action For Peace",
     ),
     (
         "Aniversario 15M",
@@ -1066,6 +1069,11 @@ TAGS = create_data_tags(
         "Fiesta flinta"
     ),
     (
+        "No mixto",
+        "FLINTA",
+        "Fiesta flinta"
+    ),
+    (
         "Vermut",
         r"Vermut? antirrepre",
         r"Vermut? solidario",
@@ -1224,14 +1232,28 @@ TAGS = create_data_tags(
         r"Vicálvaro Stop Desahucios?",
     ),
     (
-        "Paseo",
+        "Ruta",
         r"Paseos?"
         r"Ruta?"
+        r"Excursión",
+        r"Paseo de Jane",
+        r"Ruta teatralizada",
     ),
     (
         "Laboral",
         "Red de apoyo laboral",
         "Derecho Laboral",
+    ),
+    (
+        "Agua",
+        r"Abrazo al agua",
+        r"Abrazo Al Agua 12A",
+        r"La Misma Agua",
+    ),
+    (
+        "Medioambiente",
+        "Defiende la naturaleza",
+        "naturaleza",
     ),
     "Boxeo",
     "Capoeira",
@@ -1303,7 +1325,6 @@ TAGS = create_data_tags(
     "Metro sí pero no así",
     "La brujula",
     "Fridays for future",
-    "No mixto",
     "Serigrafia",
     "CSA",
     "Aarteo a presxs",
@@ -1344,4 +1365,5 @@ TAGS = create_data_tags(
     "Pinchada",
     "Teknokasa",
     "Autodefensa digital",
+    "Redes sociales",
 )
