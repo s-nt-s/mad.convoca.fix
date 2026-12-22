@@ -301,7 +301,8 @@ TAGS = create_data_tags(
     (
         "Clases",
         r"CLASE",
-        r"Clases de castellano"
+        r"Clases de castellano",
+        r"Curso",
     ),
     (
         "Cinefórum",
@@ -929,6 +930,13 @@ TAGS = create_data_tags(
         r"Technovermu",
         r"Techno",
         r"Pinchada",
+        r"DJ Set",
+    ),
+    (
+        "Libertaria",
+        r"Otoño libertario",
+        r"Libertarios?",
+        r"Libertarias?",
     ),
     (
         r"Concierto",
@@ -1294,7 +1302,6 @@ TAGS = create_data_tags(
     "Recupera el espacio público",
     "Metro sí pero no así",
     "La brujula",
-    "Auto cuidados",
     "Fridays for future",
     "No mixto",
     "Serigrafia",

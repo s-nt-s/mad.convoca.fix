@@ -1187,7 +1187,6 @@
 | 1 | 2023-07-02 | [PanYRosas](https://mad.convoca.la/tag/PanYRosas) |
 | 1 | 2026-02-01 | [ParemosElGenocidio](https://mad.convoca.la/tag/ParemosElGenocidio) |
 | 1 | 2026-03-15 | [Patterson Project](https://mad.convoca.la/tag/Patterson%20Project) |
-| 1 | 2025-10-04 | [Pedagogía libertaria](https://mad.convoca.la/tag/Pedagog%C3%ADa%20libertaria) |
 | 1 | 2026-10-23 | [Peluches](https://mad.convoca.la/tag/Peluches) |
 | 1 | 2026-10-03 | [Pensamiento](https://mad.convoca.la/tag/Pensamiento) |
 | 1 | 2023-11-21 | [PequeñoCineEstudio](https://mad.convoca.la/tag/Peque%C3%B1oCineEstudio) |
