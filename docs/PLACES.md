@@ -19,8 +19,8 @@
 | 46 | [Puerta del Sol](https://mad.convoca.la/place/146) |
 | 41 | [CS La Cheli](https://mad.convoca.la/place/1352) |
 | 35 | [Cerro del Tío Pío](https://mad.convoca.la/place/1374) |
+| 30 | [Espacio abierto La Atenea](https://mad.convoca.la/place/994) |
 | 29 | [CSOA LA CASIKA](https://mad.convoca.la/place/990) |
-| 29 | [Espacio abierto La Atenea](https://mad.convoca.la/place/994) |
 | 23 | [Acampada Sol](https://mad.convoca.la/place/1566) |
 | 21 | [Centro de Salud Abrantes](https://mad.convoca.la/place/34) |
 | 18 | [Ateneo Popular de Collado Villalba](https://mad.convoca.la/place/209) |
@@ -556,3 +556,4 @@
 | 1 | [Metro Alto de Extremadura](https://mad.convoca.la/place/1588) |
 | 1 | [Juzgados de Plaza Castilla](https://mad.convoca.la/place/1589) |
 | 1 | [Esta Es Una Plaza](https://mad.convoca.la/place/1590) |
+| 1 | [Vicálvaro](https://mad.convoca.la/place/1592) |
