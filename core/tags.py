@@ -1126,6 +1126,53 @@ TAGS = create_data_tags(
         r"Okupa",
         r"Movimiento okupa",
     ),
+    (
+        "Arte marcial"
+        "Artes marciales",
+    ),
+    (
+        "Taichí",
+        "Tai chi",
+        "Tai chi Zen",
+    ),
+    (
+        "Voleibol",
+        "Voleybol",
+    ),
+    (
+        "Yoga",
+        "Yoga Patio Yoga Auto Cuidado",
+    ),
+    (
+        "Documental",
+        r"Documentales",
+        r"anti documental(es)?",
+    ),
+    (
+        "Swing",
+        "Swing De Barrio",
+        "swingmadrid",
+    ),
+    (
+        "Twerk",
+        r"Twerk(ing)?",
+    ),
+    (
+        "Tecnología",
+        "Tecno ecologismo",
+        "Tecno politica",
+        "Soberania Tecnológica",
+        "Activismo tecnológico",
+    ),
+    "Boxeo",
+    "Capoeira",
+    "Fútbol",
+    "Gimnasia",
+    "Petanca",
+    "Ping pong",
+    "Rugby",
+    "Baloncesto",
+    "Skate",
     "Bicicrítica",
     "Bicicletada",
     "Teatro de la tierra",
