@@ -565,14 +565,15 @@ TAGS = create_data_tags(
         r"Crisi Climatica",
         r"calentamiento global",
         r"Alianza por el Clima",
-        r"cambio clim[aá]tico",
-        r"Justicia Clim[aá]tica",
-        r"Refugiados Clim[aá]ticos",
-        r"Refugios clim[aá]ticos",
-        r"Lucha Clim[aá]tica",
-        r"activismo clim[aá]tico",
+        r"cambio climático",
+        r"Justicia Climática",
+        r"Refugiados Climáticos",
+        r"Refugios climáticos",
+        r"Lucha Climática",
+        r"activismo climático",
         r"Arte por el Clima",
         r"COP",
+        r"fascismo fósil",
     ),
     (
         "Arte",
@@ -731,6 +732,11 @@ TAGS = create_data_tags(
         r"Ni Una Menos",
     ),
     (
+        "Reparación",
+        "Repair café",
+        r"Repair Caf[eé]( Madrid)?",
+    ),
+    (
         "Repair café",
         r"Repair Caf[eé]( Madrid)?",
     ),
@@ -763,6 +769,12 @@ TAGS = create_data_tags(
         r"Hacklab Uni(versidad)? Popular",
         r"hack lab",
         r"AdHack",
+    ),
+    (
+        "Juegos",
+        r"Juego",
+        r"Video juegos",
+        r"games?"
     ),
     (
         "Mercadillo",
@@ -846,6 +858,9 @@ TAGS = create_data_tags(
         r"Desahucio",
         r"Ley del Suelo",
         r"Madrid contra la Lider",
+        r"Desahucios?( madrid)?",
+        r"Stop Desahucios?",
+        r"Vicálvaro Stop Desahucios?",
     ),
     (
         "Antipunitivismo",
@@ -910,6 +925,7 @@ TAGS = create_data_tags(
         r"JAMLLECAS",
         r"Technovermu",
         r"Techno",
+        r"Pinchada",
     ),
     (
         r"Concierto",
@@ -1182,6 +1198,12 @@ TAGS = create_data_tags(
         "Mastodon",
         "Mensajeria"
     ),
+    (
+        "Desahucio",
+        r"Desahucios?( madrid)?",
+        r"Stop Desahucios?",
+        r"Vicálvaro Stop Desahucios?",
+    ),
     "Boxeo",
     "Capoeira",
     "Fútbol",
@@ -1231,7 +1253,7 @@ TAGS = create_data_tags(
     "Escuela de las periferias",
     "Aprendizaje colectivo",
     "Templo afro",
-    "Ocio Libre",
+    "Ocio libre",
     "No a la tala",
     "La Villana",
     "Asesoría abierta",
@@ -1278,7 +1300,6 @@ TAGS = create_data_tags(
     "CNT",
     "DJ Set",
     "Ecofeminismo",
-    "Desahucio",
     "Anticolonialismo",
     "Anarcosindicalismo",
     "Desobediencia civil",
@@ -1292,5 +1313,7 @@ TAGS = create_data_tags(
     "Rap",
     "Salsa",
     "Cumbia",
-    "Trap"
+    "Trap",
+    "Pinchada",
+    "Red de apoyo laboral",
 )
