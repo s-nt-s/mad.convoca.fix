@@ -910,6 +910,19 @@ TAGS = create_data_tags(
         r"Techno",
     ),
     (
+        r"Concierto",
+        r"Conciertos",
+        r"Conci",
+    ),
+    (
+        r"JAM",
+        r"JAMLLECAS",
+    ),
+    (
+        "Techno",
+        "technovermu"
+    ),
+    (
         "Baile",
         r"Baile( Social)?",
         r"Cumbia",
@@ -969,6 +982,7 @@ TAGS = create_data_tags(
         r"Ecología",
         r"Ecolog[iìí]a( (social|Real))?",
         r"Tecno ecologismo",
+        r"ecofeminismo",
     ),
     (
         "Justicia transformadora",
@@ -1209,4 +1223,11 @@ TAGS = create_data_tags(
     "Autoempleo",
     "Filosofía",
     "Género",
+    "Blues",
+    "Jazz",
+    "Musica cubana",
+    "Rap",
+    "Salsa",
+    "Cumbia",
+    "Trap"
 )
