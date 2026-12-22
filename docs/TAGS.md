@@ -16,7 +16,7 @@
 | 152 | 2026-12-31 | [Manifestación](https://mad.convoca.la/tag/Manifestaci%C3%B3n) |
 | 128 | 2027-03-09 | [LaVillana](https://mad.convoca.la/tag/LaVillana) |
 | 127 | 2026-12-06 | [CSOLaRosa](https://mad.convoca.la/tag/CSOLaRosa) |
-| 119 | 2026-12-12 | [Palestina](https://mad.convoca.la/tag/Palestina) |
+| 120 | 2026-12-12 | [Palestina](https://mad.convoca.la/tag/Palestina) |
 | 114 | 2026-12-31 | [Ecologismo](https://mad.convoca.la/tag/Ecologismo) |
 | 105 | 2025-11-27 | [Festival](https://mad.convoca.la/tag/Festival) |
 | 100 | 2026-06-28 | [PAH Vallekas](https://mad.convoca.la/tag/PAH%20Vallekas) |
@@ -1585,7 +1585,6 @@
 | 1 | 2026-07-07 | [verano](https://mad.convoca.la/tag/verano) |
 | 1 | 2024-06-17 | [verbena](https://mad.convoca.la/tag/verbena) |
 | 1 | 2026-06-28 | [vermú solidario](https://mad.convoca.la/tag/verm%C3%BA%20solidario) |
-| 1 | 2024-01-20 | [versoscontraelgenocidio](https://mad.convoca.la/tag/versoscontraelgenocidio) |
 | 1 | 2026-06-14 | [vida comunitaria](https://mad.convoca.la/tag/vida%20comunitaria) |
 | 1 | 2026-11-21 | [vidaEnComunidad](https://mad.convoca.la/tag/vidaEnComunidad) |
 | 1 | 2026-07-10 | [videojuegos](https://mad.convoca.la/tag/videojuegos) |

@@ -406,6 +406,7 @@ TAGS = create_data_tags(
         r"Anarcosindicalismo",
         r"Bienal Anarquista Madrid",
         r"Anarcademia",
+        r"Liza Plataforma Anarquista",
     ),
     (
         "CSOA la Casika",
@@ -888,6 +889,7 @@ TAGS = create_data_tags(
         r"ILP Regularizaci[óo]n",
         r"Bienvenidxs Refugiadxs",
         r"No Borders",
+        r"Refugiados Climáticos",
     ),
     (
         "Música",
@@ -1033,7 +1035,7 @@ TAGS = create_data_tags(
         r"Revindicación festiva",
     ),
     (
-        "flinta",
+        "FLINTA",
         "Fiesta flinta"
     ),
     (
@@ -1151,7 +1153,7 @@ TAGS = create_data_tags(
     (
         "Swing",
         "Swing De Barrio",
-        "swingmadrid",
+        "swing madrid",
     ),
     (
         "Twerk",
@@ -1159,10 +1161,25 @@ TAGS = create_data_tags(
     ),
     (
         "Tecnología",
-        "Tecno ecologismo",
-        "Tecno politica",
-        "Soberania Tecnológica",
-        "Activismo tecnológico",
+        r"Tecno ecologismo",
+        r"Tecno politica",
+        r"Soberania Tecnológica",
+        r"Activismo tecnológico",
+        r"Software Libre",
+        r"GNU",
+        r"Linux",
+        r"Nix",
+    ),
+    (
+        "Software libre",
+        "GNU",
+        "Linux",
+        "Nix",
+    ),
+    (
+        "Fediverso",
+        "Mastodon",
+        "Mensajeria"
     ),
     "Boxeo",
     "Capoeira",
@@ -1211,10 +1228,9 @@ TAGS = create_data_tags(
     "Derechos humanos y de la Tierra",
     "Salud mental",
     "Soberanía digital",
-    "Soberanía tecnológica",
     "Escuela de las periferias",
     "Aprendizaje colectivo",
-    "Templo Afro",
+    "Templo afro",
     "Ocio Libre",
     "No a la tala",
     "La Villana",
