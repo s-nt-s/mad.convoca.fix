@@ -1169,6 +1169,7 @@ TAGS = create_data_tags(
         r"GNU",
         r"Linux",
         r"Nix",
+        r"Internet",
     ),
     (
         "Software libre",
@@ -1195,7 +1196,6 @@ TAGS = create_data_tags(
     "Teatro de la tierra",
     "CSA La Piluka",
     "Despensa solidaria",
-    "GNU",
     "Autodefensa",
     "Autogestion",
     "Orgullo vallekano",
