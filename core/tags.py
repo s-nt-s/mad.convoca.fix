@@ -1186,6 +1186,8 @@ TAGS = create_data_tags(
         r"Linux",
         r"Nix",
         r"Internet",
+        r"Teknokasa",
+        r"Autodefensa digital",
     ),
     (
         "Software libre",
@@ -1203,6 +1205,16 @@ TAGS = create_data_tags(
         r"Desahucios?( madrid)?",
         r"Stop Desahucios?",
         r"Vicálvaro Stop Desahucios?",
+    ),
+    (
+        "Paseo",
+        r"Paseos?"
+        r"Ruta?"
+    ),
+    (
+        "Laboral",
+        "Red de apoyo laboral",
+        "Derecho Laboral",
     ),
     "Boxeo",
     "Capoeira",
@@ -1315,5 +1327,6 @@ TAGS = create_data_tags(
     "Cumbia",
     "Trap",
     "Pinchada",
-    "Red de apoyo laboral",
+    "Teknokasa",
+    "Autodefensa digital",
 )
