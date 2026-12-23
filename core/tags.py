@@ -85,6 +85,7 @@ def create_data_tags(*args: tuple[str, ...] | str):
 RM_TAG = ReTag(
     # Poco significativas
     r"Reivindica(r|ión)",
+    r"[KC]ontra Corriente",
     r"Resistencia",
     r"Comunidad",
     r"Dinámicas",
@@ -98,12 +99,13 @@ RM_TAG = ReTag(
     r"Ciudad",
     r"Laboratorios? ciudadanos?",
     r"Programación actividades",
-    r"Programación",
     r"Iniciación",
     r"Actividad(es)?",
     r"Colectivo",
+    r"Revindicación",
     r"Participación",
     r"Acción comunitaria",
+    r"Los Derechos se defienden",
     r"Madrid cultura",
     r"Madrid free",
     r"Madrid",
@@ -275,6 +277,7 @@ TAGS = create_data_tags(
         r"Resistencia Mapuche",
         r"Pueblo Nación Mapo?uche",
         r"Trawunche( Madrid)?",
+        r"Kawin",
     ),
     (
         "Sin poli",
@@ -288,6 +291,10 @@ TAGS = create_data_tags(
     (
         "Online",
         r"Campaña Online",
+    ),
+    (
+        r"Programación",
+        "Python"
     ),
     (
         "Renta básica universal",
@@ -649,8 +656,13 @@ TAGS = create_data_tags(
     ),
     (
         "Juventud",
-        "Jóvenes",
-        "Infancia y juventud",
+        r"Jóvenes",
+        r"Infancia y juventud",
+        r"Asamblea de la Juventud Trabajadora",
+    ),
+    (
+        "Kurdistán",
+        r"Asociación De Amistad Con El Kurdistán",
     ),
     (
         "Queer",
@@ -685,7 +697,8 @@ TAGS = create_data_tags(
         r"Asociación De Vecin@s Alto Del Arenal",
         r"Manoteras Asociación Vecinal",
         r"Asociación Vecinal Lucero",
-        r"Asociación Vecinal PAU del Ensanche de Vallekas"
+        r"Asociación Vecinal PAU del Ensanche de Vallekas",
+        r"AAVV La Unión",
     ),
     (
         "EVA",
@@ -836,6 +849,10 @@ TAGS = create_data_tags(
         r"Stop Re Arm Europe",
         r"FIn al comercio de armas",
         r"No a la Guerra",
+    ),
+    (
+        "AntiImperialismo",
+        "Asamblea Antiimperialista de Madrid",
     ),
     (
         "Comedia",
@@ -1029,6 +1046,9 @@ TAGS = create_data_tags(
         r"Ecolog[iìí]a( (social|Real))?",
         r"Tecno ecologismo",
         r"ecofeminismo",
+        r"ecoaldea",
+        r"EcoSocial",
+        r"Ecotopia",
     ),
     (
         "Justicia transformadora",
@@ -1220,6 +1240,13 @@ TAGS = create_data_tags(
         r"Teknokasa",
         r"Autodefensa digital",
         r"Soberanía digital",
+        r"No Chat Control",
+        r"android",
+    ),
+    (
+        "Artes escenicas",
+        r"festival de artes escénicas",
+        r"Escenicas",
     ),
     (
         "Software libre",
@@ -1273,6 +1300,14 @@ TAGS = create_data_tags(
     (
         "BBK+",
         r"bbk\+",
+    ),
+    (
+        "Accion lúdica",
+        r"Encuentro lúdico callejero",
+    ),
+    (
+        "Infiltraciones",
+        "Infiltraciones policiales",
     ),
     "Karaoke",
     "Boxeo",
@@ -1333,7 +1368,6 @@ TAGS = create_data_tags(
     "Seguridad integral",
     "Salvemos nuestros parques",
     "Solución para Charo",
-    "Más centros sociales y más empatía",
     "CPK Bancarrota",
     "Casa de campo",
     "Mothers rebellion",
