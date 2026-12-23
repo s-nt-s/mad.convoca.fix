@@ -118,6 +118,7 @@ RM_TAG = ReTag(
     r"Rodajes?",
     r"sierra",
     r"Apo",
+    r"Cuqui",
     r"Audiovisual",
     r"Participación Comunitaria",
     r"Gilipollas",
@@ -493,6 +494,7 @@ TAGS = create_data_tags(
         r"Defensa animal",
         r"Antiespecista",
         r"Vivotecnia",
+        r"Cruelty Free",
         r"Cerremos Vivotecnia Por Los Animales",
         r"Cerremos Vivotecnia",
         r"Stop Animal Testing",
@@ -508,6 +510,7 @@ TAGS = create_data_tags(
     ),
     (
         "Antirracismo",
+        r"Black Lives Matter",
         r"Madrid Antirracista",
         r"Antir r?acismo",
         r"Racismo Estructural",
@@ -540,6 +543,10 @@ TAGS = create_data_tags(
     (
         "Trabajo sexual",
         r"Trabajadoras sexuales",
+    ),
+    (
+        "Comunicación",
+        "Comunicacion No Violenta",
     ),
     (
         "Deporte",
@@ -817,6 +824,7 @@ TAGS = create_data_tags(
         "Servicios públicos",
         r"Vallekas Por Lo P[uú]blico",
         r"NO recortes servicios públicos",
+        r"Defendamos lo público",
     ),
     (
         "Coro",
@@ -851,7 +859,7 @@ TAGS = create_data_tags(
         r"No a la Guerra",
     ),
     (
-        "AntiImperialismo",
+        "Antiimperialismo",
         "Asamblea Antiimperialista de Madrid",
     ),
     (
@@ -1166,6 +1174,7 @@ TAGS = create_data_tags(
         r"Centros? social(es)?",
         r"Salvemos el Centro Social",
         r"Más centros sociales y más empatía",
+        r"Encuentro de C\.S\.A\.",
     ),
     (
         "Gestión de conflictos",
@@ -1242,6 +1251,8 @@ TAGS = create_data_tags(
         r"Soberanía digital",
         r"No Chat Control",
         r"android",
+        r"Criptografia",
+        r"Curso de autodefensa digital",
     ),
     (
         "Artes escenicas",
@@ -1250,10 +1261,11 @@ TAGS = create_data_tags(
     ),
     (
         "Software libre",
+        r"Soberanía digital",
         r"GNU",
         r"Linux",
         r"Nix",
-        r"Soberanía digital",
+        r"Debian",
     ),
     (
         "Cuidados",
@@ -1420,4 +1432,6 @@ TAGS = create_data_tags(
     "Akelarre relacional",
     "Bingo musical",
     "CS Seco",
+    "CSA Eskalera karakola",
+    "Criptografia",
 )
