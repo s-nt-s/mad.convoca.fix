@@ -152,6 +152,8 @@ RM_TAG = ReTag(
     r"Centro Cultural Paco Rabal",
     r"Centro Comunitario Guatemala",
     r"Centro Cultural Usera",
+    r"Madrid Río",
+    r"Manzanares",
 
     # Barrios (no hace falta porque aparece en la dirección)
     r"España",
@@ -295,11 +297,16 @@ TAGS = create_data_tags(
     ),
     (
         r"Programación",
-        "Python"
+        r"Python",
+        r"Git(hub)?"
+    ),
+    (
+        "ILP",
+        "ILP Regularización",
     ),
     (
         "Renta básica universal",
-        r"Renta b[aá]sica universal( e incondicional)?",
+        r"Renta básica universal( e incondicional)?",
         r"RBUI?",
     ),
     (
@@ -456,6 +463,7 @@ TAGS = create_data_tags(
     ),
     (
         "Educación pública",
+        r"La uni en la calle",
         r"SALVEMOS LA EDUCACI[óO]N P[úU]BLICA",
         r"Plataforma De Vallekas Por La Educaci[oó]n P[uú]blica",
         r"menos lectivas",
@@ -463,6 +471,9 @@ TAGS = create_data_tags(
         r"Profesorado",
         r"No Sin FP No Sin Prácticas",
         r"No Sin Infantil",
+        r"Frente de Estudiantes",
+        r"Movimiento estudiantil",
+        r"unive",
     ),
     (
         "Antifascista",
@@ -553,6 +564,7 @@ TAGS = create_data_tags(
         r"Capoeira",
         r"Skate",
         r"Boxeo",
+        r"Escalada",
         r"Preparaci[oó]n F[ií]sica",
         r"Entrenamiento",
         r"Deporte popular",
@@ -561,6 +573,7 @@ TAGS = create_data_tags(
         r"Voleybol",
         r"Voleibol",
         r"Rugby",
+        r"Vallecas Rubgy Unión",
         r"Fútbol Femenino",
         r"Yoga",
         r"YogaPatio Yoga Auto-Cuidado",
@@ -568,6 +581,10 @@ TAGS = create_data_tags(
         r"Gimnasia",
         r"Tai-chi( Zen)?",
         r"Petanca",
+    ),
+    (
+        r"Rugby",
+        r"Vallecas Rubgy Unión",
     ),
     (
         "Picnic",
@@ -610,6 +627,15 @@ TAGS = create_data_tags(
         r"Presentación Fanzine",
         r"Fanzines?",
         r"Diademuertos fanzinecomunitario",
+    ),
+    (
+        r"Presentación"
+        r"Presentacion(es)?"
+    ),
+    (
+        "Recogida",
+        r"Recogida Solidaria",
+        r"Puntos de recogida",
     ),
     (
         "Mad Convócala",
@@ -954,6 +980,7 @@ TAGS = create_data_tags(
         "Música",
         r"Blues",
         r"Jazz",
+        r"Rock",
         r"M[úuù]sica( (Social|Politica))?",
         r"Conciertos?",
         r"conci",
@@ -966,6 +993,7 @@ TAGS = create_data_tags(
         r"Trap",
         r"Afrobeat",
         r"Cumbia",
+        r"Flamenco",
         r"Salsa",
         r"JAM",
         r"JAMLLECAS",
@@ -1177,6 +1205,18 @@ TAGS = create_data_tags(
         r"Encuentro de C\.S\.A\.",
     ),
     (
+        "Accesibilidad",
+        r"Más Accesibilidad",
+    ),
+    (
+        "Compasión",
+        "encuentro de compasión y meditación",
+    ),
+    (
+        "Meditación",
+        "encuentro de compasión y meditación",
+    ),
+    (
         "Gestión de conflictos",
         r"Resolución de conflictos",
     ),
@@ -1253,6 +1293,7 @@ TAGS = create_data_tags(
         r"android",
         r"Criptografia",
         r"Curso de autodefensa digital",
+        r"Install party",
     ),
     (
         "Artes escenicas",
@@ -1266,6 +1307,15 @@ TAGS = create_data_tags(
         r"Linux",
         r"Nix",
         r"Debian",
+        r"Install party",
+    ),
+    (
+        r"GNU/Linux",
+        r"GNU",
+        r"Linux",
+        r"Nix",
+        r"Debian",
+        r"Install party",
     ),
     (
         "Cuidados",
@@ -1283,7 +1333,15 @@ TAGS = create_data_tags(
         r"Desahucios?( madrid)?",
         r"Stop Desahucios?",
         r"Vicálvaro Stop Desahucios?",
+    ),
+    (
         r"Desalojo",
+        r"NO al desalojo",
+    ),
+    (
+        "Privaticación",
+        r"No privatizaciòn",
+        r"No a la Pr?ivatizaciòn"
     ),
     (
         "Ruta",
@@ -1321,6 +1379,16 @@ TAGS = create_data_tags(
         "Infiltraciones",
         "Infiltraciones policiales",
     ),
+    (
+        "Irán",
+        "SOS_IRAN",
+    ),
+    (
+        "Carlos Taibo",
+        "Taibo",
+    ),
+    "No violencia",
+    "Tu nube seca mi rio",
     "Karaoke",
     "Boxeo",
     "Capoeira",
@@ -1328,7 +1396,6 @@ TAGS = create_data_tags(
     "Gimnasia",
     "Petanca",
     "Ping pong",
-    "Rugby",
     "Baloncesto",
     "Skate",
     "Bicicrítica",
@@ -1340,7 +1407,6 @@ TAGS = create_data_tags(
     "Autogestion",
     "Orgullo vallekano",
     "Orgullo critico",
-    "La uni en la calle",
     "Masacre Melilla",
     "Lenguaje inclusivo",
     "En el cafe",
@@ -1355,7 +1421,6 @@ TAGS = create_data_tags(
     "Espacio seguro",
     "Ateneo libertario Carabanchel Latina",
     "Ecologistas en acción",
-    "Recogida solidaria",
     "Rojava Azadi",
     "Soberanía comunicativa",
     "Espacio liberado",
@@ -1434,4 +1499,8 @@ TAGS = create_data_tags(
     "CS Seco",
     "CSA Eskalera karakola",
     "Criptografia",
+    "Escalada",
+    "Flamenco",
+    "Máscaras",
+    "Rock",
 )
