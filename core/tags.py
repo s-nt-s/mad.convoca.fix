@@ -521,6 +521,8 @@ TAGS = create_data_tags(
         r"Vermut? antirrepre",
         r"antirrepre",
         r"Hacer sindicalismo no es delito",
+        r"Ley mordaza",
+        r"Derogación leí mordaza",
     ),
     (
         "Trabajo sexual",
@@ -724,8 +726,6 @@ TAGS = create_data_tags(
         r"Movimiento Feminista Madrid",
         r"lucha feminista",
         r"Cadena Feminista",
-        r"Contra Las Violencias Machistas",
-        r"El Machismo Mata",
         r"Yo si te creo",
         r"Vallekas Antipatriar[ck]al",
         r"Sin Nosotras No Se Mueve El Mundo",
@@ -776,6 +776,11 @@ TAGS = create_data_tags(
         r"Hacklab Uni(versidad)? Popular",
         r"hack lab",
         r"AdHack",
+        r"Cacharreo",
+    ),
+    (
+        "Cuentacuentos",
+        r"Cuen?ta cuentos?",
     ),
     (
         "Juegos",
@@ -824,6 +829,7 @@ TAGS = create_data_tags(
         r"Desarma Madrid",
         r"Stop Re Arm Europe",
         r"FIn al comercio de armas",
+        r"No a la Guerra",
     ),
     (
         "Comedia",
@@ -923,6 +929,8 @@ TAGS = create_data_tags(
         r"Creaci[óo]n musical",
         r"Musica Cubana",
         r"Musica en directo",
+        r"Bingo musical",
+        r"Karaoke",
         r"Rap",
         r"Trap",
         r"Afrobeat",
@@ -1046,10 +1054,6 @@ TAGS = create_data_tags(
         "Luz para cañada"
     ),
     (
-        "Ley mordaza",
-        r"Derogación leí mordaza",
-    ),
-    (
         "Exposición",
         r"Expo( colectiva)?",
     ),
@@ -1066,12 +1070,13 @@ TAGS = create_data_tags(
     ),
     (
         "FLINTA",
-        "Fiesta flinta"
+        "Fiesta flinta",
     ),
     (
         "No mixto",
-        "FLINTA",
-        "Fiesta flinta"
+        r"FLINTA",
+        r"Fiesta flinta",
+        r"BBK\+",
     ),
     (
         "Vermut",
@@ -1081,8 +1086,9 @@ TAGS = create_data_tags(
     ),
     (
         "Machismo",
-        "Contra Las Violencias Machistas",
-        "El Machismo Mata"
+        r"Contra Las Violencias Machistas",
+        r"El Machismo Mata",
+        r"Violencias? machistas?",
     ),
     (
         "Transfeminista",
@@ -1222,8 +1228,10 @@ TAGS = create_data_tags(
     ),
     (
         "Fediverso",
-        "Mastodon",
-        "Mensajeria"
+        r"Mastodon",
+        r"Mensajeria",
+        r"redes libres",
+        r"Fedifiesta",
     ),
     (
         "Desahucio",
@@ -1255,6 +1263,11 @@ TAGS = create_data_tags(
         "Defiende la naturaleza",
         "naturaleza",
     ),
+    (
+        "BBK+",
+        r"bbk\+",
+    ),
+    "Karaoke",
     "Boxeo",
     "Capoeira",
     "Fútbol",
@@ -1283,7 +1296,6 @@ TAGS = create_data_tags(
     "Centros de datos",
     "Diaspora Canaria en brega",
     "Apoyo acción",
-    "Violencia machista",
     "Haciendo Barrio",
     "12 de octubre nada que celebrar",
     "Amigos de la tierra",
@@ -1366,4 +1378,7 @@ TAGS = create_data_tags(
     "Teknokasa",
     "Autodefensa digital",
     "Redes sociales",
+    "Akelarre relacional",
+    "Bingo musical",
+    "CS Seco",
 )
